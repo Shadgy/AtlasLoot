@@ -31,6 +31,8 @@ function AtlasLoot.Search(text)
     text = string.lower(text)
 
     AtlasLootCharDB["SearchResult"] = {}
+    AtlasLoot.SearchResult = nil
+    currentPage = 1
     AtlasLootCharDB.LastSearchedText = text
 
     local partial = AtlasLootCharDB.PartialMatching
@@ -85,7 +87,6 @@ function AtlasLoot.Search(text)
     if getn(AtlasLootCharDB["SearchResult"]) == 0 then
         DEFAULT_CHAT_FRAME:AddMessage("["..ORANGE..L["AtlasLoot"].."|r] "..L["No match found for"].." \""..text.."\".")
     else
-        currentPage = 1
         AtlasLoot.SearchResult = AtlasLoot.CategorizeWishList(AtlasLootCharDB["SearchResult"])
         AtlasLoot.ShowItemsFrame("SearchResultPage1")
     end
@@ -129,9 +130,8 @@ function AtlasLoot.GetSearchResultPage(page)
     if not AtlasLoot.SearchResult then AtlasLoot.SearchResult = AtlasLoot.CategorizeWishList(AtlasLootCharDB["SearchResult"]) end
 
     -- Calc for maximal pages
-    local pageMax = math.ceil(getn(AtlasLoot.SearchResult) / 30)
-    if page < 1 then page = 1 end
-    if page > pageMax then page = pageMax end
+    local pageMax = math.max(1, math.ceil(getn(AtlasLoot.SearchResult) / 30))
+    page = math.min(math.max(1, tonumber(page) or 1), pageMax)
     currentPage = page
 
     AtlasLoot.wipe(SearchResultSlice)

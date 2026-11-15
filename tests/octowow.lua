@@ -171,6 +171,12 @@ AtlasLoot.Search("Field Medic's Band")
 local found, _, _, _, sourcePage = AtlasLoot.GetOriginalDataFromSearchResult(33218)
 assert(found == 33218 and sourcePage == "OctoCapyReferences|AtlasLootWorldEvents", "Capy reference is not searchable")
 
+local searchRows = AtlasLoot.GetSearchResultPage(1)
+assert(getn(searchRows) > 0, "A successful search should populate the results page")
+AtlasLoot.Search("zz_octo_missing_test_item")
+local emptyRows, emptyPageCount = AtlasLoot.GetSearchResultPage(0)
+assert(getn(emptyRows) == 0 and emptyPageCount == 1, "An empty search should clear stale rows and stay on page one")
+
 local function fakeTooltip()
     return {
         GetFrameType = function() return "GameTooltip" end,
@@ -205,6 +211,15 @@ dofile("Core/Tooltip.lua")
 ItemRefTooltip:SetHyperlink("item:33218:0:0:0")
 assert(table.getn(ItemRefTooltip.lines) == 0, "Tooltip hook should tolerate uninitialized source tables")
 AtlasLoot_Data, AtlasLootCharDB = savedData, savedSettings
+
+-- Stop at the first rendering call after the original page key is normalized.
+local rendering = {}
+AtlasLootItemsFrame = { refresh = {}, queue = {} }
+AtlasLootItemsFrameContainer = { IsShown = function() return false end }
+UIFrameIsFading = function() error(rendering) end
+local ok, reason = pcall(AtlasLoot.ShowItemsFrame, "SearchResult")
+assert(not ok and reason == rendering and AtlasLootCharDB.LastBoss == "SearchResultPage1",
+    "An older saved search key should open page one without a Lua error")
 
 local row = { itemID = 33218, GetWidth = function() return 30 end }
 local function assertCapyLine(tooltip)

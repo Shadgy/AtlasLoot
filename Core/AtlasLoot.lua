@@ -325,7 +325,8 @@ function AtlasLoot.ShowItemsFrame(dataID, parentID, title)
     local isSearchResult = string.sub(dataID, 1, 12) == "SearchResult"
 
     if isWishList or isSearchResult then
-        page = tonumber((string.gsub(dataID, ".+Page(%d+)", "%1", 1)))
+        local _, _, savedPage = string.find(dataID, "Page(%d+)$")
+        page = tonumber(savedPage) or 1
         -- Aquiring items of the page
         if isSearchResult then
             data, maxPages = AtlasLoot.GetSearchResultPage(page)
@@ -337,8 +338,8 @@ function AtlasLoot.ShowItemsFrame(dataID, parentID, title)
             parentID = "WishList"
         end
         -- Make page number reasonable
-        if page < 1 then page = 1 end
-        if page > maxPages then page = maxPages end
+        page = math.min(math.max(1, page), math.max(1, maxPages))
+        dataID = parentID.."Page"..page
     else
         data = AtlasLoot_Data[parentID] and AtlasLoot_Data[parentID][dataID]
     end

@@ -18,6 +18,11 @@ AtlasLoot_Data.MENUS = {
         { 11, "WORLDEVENTMENU", "INV_Misc_Food_59", L["World Events"] },
         { 13, "CRAFTINGMENU", "Ability_Repair", L["Crafting"] },
         { 15, "RARESPAWNSMENU1", "Ability_Hunter_SniperShot", L["Rare Spawns"] },
+        { 17, "OCTOMENU", "INV_Misc_Book_04", L["OctoWoW"] },
+    },
+    OCTOMENU = {
+        { 1, "OctoChallengeItems", "INV_Jewelry_Ring_33", L["Challenge Rewards"] },
+        { 3, "OctoVendorItems", "INV_Sword_10", L["Vendor Items"] },
     },
     RARESPAWNSMENU1 = {
         { 1, "EarthcallerRezengal", "Ability_Hunter_SniperShot", WHITE.."[17]|r "..L["Earthcaller Rezengal"], ORANGE..L["Stonetalon Mountains"] },
@@ -593,6 +598,12 @@ AtlasLoot_Data.MENUS = {
 -- This is a multi-layer table defining the main loot listing.
 -- Entries have the text to display, loot table or sub table to link to and if the link is to a loot table or sub table
 AtlasLoot_HewdropDown = {
+    {
+        ["OCTOMENU"] = {
+            { { L["Challenge Rewards"], "OctoChallengeItems" }, },
+            { { L["Vendor Items"], "OctoVendorItems" }, },
+        },
+    },
     {
         ["DUNGEONSMENU1"] = {
             { { WHITE.."[13-18]|r "..L["Ragefire Chasm"], "RFCTaragaman" }, },

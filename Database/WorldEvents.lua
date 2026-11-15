@@ -1,6 +1,19 @@
 local L = AtlasLoot.L
 
 AtlasLoot_Data["AtlasLootWorldEvents"] = {
+    OctoChallengeItems = {
+        { 1, 0, "", "=q6=Way of the Samurai", "" },
+        { 2, 90051, "INV_Sword_41", "=q1=Bokken", "=ds=#h3#, #w10#" },
+        { 4, 0, "", "=q6=Together Forever", "" },
+        { 5, 90060, "INV_Jewelry_Ring_33", "=q3=Ring of Friendship", "=ds=24-hour cooldown" },
+        { 6, 90061, "INV_Jewelry_Ring_33", "=q3=Ring of Friendship", "=ds=At level 60, 1-hour cooldown" },
+    },
+    OctoVendorItems = {
+        { 1, 90053, "INV_Sword_10", "=q1=Simple Katana", "=ds=#h1#, #w10#" },
+        { 3, 0, "", "=q6=Marda Weller", "=ds=Stormwind City" },
+        { 4, 0, "", "=q6=Urtharo", "=ds=Orgrimmar" },
+        { 5, 0, "", "=q6=Wallace the Blind", "=ds=Silverpine Forest" },
+    },
     AbyssalTemplars = {
         { 1, 0, "", "=q6=#x80#", "=q1=#j15#" },
         { 2, 20657, "INV_Weapon_ShortBlade_27", "=q3=Crystal Tipped Stiletto", "=ds=#h1#, #w4#", "2.31%" },

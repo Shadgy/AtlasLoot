@@ -1,4 +1,8 @@
 ﻿AtlasLoot_ButtonRegistry = {
+    ["OCTOMENU"] = { Back_Page = "MAINMENU" },
+    ["OctoChallengeItems"] = { Back_Page = "OCTOMENU" },
+    ["OctoVendorItems"] = { Back_Page = "OCTOMENU" },
+
     -- Dungeons & Raids
     ["DUNGEONSMENU1"] = {
         Next_Page = "DUNGEONSMENU2",

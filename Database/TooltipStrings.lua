@@ -1,6 +1,22 @@
 local L = AtlasLoot.L
 
 AtlasLoot_Data["AtlasLootSources"] = {
+    -- OctoWoW vendors and challenges
+    [55055] = L["Dire Maul (West)"].." - "..L["Shen'dralar Provisioner"].." ("..L["Exalted"]..")",
+    [55059] = L["Dire Maul (West)"].." - "..L["Shen'dralar Provisioner"].." ("..L["Exalted"]..")",
+    [58251] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Honored"]..")",
+    [58252] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Honored"]..")",
+    [58253] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Honored"]..")",
+    [58254] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Revered"]..")",
+    [58255] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Revered"]..")",
+    [58256] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Revered"]..")",
+    [58257] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Exalted"]..")",
+    [58258] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Exalted"]..")",
+    [58259] = L["Dire Maul"].." - Elisandra Spellbinder ("..L["Exalted"]..")",
+    [90051] = "Way of the Samurai - Starting weapon",
+    [90053] = "Weapon vendors (e.g. Marda Weller, Urtharo, Wallace the Blind)",
+    [90060] = "Together Forever - 24-hour cooldown",
+    [90061] = "Together Forever - Level 60, 1-hour cooldown",
     [118] = L["Alchemy"].." ("..L["Skill:"].." 1+)",
     [724] = L["Cooking"].." ("..L["Skill:"].." 50+)",
     [733] = L["Cooking"].." ("..L["Skill:"].." 75+)",

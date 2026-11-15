@@ -16,6 +16,9 @@ local ORANGE = "|cffFF8400"
 local DEFAULT = "|cffFFd200"
 
 AtlasLoot_TableNames = {
+    ["OCTOMENU"] = { L["OctoWoW"], "MENUS" },
+    ["OctoChallengeItems"] = { L["Challenge Rewards"], "AtlasLootWorldEvents", L["OctoWoW"] },
+    ["OctoVendorItems"] = { L["Vendor Items"], "AtlasLootWorldEvents", L["OctoWoW"] },
     -- Keys
     ["VanillaKeys"] = { L["Keys"], "AtlasLootItems" },
     -- Timbermaw Hold

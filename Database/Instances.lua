@@ -2542,7 +2542,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
     },
     TCGMasterRaxxieth = {
         { 1, 60258, "INV_helmet_08", "=q4=Crown of Corruption", "=ds=#s1#, #a2#", "0.5%" },
-        { 3, 83216, "INV_helmet_17", "=q3=Bloodforged Helm", "=ds=#s1#, #a3#", "25%" },
+        { 3, 83216, "INV_helmet_17", "=q3=Blood-Spattered Helm", "=ds=#s1#, #a3#", "25%" },
         { 4, 83217, "INV_jewelry_ring_16", "=q3=Ring of Demonic Fury", "=ds=#s13#", "25%" },
         { 5, 83218, "INV_misc_cape_19", "=q3=Shadowthread Cloak", "=ds=#s4#, #a1#", "25%" },
         { 6, 83219, "INV_sword_18", "=q3=Slayer's Edge", "=ds=#h1#, #w10#", "25%" },
@@ -2919,7 +2919,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 80673, "INV_pants_10", "=q2=Murkwater Leggings", "=ds=#s11#, #a3#", "20%" },
         { 3, 80670, "INV_boots_01", "=q2=Sludge-drenched Sabatons", "=ds=#s12#, #a4#", "20%" },
         { 4, 80671, "INV_weapon_shortblade_15", "=q2=Toxic Ripper", "=ds=#h1#, #w4#", "20%" },
-        { 5, 80674, "ability_creature_poison_06", "=q3=Corossive Core", "=ds=#s14#", "20%" },
+        { 5, 80674, "ability_creature_poison_06", "=q3=Corrosive Core", "=ds=#s14#", "20%" },
     },
     HQHatereaverAnnihilator = {
         { 1, 60562, "INV_helmet_19", "=q3=Ragereaver's Helm", "=ds=#s1#, #a4#", "20%" },
@@ -4407,6 +4407,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
     DMWShendralarProvisioner = {
         { 1, 18487, "INV_Scroll_03", "=q1=Pattern: Mooncloth Robe", "=ds=#p8# (300)" },
         { 2, 18486, "INV_Chest_Cloth_04", "=q3=Mooncloth Robe", "=ds=#s5#, #a1#" },
+        { 4, 0, "", "=q6=#r5#", "" },
+        { 5, 55055, "INV_Scroll_05", "=q4=Pattern: Spellwoven Nobility Drape", "=ds=#p8# (300)" },
+        { 6, 55059, "INV_Scroll_05", "=q4=Plans: Grandstaff of the Shen'dralar Elder", "=ds=#p18# (300)" },
     },
     DMWRevanchion = {
         { 1, 23127, "INV_Misc_Cape_02", "=q3=Cloak of Revanchion", "=ds=#s4#", "33%" },
@@ -6568,7 +6571,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
     SWRRemains = {
         { 1, 58195, "INV_Jewelry_Ring_03", "=q3=Tiny Bracelet", "#s13#", "25%" },
         { 2, 58196, "INV_Misc_Book_01", "=q3=Bloodied Almanac", "#s15#", "25%" },
-        { 3, 58197, "INV_Pants_03", "=q3=Northwind Guard Breaches", "#s11#, #a3#", "25%" },
+        { 3, 58197, "INV_Pants_03", "=q3=Northwind Guard Breeches", "#s11#, #a3#", "25%" },
         { 4, 58198, "INV_Sword_36", "=q3=Dissolved Hookblade", "#h1#, #w10#", "25%" },
         { 6, 41938, "INV_Sword_45", "=q1=Etched Toy Sword", "#m2#", "100%" },
     },

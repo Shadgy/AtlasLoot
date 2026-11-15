@@ -1,6 +1,6 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.5 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.6 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
@@ -10,12 +10,18 @@ the same folder name, settings and bookmarks.
 To add the fork in OctoLauncher, use the repository URL
 <https://github.com/Shadgy/AtlasLoot>.
 
-## Item previews in 4.2.5
+## Item previews in 4.2.6
 
 When the game client has no item tooltip, AtlasLoot can show its catalog name,
 slot, source and recorded drop rate. Phase labels refer to the selected raid
 source on the [OctoWoW roadmap](https://octowow.st/roadmap). The native tooltip
-shows the item's stats once the client returns them.
+shows the item's stats once the client returns them. When there are no client
+stats, matching equipment from phased raids can show a stat preview from the
+Tortoise-WoW snapshot used by AshenBuilds. The tooltip labels these figures as
+archived and unverified for OctoWoW.
+
+To regenerate the preview table from the recorded SQLite snapshot, run
+`python tools/export_item_stat_previews.py PATH_TO_SQLITE --lua PATH_TO_LUA_5_0`.
 
 ## OctoWoW data in 4.2.4
 

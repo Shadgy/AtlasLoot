@@ -389,14 +389,29 @@ local handwraps = {
 }
 GetItemInfo = function() end
 AtlasLoot.ItemButton_OnEnter(handwraps)
+local archivedStats = "Tortoise-WoW archive (OctoWoW stats unverified)"
 for _, text in ipairs({ "Furbolg Medicine Handwraps", "Hands, Cloth", "16.24%", "Karrsh the Sentinel",
-    "OctoWoW roadmap: Phase 5", "Item stats unavailable from the client" }) do
+    "OctoWoW roadmap: Phase 5", archivedStats, "66 Armor", "+14 Stamina", "+8 Intellect", "+16 Spirit" }) do
     assert(tooltipContains(AtlasLootTooltip, text), "Missing uncached Timbermaw tooltip field: "..text)
 end
 assert(not tooltipContains(AtlasLootTooltip, "Retrieving item information"), "Future items should show a catalog preview")
+
+local defenders = { itemID = 33237, sourcePage = "TMHKarrsh|AtlasLootItems", GetWidth = row.GetWidth }
+AtlasLoot.ItemButton_OnEnter(defenders)
+for _, text in ipairs({ "Timbermaw Defenders", "581 Armor", "+15 Strength", "+20 Stamina", "+10 Shadow Resistance",
+    "Defense +6", "Requires Level 60", "16.43%", archivedStats }) do
+    assert(tooltipContains(AtlasLootTooltip, text), "Missing Timbermaw Defenders tooltip field: "..text)
+end
+assert(not tooltipContains(AtlasLootTooltip, "Item stats unavailable from the client"), "The archive should replace the missing-stats message")
+
+AtlasLoot.ItemButton_OnEnter({ itemID = 33242, sourcePage = "TMHKarrsh|AtlasLootItems", GetWidth = row.GetWidth })
+assert(tooltipContains(AtlasLootTooltip, "81 - 151 Damage") and tooltipContains(AtlasLootTooltip, "Speed 2.10")
+    and tooltipContains(AtlasLootTooltip, "200 to 240 Physical damage"), "The archive should show weapon damage, speed and proc text")
+
 GetItemInfo = function() return "Furbolg Medicine Handwraps", "item:33240:0:0:0", 3 end
 AtlasLoot.ItemButton_OnEnter(handwraps)
-assert(not tooltipContains(AtlasLootTooltip, "Item stats unavailable from the client"), "Cached items must use the client tooltip")
+assert(not tooltipContains(AtlasLootTooltip, archivedStats) and not tooltipContains(AtlasLootTooltip, "66 Armor"),
+    "Cached items must use only the client tooltip")
 
 assert(AtlasLoot.GetOctoLootPhase("TMHKarrsh|AtlasLootItems", 33240) == 5, "Missing roadmap mapping for Timbermaw raid")
 assert(not AtlasLoot.GetOctoLootPhase("Timbermaw|AtlasLootRepItems", 16768), "Timbermaw reputation should not inherit the raid phase")
@@ -410,6 +425,7 @@ AtlasLoot.ContainerItem_OnEnter({
 })
 assert(tooltipContains(AtlasLootTooltip, "Redemption Helm") and tooltipContains(AtlasLootTooltip, "OctoWoW roadmap: Phase 6"),
     "Set drawers should use the catalog item name and raid phase when the cache is empty")
+assert(tooltipContains(AtlasLootTooltip, archivedStats), "Set drawers should show archived stats too")
 
 local showItemsFrame = AtlasLoot.ShowItemsFrame
 local refreshed = 0

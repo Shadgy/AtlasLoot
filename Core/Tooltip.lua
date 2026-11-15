@@ -2,6 +2,7 @@
 local L = AtlasLoot.L
 local GREY = "|cff999999"
 local GOLD = "|cffffd200"
+local statPreviewColors = { { 1, 1, 1 }, { 0.2, 1, 0.2 }, { 1, 0.82, 0 } }
 
 local original_SetTooltipMoney = SetTooltipMoney
 function SetTooltipMoney(frame, money)
@@ -99,6 +100,14 @@ function AtlasLoot.SetCatalogItemTooltip(tooltip, itemID, sourcePage, name, deta
     if detail and detail ~= "" then
         tooltip:AddLine(detail, 1, 1, 1, 1)
     end
+    local preview = AtlasLoot.ItemStatPreviews and AtlasLoot.ItemStatPreviews[itemID]
+    if preview then
+        tooltip:AddLine(L["Tortoise-WoW archive (OctoWoW stats unverified)"], 1, 0.82, 0, 1)
+        for _, line in ipairs(preview) do
+            local color = statPreviewColors[line[1]]
+            tooltip:AddLine(line[2], color[1], color[2], color[3], 1)
+        end
+    end
     if dropRate then
         tooltip:AddLine(L["Drop Rate: "]..dropRate, 1, 1, 0)
     end
@@ -130,7 +139,9 @@ function AtlasLoot.SetCatalogItemTooltip(tooltip, itemID, sourcePage, name, deta
         end
         tooltip:AddLine(roadmap, 1, 0.82, 0, 1)
     end
-    tooltip:AddLine(L["Item stats unavailable from the client"], 0.6, 0.6, 0.6, 1)
+    if not preview then
+        tooltip:AddLine(L["Item stats unavailable from the client"], 0.6, 0.6, 0.6, 1)
+    end
 end
 
 local function ExtendTooltip(tooltip)

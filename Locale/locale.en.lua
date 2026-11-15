@@ -1196,6 +1196,7 @@ AL:RegisterTranslations("enUS", function() return {
     ["OctoWoW roadmap: Phase %d"] = true,
     ["Source: %s"] = true,
     ["Item stats unavailable from the client"] = true,
+    ["Tortoise-WoW archive (OctoWoW stats unverified)"] = true,
     ["Challenge Rewards"] = true,
     ["Vendor Items"] = true,
     ["Capy DB References"] = true,

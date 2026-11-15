@@ -32,6 +32,107 @@ function AtlasLoot.AddItemSourceToTooltip(tooltip, itemID)
     return line
 end
 
+local function FindCatalogRow(rows, itemID)
+    if type(rows) ~= "table" then return end
+    for _, row in ipairs(rows) do
+        if type(row) == "table" and row[2] == itemID and type(row[4]) == "string" then
+            return row
+        end
+    end
+end
+
+local catalogRows = {}
+local function FindAnyCatalogRow(itemID)
+    if catalogRows[itemID] ~= nil then return catalogRows[itemID] end
+    for _, category in pairs(AtlasLoot_Data) do
+        if type(category) == "table" then
+            for _, rows in pairs(category) do
+                local row = FindCatalogRow(rows, itemID)
+                if row then
+                    catalogRows[itemID] = row
+                    return row
+                end
+            end
+        end
+    end
+    catalogRows[itemID] = false
+end
+
+function AtlasLoot.SetCatalogItemTooltip(tooltip, itemID, sourcePage, name, detail, dropRate)
+    itemID = tonumber(itemID)
+    if not itemID or itemID <= 0 then return end
+    local page, category
+    if sourcePage then
+        local _, _, pageKey, categoryKey = string.find(sourcePage, "^([^|]+)|(.+)$")
+        page, category = pageKey, categoryKey
+    end
+    local catalog = category and AtlasLoot_Data[category]
+    local row = FindCatalogRow(catalog and catalog[page], itemID)
+    if row and type(row[6]) == "string" and string.find(row[6], "%", 1, true) then
+        dropRate = row[6]
+    end
+
+    local metadata = AtlasLoot.SetItemNames and AtlasLoot.SetItemNames[itemID]
+    -- Items inside set drawers may have a normal named row elsewhere. Reuse
+    -- the item fields, while leaving the source and rate tied to this page.
+    if not row and not metadata and (not name or name == "" or category == "MENUS") then
+        row = FindAnyCatalogRow(itemID)
+    end
+    if row then
+        name = AtlasLoot.DecompressText(row[4]) or name
+        detail = AtlasLoot.DecompressText(row[5])
+    elseif category == "MENUS" then
+        -- The saved search subtitle is a set name, not the item's type.
+        detail = nil
+    end
+
+    local r, g, b = 1, 1, 1
+    if not name or name == "" then
+        if metadata then
+            name = metadata[1]
+            r, g, b = GetItemQualityColor(metadata[2])
+        else
+            name = L["ItemID:"].." "..itemID
+        end
+    end
+    tooltip:SetText(name, r, g, b)
+    if detail and detail ~= "" then
+        tooltip:AddLine(detail, 1, 1, 1, 1)
+    end
+    if dropRate then
+        tooltip:AddLine(L["Drop Rate: "]..dropRate, 1, 1, 0)
+    end
+    if AtlasLootCharDB.ItemIDs and name ~= L["ItemID:"].." "..itemID then
+        tooltip:AddLine(L["ItemID:"].." "..itemID)
+    end
+
+    local phase, raid
+    if AtlasLoot.GetOctoLootPhase then
+        phase, raid = AtlasLoot.GetOctoLootPhase(sourcePage, itemID)
+    end
+    local pageInfo = page and AtlasLoot_TableNames[page]
+    local source = raid
+    if pageInfo and (category == "AtlasLootItems" or category == "AtlasLootWBItems") and pageInfo[1] ~= raid then
+        source = raid and raid.." - "..pageInfo[1] or pageInfo[1]
+    end
+    local sources = AtlasLoot_Data.AtlasLootSources
+    local sourceLine
+    if not raid or not (sources and sources[itemID]) then
+        sourceLine = AtlasLoot.AddItemSourceToTooltip(tooltip, itemID)
+    end
+    if source and AtlasLootCharDB.ShowSource and (raid or not sourceLine) then
+        tooltip:AddLine(string.format(L["Source: %s"], source), 0.6, 0.6, 0.6, 1)
+    end
+    if phase then
+        local roadmap = string.format(L["OctoWoW roadmap: Phase %d"], phase)
+        if raid and not AtlasLootCharDB.ShowSource then
+            roadmap = roadmap.." ("..raid..")"
+        end
+        tooltip:AddLine(roadmap, 1, 0.82, 0, 1)
+    end
+    tooltip:AddLine(L["Item stats unavailable from the client"], 0.6, 0.6, 0.6, 1)
+end
+
 local function ExtendTooltip(tooltip)
     local line = AtlasLoot.AddItemSourceToTooltip(tooltip, tooltip.itemID)
     tooltip.atlasLootLine = line

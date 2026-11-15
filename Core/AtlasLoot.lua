@@ -278,17 +278,20 @@ end
 function AtlasLoot.ItemsFrame_OnUpdate(self, elapsed)
     if not self.refreshTime then return end
     self.refreshTime = self.refreshTime - elapsed
-    local done = true
+    local expired = self.refreshTime <= 0
+    local done, resolved = true, false
     for item in pairs(self.queue) do
-        if not GetItemInfo(item) then
+        if GetItemInfo(item) then
+            resolved = true
+        else
             done = false
-            break
+            if not expired then break end
         end
     end
-    if done or self.refreshTime <= 0 then
+    if done or expired then
         self.refreshTime = nil
         wipe(self.queue)
-        if self.refresh and self.refresh[1] and self.refresh[2] and self.refresh[3] then
+        if resolved and self.refresh and self.refresh[1] and self.refresh[2] and self.refresh[3] then
             AtlasLoot.ShowItemsFrame(self.refresh[1], self.refresh[2], self.refresh[3])
         end
     end
@@ -902,6 +905,11 @@ function AtlasLoot.ItemButton_OnLoad(self)
 end
 
 local stringArgs = {}
+local function GetTooltipSourcePage(button)
+    local page = AtlasLootItemsFrame and AtlasLootItemsFrame.refresh
+    return button.sourcePage or (page and page[1] and page[2] and page[1].."|"..page[2])
+end
+
 function AtlasLoot.ItemButton_OnEnter(self)
     if not (self.itemID and self.itemID ~= 0) then
         return
@@ -916,8 +924,16 @@ function AtlasLoot.ItemButton_OnEnter(self)
         isItem = true
     end
     if isItem then
-        local name, link, quality = GetItemInfo(self.itemID)
-        local _, _, _, color = GetItemQualityColor(quality or 1)
+        local name, _, quality = GetItemInfo(self.itemID)
+        local lootLink = AtlasLootCharDB.LootlinkTT and LootLink_Database and LootLink_Database[self.itemID]
+        local useItemSync = not AtlasLootCharDB.LootlinkTT and AtlasLootCharDB.ItemSyncTT
+        if not name and not lootLink and not useItemSync then
+            AtlasLootTooltip:SetOwner(self, "ANCHOR_RIGHT", -(self:GetWidth() / 2), 24)
+            AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip, self.itemID, GetTooltipSourcePage(self),
+                self.itemIDName, self.itemIDExtra, self.droprate)
+            AtlasLootTooltip:Show()
+            return
+        end
         -- Lootlink tooltips
         if AtlasLootCharDB.LootlinkTT then
             -- If we have seen the item, use the game tooltip to minimise same name item problems
@@ -933,15 +949,12 @@ function AtlasLoot.ItemButton_OnEnter(self)
                 AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, self.itemID)
                 AtlasLootTooltip:Show()
                 if LootLink_AddItem then
+                    local _, _, _, color = GetItemQualityColor(quality or 1)
                     LootLink_AddItem(name, self.itemID..":0:0:0", color)
                 end
             else
                 AtlasLootTooltip:SetOwner(self, "ANCHOR_RIGHT", -(self:GetWidth() / 2), 24)
-                if LootLink_Database and LootLink_Database[self.itemID] then
-                    LootLink_SetTooltip(AtlasLootTooltip, LootLink_Database[self.itemID][1], 1)
-                else
-                    LootLink_SetTooltip(AtlasLootTooltip, name, 1)
-                end
+                LootLink_SetTooltip(AtlasLootTooltip, lootLink[1], 1)
                 if AtlasLootCharDB.ItemIDs then
                     AtlasLootTooltip:AddLine(L["ItemID:"].." "..self.itemID)
                 end
@@ -967,11 +980,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
             -- Default game tooltips
         else
             AtlasLootTooltip:SetOwner(self, "ANCHOR_RIGHT", -(self:GetWidth() / 2), 24)
-            if GetItemInfo(self.itemID) then
-                AtlasLootTooltip:SetHyperlink("item:"..self.itemID..":0:0:0")
-            else
-                AtlasLootTooltip:SetText(L["Retrieving item information"], RED_FONT_COLOR.r, RED_FONT_COLOR.g, RED_FONT_COLOR.b)
-            end
+            AtlasLootTooltip:SetHyperlink("item:"..self.itemID..":0:0:0")
             if AtlasLootCharDB.ItemIDs then
                 AtlasLootTooltip:AddLine(L["ItemID:"].." "..self.itemID)
             end
@@ -1005,18 +1014,18 @@ function AtlasLoot.ItemButton_OnEnter(self)
         if item and item ~= 0 then
             AtlasLootTooltip2:SetOwner(self, "ANCHOR_NONE")
             AtlasLootTooltip2:SetPoint("TOPLEFT", AtlasLootTooltip, "BOTTOMLEFT", 0, 0)
-            if not AtlasLoot.CacheItem(item) then
-                AtlasLootTooltip2:SetText(L["Retrieving item information"], RED_FONT_COLOR.r, RED_FONT_COLOR.g, RED_FONT_COLOR.b)
-            else
+            if AtlasLoot.CacheItem(item) then
                 AtlasLootTooltip2:SetHyperlink("item:"..item)
                 if extra then
                     AtlasLootTooltip2:AddLine(extra, 1, 1, 1, 1)
                 end
+                if AtlasLootCharDB.ItemIDs then
+                    AtlasLootTooltip2:AddLine(L["ItemID:"].." "..item)
+                end
+                AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, item)
+            else
+                AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip2, item, GetTooltipSourcePage(self))
             end
-            if AtlasLootCharDB.ItemIDs then
-                AtlasLootTooltip2:AddLine(L["ItemID:"].." "..item)
-            end
-            AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, item)
             AtlasLootTooltip2:Show()
         end
     elseif isSpell then
@@ -1106,18 +1115,18 @@ function AtlasLoot.ItemButton_OnEnter(self)
             AtlasLootTooltip2:SetOwner(self, "ANCHOR_NONE")
             AtlasLootTooltip2:SetPoint("TOPLEFT", AtlasLootTooltip, "BOTTOMLEFT", 0, 0)
             AtlasLootTooltip2:ClearLines()
-            if not AtlasLoot.CacheItem(craftItem) then
-                AtlasLootTooltip2:SetText(L["Retrieving item information"], RED_FONT_COLOR.r, RED_FONT_COLOR.g, RED_FONT_COLOR.b)
-            else
+            if AtlasLoot.CacheItem(craftItem) then
                 AtlasLootTooltip2:SetHyperlink("item:"..craftItem)
                 if extra then
                     AtlasLootTooltip2:AddLine(extra, 1, 1, 1, 1)
                 end
+                if AtlasLootCharDB.ItemIDs then
+                    AtlasLootTooltip2:AddLine(L["ItemID:"].." "..craftItem)
+                end
+                AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, craftItem)
+            else
+                AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip2, craftItem, GetTooltipSourcePage(self))
             end
-            if AtlasLootCharDB.ItemIDs then
-                AtlasLootTooltip2:AddLine(L["ItemID:"].." "..craftItem)
-            end
-            AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, craftItem)
             AtlasLootTooltip2:Show()
         end
     end
@@ -1361,12 +1370,16 @@ function AtlasLoot.ContainerItem_OnEnter(self)
     if not itemID then return end
 
     AtlasLootTooltip:SetOwner(self, "ANCHOR_RIGHT", -(self:GetWidth() / 4), -(self:GetHeight() / 4))
-    AtlasLootTooltip:SetHyperlink("item:"..itemID)
-    AtlasLootTooltip.itemID = itemID
-    if AtlasLootCharDB.ItemIDs then
-        AtlasLootTooltip:AddLine(L["ItemID:"].." "..itemID)
+    if GetItemInfo(itemID) then
+        AtlasLootTooltip:SetHyperlink("item:"..itemID)
+        if AtlasLootCharDB.ItemIDs then
+            AtlasLootTooltip:AddLine(L["ItemID:"].." "..itemID)
+        end
+        AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, itemID)
+    else
+        AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip, itemID, GetTooltipSourcePage(self))
     end
-    AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, itemID)
+    AtlasLootTooltip.itemID = itemID
     AtlasLootTooltip:Show()
 end
 

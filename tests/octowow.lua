@@ -8,14 +8,22 @@ AtlasLootCharDB = { WishlistGroupedByDungeon = true }
 AtlasLoot_Data = {}
 RED_FONT_COLOR_CODE = "|cffff2020"
 GREEN_FONT_COLOR_CODE = "|cff00ff00"
+NORMAL_FONT_COLOR_CODE = "|cffffd200"
+ITEM_QUALITY_COLORS = {
+    [0] = { hex = "|cff9d9d9d" }, { hex = "|cffffffff" }, { hex = "|cff1eff00" },
+    { hex = "|cff0070dd" }, { hex = "|cffa335ee" }, { hex = "|cffff8000" }, { hex = "|cffe6cc80" },
+}
 ITEM_SPELL_CHARGES_P1 = "%d Charges"
 ITEM_RANDOM_ENCHANT = "Random Enchantment"
 format = string.format
 getn = table.getn
+tinsert = table.insert
+strlen = string.len
 GetItemInfo = function() end
 DEFAULT_CHAT_FRAME = { AddMessage = function() end }
 
 dofile("Core/HelperFunctions.lua")
+dofile("Core/TextParsing.lua")
 dofile("Core/WishList.lua")
 dofile("Core/Search.lua")
 
@@ -334,9 +342,14 @@ assert(not ok and reason == rendering and AtlasLootCharDB.LastBoss == "SearchRes
     "An older saved search key should open page one without a Lua error")
 
 local row = { itemID = 33218, GetWidth = function() return 30 end }
+local function tooltipContains(tooltip, text)
+    for _, line in ipairs(tooltip.lines) do
+        if string.find(line, text, 1, true) then return true end
+    end
+end
+
 local function assertCapyLine(tooltip)
-    assert(string.find(tooltip.lines[table.getn(tooltip.lines)],
-        "Capy DB only - Skirmisher's Cache (OctoWoW source unverified)", 1, true), "Capy hover note missing")
+    assert(tooltipContains(tooltip, "Capy DB only - Skirmisher's Cache (OctoWoW source unverified)"), "Capy hover note missing")
 end
 
 AtlasLootCharDB.ShowSource = false
@@ -350,7 +363,7 @@ assertCapyLine(ItemRefTooltip)
 ItemRefTooltip:OnHide()
 assert(ItemRefTooltip.itemID == nil and ItemRefTooltip.atlasLootLine == nil, "Hiding the tooltip should clear provenance")
 AtlasLoot.ItemButton_OnEnter(row)
-assert(AtlasLootTooltip.lines[1] == "Retrieving item information", "Uncached item tooltip must retain its status")
+assert(tooltipContains(AtlasLootTooltip, "Item stats unavailable from the client"), "Uncached item tooltip must explain missing stats")
 assertCapyLine(AtlasLootTooltip)
 
 GetItemInfo = function() return "Field Medic's Band" end
@@ -365,5 +378,49 @@ AtlasLootCharDB.ShowSource = true
 AtlasLoot.ItemButton_OnEnter(row)
 assert(string.find(AtlasLootTooltip.lines[1], "Stormwind Vault", 1, true), "Verified source missing from the addon tooltip")
 assert(not string.find(AtlasLootTooltip.lines[1], "Capy", 1, true), "Verified source mislabeled as Capy")
+
+local handwraps = {
+    itemID = 33240,
+    itemIDName = "|cff0070ddFurbolg Medicine Handwraps|r",
+    itemIDExtra = "Hands, Cloth",
+    droprate = "16.24%",
+    sourcePage = "TMHKarrsh|AtlasLootItems",
+    GetWidth = row.GetWidth,
+}
+GetItemInfo = function() end
+AtlasLoot.ItemButton_OnEnter(handwraps)
+for _, text in ipairs({ "Furbolg Medicine Handwraps", "Hands, Cloth", "16.24%", "Karrsh the Sentinel",
+    "OctoWoW roadmap: Phase 5", "Item stats unavailable from the client" }) do
+    assert(tooltipContains(AtlasLootTooltip, text), "Missing uncached Timbermaw tooltip field: "..text)
+end
+assert(not tooltipContains(AtlasLootTooltip, "Retrieving item information"), "Future items should show a catalog preview")
+GetItemInfo = function() return "Furbolg Medicine Handwraps", "item:33240:0:0:0", 3 end
+AtlasLoot.ItemButton_OnEnter(handwraps)
+assert(not tooltipContains(AtlasLootTooltip, "Item stats unavailable from the client"), "Cached items must use the client tooltip")
+
+assert(AtlasLoot.GetOctoLootPhase("TMHKarrsh|AtlasLootItems", 33240) == 5, "Missing roadmap mapping for Timbermaw raid")
+assert(not AtlasLoot.GetOctoLootPhase("Timbermaw|AtlasLootRepItems", 16768), "Timbermaw reputation should not inherit the raid phase")
+assert(not AtlasLoot.GetOctoLootPhase("LKHGrizikil|AtlasLootItems", 61251), "Lower Karazhan should not inherit the Tower's phase")
+assert(not AtlasLoot.GetOctoLootPhase("KARASET|MENUS", 61251), "The mixed Karazhan set menu should respect the item's source")
+
+GetItemInfo = function() end
+AtlasLoot.ContainerItem_OnEnter({
+    itemID = 22428, sourcePage = "T3SET|MENUS",
+    GetWidth = row.GetWidth, GetHeight = row.GetWidth,
+})
+assert(tooltipContains(AtlasLootTooltip, "Redemption Helm") and tooltipContains(AtlasLootTooltip, "OctoWoW roadmap: Phase 6"),
+    "Set drawers should use the catalog item name and raid phase when the cache is empty")
+
+local showItemsFrame = AtlasLoot.ShowItemsFrame
+local refreshed = 0
+AtlasLoot.ShowItemsFrame = function() refreshed = refreshed + 1 end
+local waiting = { refreshTime = 1, queue = { [33240] = true }, refresh = { "TMHKarrsh", "AtlasLootItems", "Karrsh" } }
+AtlasLoot.ItemsFrame_OnUpdate(waiting, 2)
+assert(refreshed == 0 and not waiting.refreshTime and not next(waiting.queue), "Expired requests must stop when the cache has no new data")
+waiting.refreshTime, waiting.queue = 1, { [33240] = true, [33241] = true }
+GetItemInfo = function(id) if id == 33240 then return "Furbolg Medicine Handwraps" end end
+AtlasLoot.ItemsFrame_OnUpdate(waiting, 2)
+assert(refreshed == 1, "Items that resolve before the deadline should refresh the page")
+AtlasLoot.ShowItemsFrame = showItemsFrame
 
 print(string.format("OctoWoW integration passed for %d quest pages, %d catalog items, Blackwing Lair drops and 1 Capy reference.", questPages, questItems + extraItems))

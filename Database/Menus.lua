@@ -23,6 +23,7 @@ AtlasLoot_Data.MENUS = {
     OCTOMENU = {
         { 1, "OctoChallengeItems", "INV_Jewelry_Ring_33", L["Challenge Rewards"] },
         { 3, "OctoVendorItems", "INV_Sword_10", L["Vendor Items"] },
+        { 5, "OctoCapyReferences", "INV_Misc_Note_01", L["Capy DB References"] },
     },
     RARESPAWNSMENU1 = {
         { 1, "EarthcallerRezengal", "Ability_Hunter_SniperShot", WHITE.."[17]|r "..L["Earthcaller Rezengal"], ORANGE..L["Stonetalon Mountains"] },
@@ -602,6 +603,7 @@ AtlasLoot_HewdropDown = {
         ["OCTOMENU"] = {
             { { L["Challenge Rewards"], "OctoChallengeItems" }, },
             { { L["Vendor Items"], "OctoVendorItems" }, },
+            { { L["Capy DB References"], "OctoCapyReferences" }, },
         },
     },
     {

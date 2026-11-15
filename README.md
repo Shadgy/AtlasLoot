@@ -1,13 +1,13 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.1 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.2 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
 installed, back up its folder and use this version in its place. The addon keeps
 the same folder name, settings and bookmarks.
 
-## OctoWoW data in 4.2.1
+## OctoWoW data in 4.2.2
 
 - **Dungeons & Raids → Quest Rewards** lists 79 pieces of equipment across
   Frostmane Hollow, Blackfathom Deeps, Windhorn Canyon, Dragonmaw Retreat,
@@ -27,9 +27,15 @@ the same folder name, settings and bookmarks.
   · [Shen'dralar Provisioner](https://octowow.st/db/?npc=14371)
   · [Elisandra Spellbinder](https://octowow.st/db/?npc=80945).
 
+- **OctoWoW → Capy DB References** lists Field Medic's Band, which can also be
+  found with Search. Its tooltip marks Skirmisher's Cache as a Capy-only
+  acquisition lead with no confirmed OctoWoW source. The note stays visible
+  when source tooltips are turned off. [Capy item page](https://database.capycraft.io/item/33218)
+  · [OctoWoW item page](https://octowow.st/db/?item=33218).
+
 The catalog uses the AshenBuilds Octo item audit and the server's quest reward
-records. Items with an unresolved Octo acquisition route remain outside this
-update.
+records. The Capy reference is kept on its own page outside the verified loot
+tables.
 
 Run the offline integration checks from the source checkout with Lua 5.0.3.
 

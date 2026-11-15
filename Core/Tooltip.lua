@@ -1,5 +1,7 @@
 -- extra info on GameTooltip and ItemRefTooltip
+local L = AtlasLoot.L
 local GREY = "|cff999999"
+local GOLD = "|cffffd200"
 
 local original_SetTooltipMoney = SetTooltipMoney
 function SetTooltipMoney(frame, money)
@@ -10,21 +12,31 @@ function SetTooltipMoney(frame, money)
     end
 end
 
+function AtlasLoot.AddItemSourceToTooltip(tooltip, itemID)
+    itemID = tonumber(itemID)
+    if not itemID then return end
+
+    local sources = AtlasLoot_Data.AtlasLootSources
+    local capySources = AtlasLoot_Data.AtlasLootCapySources
+    local source = sources and sources[itemID]
+    local capySource = capySources and capySources[itemID]
+    local line
+    if source and AtlasLootCharDB.ShowSource then
+        line = GREY..source.."|r"
+    elseif not source and capySource then
+        line = GOLD..string.format(L["Capy DB only - %s (OctoWoW source unverified)"], capySource).."|r"
+    end
+    if line then
+        tooltip:AddLine(line, 1, 1, 1, 1)
+    end
+    return line
+end
+
 local function ExtendTooltip(tooltip)
-    if AtlasLootCharDB.ShowSource then
-        local itemID = tonumber(tooltip.itemID)
-        if itemID then
-            local str
-            local source = AtlasLoot_Data["AtlasLootSources"][itemID]
-            if source then
-                str = GREY..source.."|r"
-            end
-            if str then
-                tooltip:AddLine(str)
-                tooltip.atlasLootLine = str
-                tooltip:Show()
-            end
-        end
+    local line = AtlasLoot.AddItemSourceToTooltip(tooltip, tooltip.itemID)
+    tooltip.atlasLootLine = line
+    if line then
+        tooltip:Show()
     end
     local money = tonumber(tooltip.tooltipMoney) or 0
     if money > 0 then

@@ -2,6 +2,7 @@
     ["OCTOMENU"] = { Back_Page = "MAINMENU" },
     ["OctoChallengeItems"] = { Back_Page = "OCTOMENU" },
     ["OctoVendorItems"] = { Back_Page = "OCTOMENU" },
+    ["OctoCapyReferences"] = { Back_Page = "OCTOMENU" },
 
     -- Dungeons & Raids
     ["DUNGEONSMENU1"] = {

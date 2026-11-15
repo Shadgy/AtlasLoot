@@ -1,5 +1,11 @@
 local L = AtlasLoot.L
 
+-- A Capy source describes its own realm; the item itself is listed by OctoWoW.
+-- https://database.capycraft.io/item/33218
+AtlasLoot_Data.AtlasLootCapySources = {
+    [33218] = "Skirmisher's Cache",
+}
+
 AtlasLoot_Data["AtlasLootSources"] = {
     -- OctoWoW vendors and challenges
     [55055] = L["Dire Maul (West)"].." - "..L["Shen'dralar Provisioner"].." ("..L["Exalted"]..")",

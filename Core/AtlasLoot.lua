@@ -916,6 +916,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
                 if self.droprate then
                     AtlasLootTooltip:AddLine(L["Drop Rate: "]..self.droprate, 1, 1, 0)
                 end
+                AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, self.itemID)
                 AtlasLootTooltip:Show()
                 if LootLink_AddItem then
                     LootLink_AddItem(name, self.itemID..":0:0:0", color)
@@ -933,6 +934,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
                 if self.droprate then
                     AtlasLootTooltip:AddLine(L["Drop Rate: "]..self.droprate, 1, 1, 0, 1)
                 end
+                AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, self.itemID)
                 AtlasLootTooltip:Show()
             end
             -- Item Sync tooltips
@@ -943,6 +945,9 @@ function AtlasLoot.ItemButton_OnEnter(self)
             end
             if self.droprate then
                 GameTooltip:AddLine(L["Drop Rate: "]..self.droprate, 1, 1, 0)
+            end
+            if tonumber(GameTooltip.itemID) ~= tonumber(self.itemID) or not GameTooltip.atlasLootLine then
+                AtlasLoot.AddItemSourceToTooltip(GameTooltip, self.itemID)
             end
             GameTooltip:Show()
             -- Default game tooltips
@@ -959,6 +964,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
             if self.droprate then
                 AtlasLootTooltip:AddLine(L["Drop Rate: "]..self.droprate, 1, 1, 0)
             end
+            AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, self.itemID)
             AtlasLootTooltip:Show()
         end
     elseif isEnchant then
@@ -996,6 +1002,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
             if AtlasLootCharDB.ItemIDs then
                 AtlasLootTooltip2:AddLine(L["ItemID:"].." "..item)
             end
+            AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, item)
             AtlasLootTooltip2:Show()
         end
     elseif isSpell then
@@ -1096,6 +1103,7 @@ function AtlasLoot.ItemButton_OnEnter(self)
             if AtlasLootCharDB.ItemIDs then
                 AtlasLootTooltip2:AddLine(L["ItemID:"].." "..craftItem)
             end
+            AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip2, craftItem)
             AtlasLootTooltip2:Show()
         end
     end
@@ -1344,6 +1352,7 @@ function AtlasLoot.ContainerItem_OnEnter(self)
     if AtlasLootCharDB.ItemIDs then
         AtlasLootTooltip:AddLine(L["ItemID:"].." "..itemID)
     end
+    AtlasLoot.AddItemSourceToTooltip(AtlasLootTooltip, itemID)
     AtlasLootTooltip:Show()
 end
 

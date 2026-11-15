@@ -161,4 +161,82 @@ for id = 58251, 58259 do
     checkSource(id, "Elisandra Spellbinder")
 end
 
-print(string.format("OctoWoW integration passed for %d quest pages and %d new items.", questPages, questItems + extraItems))
+checkRegistration("OctoCapyReferences", "AtlasLootWorldEvents")
+assert(linksTo(AtlasLoot_Data.MENUS.OCTOMENU, "OctoCapyReferences"), "Missing Capy DB references menu entry")
+assert(AtlasLoot_ButtonRegistry.OctoCapyReferences.Back_Page == "OCTOMENU", "Missing Capy DB return link")
+assert(AtlasLoot_Data.AtlasLootSources[33218] == nil, "Capy lead must not enter verified sources")
+assert(AtlasLoot_Data.AtlasLootCapySources[3008] == nil and AtlasLoot_Data.AtlasLootCapySources[7338] == nil,
+    "Independently verified items must not be labeled Capy-only")
+AtlasLoot.Search("Field Medic's Band")
+local found, _, _, _, sourcePage = AtlasLoot.GetOriginalDataFromSearchResult(33218)
+assert(found == 33218 and sourcePage == "OctoCapyReferences|AtlasLootWorldEvents", "Capy reference is not searchable")
+
+local function fakeTooltip()
+    return {
+        GetFrameType = function() return "GameTooltip" end,
+        RegisterEvent = function() end,
+        SetScript = function(self, name, script) self[name] = script end,
+        GetScript = function(self, name) return self[name] end,
+        SetOwner = function(self) self.lines = {} end,
+        SetHyperlink = function(self) self.lines = {} end,
+        SetText = function(self, line) self.lines = { line } end,
+        AddLine = function(self, line) table.insert(self.lines, line) end,
+        Show = function() end,
+        IsOwned = function() return false end,
+    }
+end
+
+GetAddOnMetadata = function() return "4.2.2" end
+AceLibrary = function() return {} end
+StaticPopupDialogs = {}
+SlashCmdList = {}
+CreateFrame = fakeTooltip
+SetTooltipMoney = function() end
+GetItemQualityColor = function() return 1, 1, 1, "|cffffffff" end
+RED_FONT_COLOR = { r = 1, g = 0, b = 0 }
+GameTooltip = fakeTooltip()
+ItemRefTooltip = fakeTooltip()
+AtlasLootTooltip = fakeTooltip()
+AtlasLootTooltip2 = fakeTooltip()
+
+local savedData, savedSettings = AtlasLoot_Data, AtlasLootCharDB
+dofile("Core/AtlasLoot.lua")
+dofile("Core/Tooltip.lua")
+ItemRefTooltip:SetHyperlink("item:33218:0:0:0")
+assert(table.getn(ItemRefTooltip.lines) == 0, "Tooltip hook should tolerate uninitialized source tables")
+AtlasLoot_Data, AtlasLootCharDB = savedData, savedSettings
+
+local row = { itemID = 33218, GetWidth = function() return 30 end }
+local function assertCapyLine(tooltip)
+    assert(string.find(tooltip.lines[table.getn(tooltip.lines)],
+        "Capy DB only - Skirmisher's Cache (OctoWoW source unverified)", 1, true), "Capy hover note missing")
+end
+
+AtlasLootCharDB.ShowSource = false
+ItemRefTooltip:SetHyperlink("item:33218:0:0:0")
+assertCapyLine(ItemRefTooltip)
+ItemRefTooltip:SetHyperlink("item:60622:0:0:0")
+assert(table.getn(ItemRefTooltip.lines) == 0 and ItemRefTooltip.atlasLootLine == nil,
+    "Hovering a different item should clear the previous Capy note")
+ItemRefTooltip:SetHyperlink("item:33218:0:0:0")
+assertCapyLine(ItemRefTooltip)
+ItemRefTooltip:OnHide()
+assert(ItemRefTooltip.itemID == nil and ItemRefTooltip.atlasLootLine == nil, "Hiding the tooltip should clear provenance")
+AtlasLoot.ItemButton_OnEnter(row)
+assert(AtlasLootTooltip.lines[1] == "Retrieving item information", "Uncached item tooltip must retain its status")
+assertCapyLine(AtlasLootTooltip)
+
+GetItemInfo = function() return "Field Medic's Band" end
+AtlasLoot.ItemButton_OnEnter(row)
+assert(table.getn(AtlasLootTooltip.lines) == 1, "Cached Capy tooltip should show just one source note")
+assertCapyLine(AtlasLootTooltip)
+
+row.itemID = 60622
+AtlasLoot.ItemButton_OnEnter(row)
+assert(table.getn(AtlasLootTooltip.lines) == 0, "Verified source should respect the tooltip setting")
+AtlasLootCharDB.ShowSource = true
+AtlasLoot.ItemButton_OnEnter(row)
+assert(string.find(AtlasLootTooltip.lines[1], "Stormwind Vault", 1, true), "Verified source missing from the addon tooltip")
+assert(not string.find(AtlasLootTooltip.lines[1], "Capy", 1, true), "Verified source mislabeled as Capy")
+
+print(string.format("OctoWoW integration passed for %d quest pages, %d new items and 1 Capy reference.", questPages, questItems + extraItems))

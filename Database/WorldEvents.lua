@@ -14,6 +14,9 @@ AtlasLoot_Data["AtlasLootWorldEvents"] = {
         { 4, 0, "", "=q6=Urtharo", "=ds=Orgrimmar" },
         { 5, 0, "", "=q6=Wallace the Blind", "=ds=Silverpine Forest" },
     },
+    OctoCapyReferences = {
+        { 1, 33218, "INV_Jewelry_Ring_30", "=q3=Field Medic's Band", "=ds="..L["OctoWoW source unverified"] },
+    },
     AbyssalTemplars = {
         { 1, 0, "", "=q6=#x80#", "=q1=#j15#" },
         { 2, 20657, "INV_Weapon_ShortBlade_27", "=q3=Crystal Tipped Stiletto", "=ds=#h1#, #w4#", "2.31%" },

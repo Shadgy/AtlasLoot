@@ -19,6 +19,7 @@ AtlasLoot_TableNames = {
     ["OCTOMENU"] = { L["OctoWoW"], "MENUS" },
     ["OctoChallengeItems"] = { L["Challenge Rewards"], "AtlasLootWorldEvents", L["OctoWoW"] },
     ["OctoVendorItems"] = { L["Vendor Items"], "AtlasLootWorldEvents", L["OctoWoW"] },
+    ["OctoCapyReferences"] = { L["Capy DB References"], "AtlasLootWorldEvents", L["OctoWoW"] },
     -- Keys
     ["VanillaKeys"] = { L["Keys"], "AtlasLootItems" },
     -- Timbermaw Hold

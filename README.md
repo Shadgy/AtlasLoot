@@ -1,11 +1,23 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.3 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.4 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
 installed, back up its folder and use this version in its place. The addon keeps
 the same folder name, settings and bookmarks.
+
+To add the fork in OctoLauncher, use the repository URL
+<https://github.com/Shadgy/AtlasLoot>.
+
+## OctoWoW data in 4.2.4
+
+- Added audited loot from raids, dungeon bosses, chests and regular enemies.
+  **Hexxer's Ward** (`83005`) is listed under Jin'do as a quest objective.
+- Expanded the **OctoWoW** menu with quest and challenge rewards, recipe and
+  vendor sources, seasonal rewards and world drops.
+- Global Search includes individual pieces inside set menus. Selecting a result
+  from a set opens its source menu and expands the matching set.
 
 ## Blackwing Lair in 4.2.3
 

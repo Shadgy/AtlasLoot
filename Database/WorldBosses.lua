@@ -1,3 +1,5 @@
+local L = AtlasLoot.L
+
 AtlasLootBossButtons = AtlasLootBossButtons or {}
 
 AtlasLootBossButtons.FourDragons = {
@@ -161,6 +163,26 @@ AtlasLoot_Data["AtlasLootWBItems"] = {
         { 18, 18609, "INV_Staff_12", "=q4=Anathema", "=q1=#m4# =ds=#w9# =q9=#c5#" },
         { 20, 83545, "inv_scroll_04", "=q4=Pattern: Robe of Sacrifice", "=ds=#sr# =so1=300 =so2=320 =so3=330 =so4=340", "40%" },
         { 21, 65003, "inv_chest_cloth_09", "=q4=Robe of Sacrifice", "=ds=#s5#, #a1#", "40%" },
+        { 22, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "8.4337%" },
+        { 23, 17963, "INV_Misc_Bag_10_Green", "=q2=Green Sack of Gems", "=ds=#m23# =q2=#e33#", "12.0482%" },
+        { 24, 17964, "INV_Misc_Bag_10_Black", "=q2=Gray Sack of Gems", "=ds=#m23# =q2=#e33#", "15.6627%" },
+        { 25, 17965, "INV_Misc_Bag_10", "=q2=Yellow Sack of Gems", "=ds=#m23# =q2=#e33#", "1.2048%" },
+        { 26, 17969, "INV_Misc_Bag_10_Red", "=q2=Red Sack of Gems", "=ds=#m23# =q2=#e33#", "13.253%" },
+        { 27, 56025, "INV_Misc_Note_01", "=q2=Plans: Emerald Monarch's Glow", "=ds=#p18# (300)", "1.08%" },
+        { 28, 56027, "INV_Misc_Note_01", "=q2=Plans: Arcanum Baton", "=ds=#p18# (300)", "1.08%" },
+        { 29, 70103, "INV_Misc_Note_01", "=q2=Plans: Prism Amulet", "=ds=#p18# (265)", "2.4%" },
+        { 30, 70106, "INV_Misc_Note_01", "=q2=Plans: Voidheart Charm", "=ds=#p18# (280)", "1.08%" },
+        { 19, 70109, "INV_Misc_Note_01", "=q2=Plans: Stormcloud Sigil", "=ds=#p18# (290)", "1.08%" },
+        { 15, 70125, "INV_Misc_Note_01", "=q2=Plans: Crystalfire Armlets", "=ds=#p18# (255)", "2.4%" },
+        { 14, 70126, "INV_Misc_Note_01", "=q2=Plans: Cinderfall Band", "=ds=#p18# (260)", "2.4%" },
+        { 13, 70161, "INV_Misc_Note_01", "=q2=Plans: Gloomy Diamond Gemstone", "=ds=#p18# (260)", "2.4%" },
+        { 12, 70164, "INV_Misc_Note_01", "=q2=Plans: Tempered Azerothian Gemstone", "=ds=#p18# (275)", "2.4%" },
+        { 6, "KKazzakOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    KKazzakOctoExtra = {
+        { 1, 70169, "INV_Misc_Note_01", "=q2=Plans: Beautiful Diamond Gemstone", "=ds=#p18# (270)", "2.4%" },
+        { 2, 70200, "INV_Misc_Note_01", "=q2=Plans: Dreary Opal Gemstone", "=ds=#p18# (270)", "2.4%" },
+        { 3, 70207, "INV_Misc_Note_01", "=q2=Plans: Spellweaver Pendant", "=ds=#p18# (265)", "2.4%" },
     },
     DTaerar = {
         { 1, 20633, "INV_Shoulder_29", "=q4=Unnatural Leather Spaulders", "=ds=#s3#, #a2#", "17%" },
@@ -266,6 +288,11 @@ AtlasLoot_Data["AtlasLootWBItems"] = {
         { 17, 18714, "INV_Misc_Quiver_03", "=q4=Ancient Sinew Wrapped Lamina", "=q1=#m4# =ds=#m12# #e9# =q14=#c2#" },
         { 19, 83544, "inv_scroll_04", "=q4=Pattern: Stormscale Leggings", "=ds=#sr# =so1=300 =so2=320 =so3=330 =so4=340", "40%" },
         { 20, 65006, "inv_pants_mail_15", "=q4=Pattern: Stormscale Leggings", "=ds=#s11#, #a3#" },
+        { 21, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 22, 17963, "INV_Misc_Bag_10_Green", "=q2=Green Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 23, 17964, "INV_Misc_Bag_10_Black", "=q2=Gray Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 24, 17965, "INV_Misc_Bag_10", "=q2=Yellow Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 25, 17969, "INV_Misc_Bag_10_Red", "=q2=Red Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
     },
     ASpiritA = {
         { 1, 20949, "INV_Letter_16", "=q1=Magical Ledger", "=ds=#m2#" },

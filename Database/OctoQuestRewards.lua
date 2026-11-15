@@ -176,7 +176,7 @@ registerRewards("TCGQuestRewards", "The Crescent Grove", "TheCrescentGrove", "TC
     } },
 })
 
-registerRewards("SWRQuestRewards", "Stormwrought Ruins", "StormwroughtRuins", "SWRTrash", {
+registerRewards("SWRQuestRewards", "Stormwrought Ruins", "StormwroughtRuins", "SWRTrashOctoExtra", {
     -- 41760
     { "Skull And Bones", "Both factions", 28, false, {
         { 58073, "INV_Misc_Rune_01", "=q2=Grahan Family Seal", "=ds=#s14#" },

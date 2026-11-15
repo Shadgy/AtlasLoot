@@ -342,6 +342,11 @@
     ["SWRTrash"] = {
         Prev_Page = "SWRMergothid",
         Back_Page = "DUNGEONSMENU1",
+        Next_Page = "SWRTrashOctoExtra",
+    },
+    ["SWRTrashOctoExtra"] = {
+        Prev_Page = "SWRTrash",
+        Back_Page = "DUNGEONSMENU1",
     },
 
     -- Hateforge Quarry
@@ -486,11 +491,16 @@
     },
     ["SWVVaultArmoryEquipment"] = {
         Prev_Page = "SWVVolkanCruelblade",
+        Next_Page = "SWVArcaneIntricacies",
+        Back_Page = "DUNGEONSMENU2",
+    },
+    ["SWVArcaneIntricacies"] = {
         Next_Page = "SWVTrash",
+        Prev_Page = "SWVVaultArmoryEquipment",
         Back_Page = "DUNGEONSMENU2",
     },
     ["SWVTrash"] = {
-        Prev_Page = "SWVVaultArmoryEquipment",
+        Prev_Page = "SWVArcaneIntricacies",
         Back_Page = "DUNGEONSMENU2",
     },
 
@@ -515,12 +525,22 @@
         Back_Page = "DUNGEONSMENU1",
     },
     ["TCGMasterRaxxieth"] = {
-        Next_Page = "TCGTrash",
+        Next_Page = "TCGWardens",
         Prev_Page = "TCGFenektistheDeceiver",
         Back_Page = "DUNGEONSMENU1",
     },
-    ["TCGTrash"] = {
+    ["TCGWardens"] = {
+        Next_Page = "TCGKalanarStrongbox",
         Prev_Page = "TCGMasterRaxxieth",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["TCGKalanarStrongbox"] = {
+        Next_Page = "TCGTrash",
+        Prev_Page = "TCGWardens",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["TCGTrash"] = {
+        Prev_Page = "TCGKalanarStrongbox",
         Back_Page = "DUNGEONSMENU1",
     },
 
@@ -606,11 +626,26 @@
     },
     ["GCHarlowFamilyChest"] = {
         Prev_Page = "GCHorsemasterLevvin",
+        Next_Page = "GCHarlows",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["GCHarlows"] = {
+        Next_Page = "GCDawnstonePlans",
+        Prev_Page = "GCHarlowFamilyChest",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["GCDawnstonePlans"] = {
+        Next_Page = "GCHydromancy",
+        Prev_Page = "GCHarlows",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["GCHydromancy"] = {
         Next_Page = "GCGennGreymane",
+        Prev_Page = "GCDawnstonePlans",
         Back_Page = "DUNGEONSMENU1",
     },
     ["GCGennGreymane"] = {
-        Prev_Page = "GCHarlowFamilyChest",
+        Prev_Page = "GCHydromancy",
         Next_Page = "GCTrash",
         Back_Page = "DUNGEONSMENU1",
     },
@@ -1071,13 +1106,18 @@
     --     Back_Page = "DUNGEONSMENU2";
     -- };
     ["MCGarr"] = {
-        Next_Page = "MCShazzrah",
+        Next_Page = "MCGarrOctoExtra",
         Prev_Page = "MCMagmadar",
+        Back_Page = "DUNGEONSMENU2",
+    },
+    ["MCGarrOctoExtra"] = {
+        Next_Page = "MCShazzrah",
+        Prev_Page = "MCGarr",
         Back_Page = "DUNGEONSMENU2",
     },
     ["MCShazzrah"] = {
         Next_Page = "MCGeddon",
-        Prev_Page = "MCGarr",
+        Prev_Page = "MCGarrOctoExtra",
         Back_Page = "DUNGEONSMENU2",
     },
     ["MCGeddon"] = {
@@ -1116,12 +1156,17 @@
         Back_Page = "DUNGEONSMENU2",
     },
     ["MCTrashMobs"] = {
-        Next_Page = "MCRANDOMBOSSDROPS",
+        Next_Page = "MCTrashMobsOctoExtra",
         Prev_Page = "MCRagnaros",
         Back_Page = "DUNGEONSMENU2",
     },
-    ["MCRANDOMBOSSDROPS"] = {
+    ["MCTrashMobsOctoExtra"] = {
+        Next_Page = "MCRANDOMBOSSDROPS",
         Prev_Page = "MCTrashMobs",
+        Back_Page = "DUNGEONSMENU2",
+    },
+    ["MCRANDOMBOSSDROPS"] = {
+        Prev_Page = "MCTrashMobsOctoExtra",
         Back_Page = "DUNGEONSMENU2",
     },
 
@@ -1345,33 +1390,58 @@
         Back_Page = "DUNGEONSMENU1",
     },
     ["SCHOLOInstructorMalicia"] = {
-        Next_Page = "SCHOLODoctorTheolenKrastinov",
+        Next_Page = "SCHOLOInstructorMaliciaOctoExtra",
         Prev_Page = "SCHOLOKormok",
         Back_Page = "DUNGEONSMENU1",
     },
-    ["SCHOLODoctorTheolenKrastinov"] = {
-        Next_Page = "SCHOLOLorekeeperPolkelt",
+    ["SCHOLOInstructorMaliciaOctoExtra"] = {
+        Next_Page = "SCHOLODoctorTheolenKrastinov",
         Prev_Page = "SCHOLOInstructorMalicia",
         Back_Page = "DUNGEONSMENU1",
     },
-    ["SCHOLOLorekeeperPolkelt"] = {
-        Next_Page = "SCHOLOTheRavenian",
+    ["SCHOLODoctorTheolenKrastinov"] = {
+        Next_Page = "SCHOLODoctorTheolenKrastinovOctoExtra",
+        Prev_Page = "SCHOLOInstructorMaliciaOctoExtra",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["SCHOLODoctorTheolenKrastinovOctoExtra"] = {
+        Next_Page = "SCHOLOLorekeeperPolkelt",
         Prev_Page = "SCHOLODoctorTheolenKrastinov",
         Back_Page = "DUNGEONSMENU1",
     },
-    ["SCHOLOTheRavenian"] = {
-        Next_Page = "SCHOLOLordAlexeiBarov",
+    ["SCHOLOLorekeeperPolkelt"] = {
+        Next_Page = "SCHOLOLorekeeperPolkeltOctoExtra",
+        Prev_Page = "SCHOLODoctorTheolenKrastinovOctoExtra",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["SCHOLOLorekeeperPolkeltOctoExtra"] = {
+        Next_Page = "SCHOLOTheRavenian",
         Prev_Page = "SCHOLOLorekeeperPolkelt",
         Back_Page = "DUNGEONSMENU1",
     },
-    ["SCHOLOLordAlexeiBarov"] = {
-        Next_Page = "SCHOLOLadyIlluciaBarov",
+    ["SCHOLOTheRavenian"] = {
+        Next_Page = "SCHOLOTheRavenianOctoExtra",
+        Prev_Page = "SCHOLOLorekeeperPolkeltOctoExtra",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["SCHOLOTheRavenianOctoExtra"] = {
+        Next_Page = "SCHOLOLordAlexeiBarov",
         Prev_Page = "SCHOLOTheRavenian",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["SCHOLOLordAlexeiBarov"] = {
+        Next_Page = "SCHOLOLordAlexeiBarovOctoExtra",
+        Prev_Page = "SCHOLOTheRavenianOctoExtra",
+        Back_Page = "DUNGEONSMENU1",
+    },
+    ["SCHOLOLordAlexeiBarovOctoExtra"] = {
+        Next_Page = "SCHOLOLadyIlluciaBarov",
+        Prev_Page = "SCHOLOLordAlexeiBarov",
         Back_Page = "DUNGEONSMENU1",
     },
     ["SCHOLOLadyIlluciaBarov"] = {
         Next_Page = "SCHOLODarkmasterGandling",
-        Prev_Page = "SCHOLOLordAlexeiBarov",
+        Prev_Page = "SCHOLOLordAlexeiBarovOctoExtra",
         Back_Page = "DUNGEONSMENU1",
     },
     ["SCHOLODarkmasterGandling"] = {
@@ -1786,13 +1856,18 @@
         Back_Page = "DUNGEONSMENU2",
     },
     ["ZGHakkar"] = {
-        Next_Page = "ZGShared",
+        Next_Page = "ZGJamwahli",
         Prev_Page = "ZGJindo",
+        Back_Page = "DUNGEONSMENU2",
+    },
+    ["ZGJamwahli"] = {
+        Next_Page = "ZGShared",
+        Prev_Page = "ZGHakkar",
         Back_Page = "DUNGEONSMENU2",
     },
     ["ZGShared"] = {
         Next_Page = "ZGTrash1",
-        Prev_Page = "ZGHakkar",
+        Prev_Page = "ZGJamwahli",
         Back_Page = "DUNGEONSMENU2",
     },
     ["ZGTrash1"] = {
@@ -2468,6 +2543,11 @@
     ["Onyxia"] = {
         Prev_Page = "Axelus",
         Back_Page = "DUNGEONSMENU2",
+        Next_Page = "OnyxiaExtra",
+    },
+    ["OnyxiaExtra"] = {
+        Prev_Page = "Onyxia",
+        Back_Page = "DUNGEONSMENU2",
     },
 
     -- World Bosses
@@ -2496,13 +2576,18 @@
         Back_Page = "WORLDBOSSMENU",
     },
     ["KKazzak"] = {
-        Next_Page = "Nerubian",
+        Next_Page = "KKazzakOctoExtra",
         Prev_Page = "DYsondre",
+        Back_Page = "WORLDBOSSMENU",
+    },
+    ["KKazzakOctoExtra"] = {
+        Next_Page = "Nerubian",
+        Prev_Page = "KKazzak",
         Back_Page = "WORLDBOSSMENU",
     },
     ["Nerubian"] = {
         Next_Page = "Reaver",
-        Prev_Page = "KKazzak",
+        Prev_Page = "KKazzakOctoExtra",
         Back_Page = "WORLDBOSSMENU",
     },
     ["Reaver"] = {

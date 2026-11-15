@@ -774,6 +774,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 110, "INV_Weapon_ShortBlade_07", "=q3=Rak'uhz the Coldbinder", "#h3#, #w10#", "33.31%" },
         { 2, 116, "INV_Belt_03", "=q3=Belt of Binding", "#s10#, #a2#", "33.85%" },
         { 3, 126, "INV_Jewelry_Ring_28", "=q3=Band of Hailar", "#s13#", "32.84%" },
+        { 4, 6706, "INV_Jewelry_Talisman_08", "=q2=Proof of Vindication", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Windhorn Canyon
     WHCPathun = {
@@ -821,6 +822,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 33046, "INV_Shield_06", "=q3=Canyon's Barricade", "#h4#, #w8#", "24.94%" },
         { 5, 33048, "INV_Misc_Gem_Pearl_06", "=q3=Heart of Windhorn", "#s14#", "25.26%" },
         { 7, 70243, "INV_Scroll_06", "=q3=Pattern: Grimtotem Bracers", "#p7# (125)", "6.05%" },
+        { 8, 6706, "INV_Jewelry_Talisman_08", "=q2=Proof of Vindication", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Blackwing Lair
     BWLRazorgore = {
@@ -1066,6 +1068,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 24, 17077, "INV_Staff_13", "=q4=Crimson Shocker", "=ds=#w12#", "5%" },
         { 25, 18878, "INV_Weapon_ShortBlade_07", "=q4=Sorcerous Dagger", "=ds=#h3#, #w4#", "5%" },
         { 27, 41988, "INV_Misc_MonsterScales_15", "=q1=Molten Scale", "#m3#", "100%" },
+        { 28, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 29, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
+        { 30, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#", "30%" },
     },
     MCLucifron = {
         { 1, 16800, "INV_Boots_07", "=q4=Arcanist Boots", "=ds=#s12#, #a1# =q10=#c3#", "20%", nil, { { 47085, }, }, },
@@ -1086,6 +1091,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 17077, "INV_Staff_13", "=q4=Crimson Shocker", "=ds=#w12#", "4%" },
         { 26, 18878, "INV_Weapon_ShortBlade_07", "=q4=Sorcerous Dagger", "=ds=#h3#, #w4#", "4%" },
         { 30, 16665, "INV_Misc_Book_11", "=q2=Tome of Tranquilizing Shot", "=ds=#e20# =q14=#c2#", "100%" },
+        { 29, 17329, "INV_Gauntlets_26", "=q2=Hand of Lucifron", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 28, 7068, "Spell_Fire_Fire", "=q2=Elemental Fire", "=ds=#e12#", "30%" },
+        { 27, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 15, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
     },
     MCMagmadar = {
         { 1, 16814, "INV_Pants_08", "=q4=Pants of Prophecy", "=ds=#s11#, #a1# =q9=#c5#", "20%", nil, { { 47204, }, }, },
@@ -1159,6 +1168,13 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 17105, "INV_Hammer_05", "=q4=Aurastone Hammer", "=ds=#h1#, #w6#", "20%" },
         { 29, 18832, "INV_Sword_15", "=q4=Brutality Blade", "=ds=#h1#, #w10#", "20%" },
         { 30, 18822, "INV_Sword_28", "=q4=Obsidian Edged Blade", "=ds=#h2#, #w10#", "5%" },
+        { 12, 41378, "INV_Spear_01", "=q2=Glimmering Shard", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 7075, "INV_Stone_05", "=q2=Core of Earth", "=ds=#e12#", "30%" },
+        { 10, "MCGarrOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    MCGarrOctoExtra = {
+        { 1, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#", "40%" },
+        { 2, 8150, "INV_Misc_Dust_02", "=q2=Deeprock Salt", "=ds=#e12#", "30%" },
     },
     MCShazzrah = {
         { 1, 16811, "INV_Boots_07", "=q4=Boots of Prophecy", "=ds=#s12#, #a1# =q9=#c5#", "25%", nil, { { 47205, }, }, },
@@ -1177,6 +1193,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 23, 19147, "INV_Jewelry_Ring_38", "=q4=Ring of Spell Power", "=ds=#s13#", "3%" },
         { 24, 17077, "INV_Staff_13", "=q4=Crimson Shocker", "=ds=#w12#", "3%" },
         { 25, 18878, "INV_Weapon_ShortBlade_07", "=q4=Sorcerous Dagger", "=ds=#h3#, #w4#", "3%" },
+        { 26, 17332, "INV_Gauntlets_19", "=q2=Hand of Shazzrah", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 27, 7068, "Spell_Fire_Fire", "=q2=Elemental Fire", "=ds=#e12#", "30%" },
+        { 28, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 29, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
     },
     MCGeddon = {
         { 1, 16797, "INV_Shoulder_02", "=q4=Arcanist Mantle", "=ds=#s3#, #a1# =q10=#c3#", "33%", nil, { { 47079, }, }, },
@@ -1198,6 +1218,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 18820, "INV_Misc_StoneTablet_11", "=q4=Talisman of Ephemeral Power", "=ds=#s14#", "4%" },
         { 26, 19142, "INV_Misc_Book_09", "=q4=Fire Runed Grimoire", "=ds=#s15#", "4%" },
         { 27, 18822, "INV_Sword_28", "=q4=Obsidian Edged Blade", "=ds=#h2#, #w10#", "4%" },
+        { 28, 7068, "Spell_Fire_Fire", "=q2=Elemental Fire", "=ds=#e12#", "30%" },
+        { 29, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 30, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "50%" },
+        { 13, 4787, "INV_Ammo_FireTar", "=q2=Burning Pitch", "=ds=#m33#", "40%" },
     },
     MCGolemagg = {
         { 1, 16815, "INV_Chest_Cloth_03", "=q4=Robes of Prophecy", "=ds=#s5#, #a1# =q9=#c5#", "25%", nil, { { 47200, }, }, },
@@ -1225,6 +1249,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 27, 17103, "INV_Sword_39", "=q4=Azuresong Mageblade", "=ds=#h3#, #w10#", "25%" },
         { 28, 18822, "INV_Sword_28", "=q4=Obsidian Edged Blade", "=ds=#h2#, #w10#", "2%" },
         { 29, 18842, "INV_Staff_13", "=q4=Staff of Dominance", "=ds=#w9#", "25%" },
+        { 30, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 13, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
+        { 12, 7075, "INV_Stone_05", "=q2=Core of Earth", "=ds=#e12#", "30%" },
+        { 11, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#", "40%" },
     },
     MCTwins = {
         { 1, 0, "", "=q6="..L["Basalthar"], "" },
@@ -1251,6 +1279,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 23, 58211, "INV_Misc_Gem_Ruby_01", "=q4=Molten Emberstone", "=ds=#s14#", "25%" },
         { 24, 58239, "ability_upgrademoonglaive", "=q4=Overheated Skyrazors", "=ds=#w11#", "25%" },
         { 25, 58246, "INV_Misc_StoneTablet_11", "=q3=Tablet of Molten Blast VI", "=ds=#e20# =q15=#c7#", "100%" },
+        { 26, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 27, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
+        { 28, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#", "30%" },
     },
     MCThaurissan = {
         { 1, 18820, "INV_Misc_StoneTablet_11", "=q4=Talisman of Ephemeral Power", "=ds=#s14#", "11.11%" },
@@ -1275,6 +1306,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 22, 58244, "INV_Misc_Rune_03", "=q4=Sigil of Ancient Accord", "=ds=#s14#", "25%" },
         { 23, 58214, "spell_fire_flametounge", "=q4=Modrag'zan, Heart of the Mountain", "#h1#, #w6#", "25%" },
         { 25, 41989, "BTNHarbingerRing", "=q1=Signet of Thaurissan", "#m3#", "100%" },
+        { 26, 42313, "INV_Misc_Note_04", "=q2=Bottom Half of the Elementium Lock Blueprints", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 27, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 28, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
+        { 29, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#", "30%" },
     },
     MCSulfuron = {
         { 1, 16816, "INV_Shoulder_02", "=q4=Mantle of Prophecy", "=ds=#s3#, #a1# =q9=#c5#", "33%", nil, { { 47199, }, }, },
@@ -1293,6 +1328,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 18878, "INV_Weapon_ShortBlade_07", "=q4=Sorcerous Dagger", "=ds=#h3#, #w4#", "4%" },
         { 26, 17074, "INV_Spear_08", "=q4=Shadowstrike", "=ds=#w7#", "3%" },
         { 27, 17223, "INV_Spear_08", "=q4=Thunderstrike", "=ds=#w7#" },
+        { 28, 17330, "INV_Gauntlets_03", "=q2=Hand of Sulfuron", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 29, 7068, "Spell_Fire_Fire", "=q2=Elemental Fire", "=ds=#e12#", "30%" },
+        { 30, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#", "30%" },
+        { 15, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
     },
     MCMajordomo = {
         { 1, 19139, "INV_Shoulder_23", "=q4=Fireguard Shoulders", "=ds=#s3#, #a2#", "20%" },
@@ -1312,6 +1351,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 21, 18646, "Spell_Holy_MindSooth", "=q4=The Eye of Divinity", "=ds=#s14# =q9=#c5#", "50%" },
         { 22, 18608, "INV_Staff_30", "=q4=Benediction", "=q1=#m4# =ds=#w9# =q9=#c5#" },
         { 23, 18609, "INV_Staff_12", "=q4=Anathema", "=q1=#m4# =ds=#w9# =q9=#c5#" },
+        { 24, 42178, "INV_Misc_StoneTablet_04", "=q2=Rite of Resurrection", "=ds=#m3#", "30%" },
+        { 25, 42180, "INV_Misc_QirajiCrystal_05", "=q2=Twisting Rift Crystal", "=ds=#m3#", "30%" },
     },
     MCRagnaros = {
         { 1, 16922, "INV_Pants_08", "=q4=Leggings of Transcendence", "=ds=#s11#, #a1# =q9=#c5#", "13%", nil, { { 47212, }, }, },
@@ -1341,6 +1382,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 27, 17104, "INV_Axe_09", "=q4=Spinal Reaper", "=ds=#h2#, #w1#", "8%" },
         { 28, 17076, "INV_Sword_12", "=q4=Bonereaver's Edge", "=ds=#h2#, #w10#", "8%" },
         { 30, 92080, "Spell_Fire_FlameShock", "=q4=Molten Corehound", "=ds=#e7#" },
+        { 29, 70171, "INV_Misc_Note_01", "=q2=Plans: Crown of Molten Ascension", "=ds=#p18# (300)", "100%" },
+        { 13, 21110, "INV_Misc_StoneTablet_03", "=q2=Draconic for Dummies", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#", "40%" },
     },
     MCTrashMobs = {
         { 1, 16817, "INV_Belt_22", "=q4=Girdle of Prophecy", "=ds=#s10#, #a1# =q9=#c5#", "0.3%", nil, { { 47203, }, }, },
@@ -1372,6 +1416,21 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 29, 81264, "inv_shoulder_28", "=q4=Shoulderpads of True Flight", "=ds=#s3#, #a3#", "0.2%" },
         { 30, 81265, "inv_belt_16", "=q4=Ashskin Belt", "=ds=#s10#, #a2#", "0.2%" },
 
+        { 25, 70101, "INV_Misc_Note_01", "=q2=Plans: Ruby Ring of Ruin", "=ds=#p18# (300)" },
+        { 10, "MCTrashMobsOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    MCTrashMobsOctoExtra = {
+        { 1, 70174, "INV_Misc_Note_01", "=q2=Plans: Talisman of Hinderance", "=ds=#p18# (300)" },
+        { 2, 61067, "Spell_Fire_FlameShock", "=q2=Molten Fragment", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 3, 7068, "Spell_Fire_Fire", "=q2=Elemental Fire", "=ds=#e12#" },
+        { 4, 7077, "Spell_Fire_LavaSpawn", "=q2=Heart of Fire", "=ds=#e12#" },
+        { 5, 7078, "Spell_Fire_Volcano", "=q2=Essence of Fire", "=ds=#e12#" },
+        { 6, 7075, "INV_Stone_05", "=q2=Core of Earth", "=ds=#e12#" },
+        { 7, 7076, "Spell_Nature_StrengthOfEarthTotem02", "=q2=Essence of Earth", "=ds=#e12#" },
+        { 8, 8150, "INV_Misc_Dust_02", "=q2=Deeprock Salt", "=ds=#e12#" },
+        { 9, 4787, "INV_Ammo_FireTar", "=q2=Burning Pitch", "=ds=#m33#" },
+        { 10, 55250, "INV_Misc_Gem_Ruby_01", "=q2=Emberstone", "=ds=#e12#", "4.4444%" },
+        { 11, 55251, "INV_Misc_Gem_Crystal_03", "=q2=Pure Moonstone", "=ds=#e12#" },
     },
     MCRANDOMBOSSDROPS = {
         { 1, 18264, "INV_Scroll_05", "=q3=Plans: Elemental Sharpening Stone", "=ds=#p2# (300)", "1%" },
@@ -1435,6 +1494,15 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 30017, "INV_Misc_Head_Dragon_01", "=q4=Onyxian Drake", "=ds=#e7#", },
         { 29, 15410, "INV_Misc_MonsterScales_07", "=q3=Scale of Onyxia", "=ds=#e12# =q5=Skinning (315)" },
         { 30, 15138, "INV_Misc_Cape_05", "=q3=Onyxia Scale Cloak", "=q1=#m4# =ds=#s4# =q5=LW (300)" },
+        { 18, "OnyxiaExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], L["Quest Drops"].." / "..L["Gem Sacks"] },
+    },
+    OnyxiaExtra = {
+        { 1, 21108, "INV_Misc_StoneTablet_03", "=q2=Draconic for Dummies", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 3, 17963, "INV_Misc_Bag_10_Green", "=q2=Green Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 4, 17964, "INV_Misc_Bag_10_Black", "=q2=Gray Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 5, 17965, "INV_Misc_Bag_10", "=q2=Yellow Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 6, 17969, "INV_Misc_Bag_10_Red", "=q2=Red Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
     },
     ZGJeklik = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1453,6 +1521,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 21, 20265, "INV_Boots_Plate_03", "=q3=Peacekeeper Boots", "=ds=#s12#, #a4#", "14%" },
         { 22, 19920, "INV_Jewelry_Ring_47", "=q3=Primalist's Band", "=ds=#s13#", "14%" },
         { 23, 19915, "INV_Shield_22", "=q3=Zulian Defender", "=ds=#w8#", "14%" },
+        { 24, 19881, "INV_Misc_Head_Troll_02", "=q2=Channeler's Head", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 25, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 26, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGVenoxis = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1470,6 +1541,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 20, 19906, "INV_Boots_Chain_04", "=q3=Blooddrenched Footpads", "=ds=#s12#, #a2#", "17%" },
         { 21, 19905, "INV_Jewelry_Ring_46", "=q3=Zanzil's Band", "=ds=#s13#", "17%" },
         { 22, 19900, "INV_Axe_34", "=q3=Zulian Stone Axe", "=ds=#h2#, #w1#", "17%" },
+        { 23, 19881, "INV_Misc_Head_Troll_02", "=q2=Channeler's Head", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 24, 22216, "INV_Misc_Organ_04", "=q2=Venoxis's Venom Sac", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 25, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 26, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGMarli = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1488,6 +1563,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 21, 19925, "INV_Jewelry_Ring_44", "=q3=Band of Jin", "=ds=#s13#", "17%" },
         { 22, 19930, "INV_ZulGurubTrinket", "=q3=Mar'li's Eye", "=ds=#s14#", "17%" },
         { 24, 81003, "inv_misc_monsterclaw_03", "=q3=Ancient Hakkari Flayer", "=ds=#h3#, #w13#", "10%" },
+        { 25, 19881, "INV_Misc_Head_Troll_02", "=q2=Channeler's Head", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 26, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 27, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGMandokir = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1518,6 +1596,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 27, 19873, "INV_Jewelry_Ring_39", "=q3=Overlord's Crimson Band", "=ds=#s13#", "8%" },
         { 28, 19863, "INV_Jewelry_Ring_47", "=q3=Primalist's Seal", "=ds=#s13#", "8%" },
         { 29, 19893, "INV_Jewelry_Ring_46", "=q3=Zanzil's Seal", "=ds=#s13#", "8%" },
+        { 30, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 21, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGGrilek = {
         { 1, 19961, "INV_Mace_04", "=q3=Gri'lek's Grinder", "=ds=#h1#, #w6#", "43%" },
@@ -1554,6 +1634,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 19946, "INV_Spear_04", "=q3=Tigule's Harpoon", "=ds=#w7#", "25%" },
         { 7, 22739, "INV_Misc_Book_07", "=q3=Tome of Polymorph: Turtle", "=ds=#e20# =q10=#c3#", "15%" },
         { 8, 56084, "INV_Misc_Orb_01", "=q3=Middle Piece of an Ancient Idol", "=ds=#m36#" },
+        { 9, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 10, 17963, "INV_Misc_Bag_10_Green", "=q2=Green Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 11, 17964, "INV_Misc_Bag_10_Black", "=q2=Gray Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 12, 17965, "INV_Misc_Bag_10", "=q2=Yellow Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
+        { 13, 17969, "INV_Misc_Bag_10_Red", "=q2=Red Sack of Gems", "=ds=#m23# =q2=#e33#", "20%" },
     },
     ZGThekal = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1573,6 +1658,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 22, 20266, "INV_Pants_Plate_04", "=q3=Peacekeeper Leggings", "=ds=#s11#, #a4#", "14%" },
         { 23, 19898, "INV_Jewelry_Ring_44", "=q3=Seal of Jin", "=ds=#s13#", "14%" },
         { 24, 19901, "INV_Sword_35", "=q3=Zulian Slicer", "=ds=#h1#, #w10#", "14%" },
+        { 25, 19881, "INV_Misc_Head_Troll_02", "=q2=Channeler's Head", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 26, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 27, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGArlokk = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1590,6 +1678,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 20, 19912, "INV_Jewelry_Ring_39", "=q3=Overlord's Onyx Band", "=ds=#s13#", "20%" },
         { 21, 19922, "INV_Misc_Bone_DwarfSkull_01", "=q3=Arlokk's Hoodoo Stick", "=ds=#s15#", "20%" },
         { 22, 19914, "INV_Misc_Bag_14", "=q3=Panther Hide Sack", "=ds=#m12# #e10#", "12%" },
+        { 23, 19881, "INV_Misc_Head_Troll_02", "=q2=Channeler's Head", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 24, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 25, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGJindo = {
         { 1, 19721, "INV_Shoulder_19", "=q4=Primal Hakkari Shawl", "=q16=#c4#=ds=, =q14=#c2#=ds=, =q10=#c3#", "11%", nil, { { 19826, 19832, 19845, }, }, },
@@ -1619,6 +1710,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 26, 19889, "INV_Pants_Leather_09", "=q3=Blooddrenched Leggings", "=ds=#s11#, #a2#", "8%" },
         { 27, 19887, "INV_Pants_Mail_09", "=q3=Bloodstained Legplates", "=ds=#s11#, #a3#", "8%" },
         { 28, 19892, "INV_Boots_Chain_13", "=q3=Animist's Boots", "=ds=#s12#, #a2#", "8%" },
+        { 29, 83005, "INV_Misc_QuestionMark", "=q2=Hexxer's Ward", "=ds=#m3#, #c3# · "..L["Conditional Drop"] },
+        { 30, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "24%" },
+        { 20, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "9%" },
     },
     ZGHakkar = {
         { 1, 19857, "INV_Misc_Cape_22", "=q4=Cloak of Consumption", "=ds=#s4#", "14%" },
@@ -1639,6 +1733,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 17, 19950, "INV_Jewelry_Necklace_13", "=q4=Zandalarian Hero Charm(ZHC)", "=q1=#m4# =ds=#s14#" },
         { 18, 19949, "INV_Jewelry_Necklace_13", "=q4=Zandalarian Hero Medallion", "=q1=#m4# =ds=#s14#" },
         { 19, 19948, "INV_Jewelry_Necklace_13", "=q4=Zandalarian Hero Badge", "=q1=#m4# =ds=#s14#" },
+        { 20, 83006, "INV_Misc_Gem_Amethyst_01", "=q2=Well Essence", "=ds=#m3#, #c3# · "..L["Conditional Drop"] },
+        { 21, 12804, "Spell_Nature_AstralRecalGroup", "=q2=Powerful Mojo", "=ds=#e12#", "25%" },
+        { 22, 19943, "Spell_Nature_Strength", "=q2=Massive Mojo", "=ds=#e12#", "100%" },
+    },
+    ZGJamwahli = {
+        { 1, 42236, "INV_Misc_Bone_05", "=q2=Jam'wahli's Tusks", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     ZGShared = {
         { 1, 22721, "INV_Jewelry_Ring_16", "=q4=Band of Servitude", "=ds=#s13#", "10%" },
@@ -1666,6 +1766,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 19817, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q15=#c7#", "11%" },
         { 10, 19815, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q16=#c4#", "11%" },
         { 11, 19813, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q17=#c9#", "11%" },
+        { 12, 14047, "INV_Fabric_PurpleFire_01", "=q2=Runecloth", "=ds=#e12#", "18%" },
+        { 13, 18335, "INV_Misc_Gem_02", "=q2=Pristine Black Diamond", "=ds=#m33#", "0.3%" },
     },
     ZGTrash1 = {
         { 1, 20263, "INV_Helmet_25", "=q3=Gurubashi Helm", "=ds=#s1#, #a4#", "0.03%" },
@@ -1688,6 +1790,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 22, 19817, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q15=#c7#", "0.03%" },
         { 23, 19815, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q16=#c4#", "0.03%" },
         { 24, 19813, "INV_Misc_Idol_02", "=q2=Punctured Voodoo Doll", "=ds=#m40# =q17=#c9#", "0.03%" },
+        { 25, 37010, "INV_Misc_MonsterSpiderCarapace_01", "=q2=Razzashi Hatchling", "=ds=#e15#", "6%" },
     },
     ZGTrash2 = {
         { 1, 19706, "INV_Misc_Coin_11", "=q2=Bloodscalp Coin", "=ds=#m38#", "5%" },
@@ -1785,7 +1888,6 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 12, 21475, "INV_Pants_Plate_01", "=q3=Legplates of the Destroyer", "=ds=#s11#, #a4#", "11%" },
         { 13, 21477, "INV_Jewelry_Ring_AhnQiraj_04", "=q3=Ring of Fury", "=ds=#s13#", "11%" },
         { 14, 21473, "INV_Misc_Eye_01", "=q3=Eye of Moam", "=ds=#s14#", "11%" },
-        { 16, 83005, "INV_Misc_AhnQirajTrinket_04", "=q4=Perfect Obsidian Shard", "=ds=#m3#", "100%" },
         { 17, 42169, "INV_Misc_QirajiCrystal_05", "=q4=Bursting Mana Shard", "=ds=#m2#", "30%" },
         { 19, 20888, "INV_Qiraj_RingCeremonial", "=q3=Qiraji Ceremonial Ring", "=q14=#c2#=ds=, =q12=#c6#=ds=, =q9=#c5#=ds=, =q11=#c8#", "25%", nil, {
             { 21402, 21405, 21411, 21417, }, },
@@ -2315,12 +2417,14 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 9446, "INV_Sword_30", "=q3=Electrocutioner Leg", "=ds=#h3#, #w10#", "33%" },
         { 3, 9448, "INV_Misc_Bandage_09", "=q2=Spidertank Oilrag", "=ds=#s8#, #a1#", "33%" },
         { 5, 6893, "INV_Misc_Key_06", "=q1=Workshop Key", "=ds=#e14#" },
+        { 6, 9309, "INV_Gizmo_02", "=q2=Robo-mechanical Guts", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     GnCrowdPummeler960 = {
         { 1, 9449, "INV_Mace_14", "=q3=Manual Crowd Pummeler", "=ds=#h2#, #w6#", "50%" },
         { 2, 9450, "INV_Boots_03", "=q2=Gnomebot Operating Boots", "=ds=#s12#, #a2#", "50%" },
         { 4, 80740, "inv_gauntlets_11", "=q3=Pummeler Gauntlet", "=ds=#h1#, #w13#", "35%" },
         { 6, 81275, "INV_Gizmo_09", "=q2=Intact Pounder Mainframe", "=ds=#m2#", "0.8%" },
+        { 7, 9309, "INV_Gizmo_02", "=q2=Robo-mechanical Guts", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     GnDIAmbassador = {
         { 1, 9455, "INV_Bracer_09", "=q3=Emissary Cuffs", "=ds=#s8#, #a2# =q2=#e31#", "33%" },
@@ -2344,6 +2448,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 51801, "INV_Scroll_05", "=q3=Schematic: Hypertech Battery Pack", "=ds=#p5# (250)", "4%" },
         { 26, 60098, "INV_Misc_EngGizmos_04", "=q2=Hypertech Battery Pack", "=ds=#m33#" },
         { 29, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 30, 40084, "INV_Scroll_03", "=q2=Schematic: Precision Jewelers Kit", "=ds=#p5# (175)", "4%" },
+        { 28, 9309, "INV_Gizmo_02", "=q2=Robo-mechanical Guts", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 27, 9299, "INV_Misc_Note_05", "=q2=Thermaplugg's Safe Combination", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     GnTrash = {
         { 1, 9508, "INV_Shirt_14", "=q3=Mechbuilder's Overalls", "=ds=#s5#, #a1#", "0.04%" },
@@ -2370,10 +2477,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
     SWStTargorr = {
         { 1, 80721, "INV_Bracer_03", "=q2=Heavy Prison Cuffs", "=ds=#s8#, #a3#", "50%" },
         { 2, 80722, "INV_Shoulder_08", "=q2=Dreadskull Pauldrons", "=ds=#s3#, #a2#", "50%" },
+        { 3, 3630, "INV_Misc_Head_Orc_01", "=q2=Head of Targorr", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWStKamDeepfury = {
         { 1, 2280, "INV_Staff_06", "=q2=Kam's Walking Stick", "=ds=#w9#", "1%" },
         { 3, 80723, "INV_Mace_10", "=q2=Nail on a Plank", "=ds=#h3#, #w6#", "90%" },
+        { 4, 3640, "INV_Misc_Head_Dwarf_01", "=q2=Head of Deepfury", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWStHamhock = {
         { 1, 80724, "INV_Torch_Lit", "=q2=Cell Heater", "=ds=#s15#", "50%" },
@@ -2383,6 +2492,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 80726, "INV_Boots_05", "=q3=Gravedigger Boots", "=ds=#s12#, #a1#", "35%" },
         { 2, 80727, "INV_Drink_10", "=q2=Broken Bottle", "=ds=#h1#, #w4#", "35%" },
         { 3, 80728, "INV_Spear_06", "=q2=Stormwind Guard Spear", "=ds=#h2#, #w7#", "30%" },
+        { 4, 2909, "INV_Misc_Bandana_03", "=q2=Red Wool Bandana", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 5, 3628, "INV_Gauntlets_09", "=q2=Hand of Dextren Ward", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWStBazil = {
         { 1, 80729, "INV_Shirt_14", "=q2=Standard Issue Tunic", "=ds=#s5#, #a1#", "35%" },
@@ -2394,6 +2505,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 3228, "INV_Bracer_02", "=q3=Jimmied Handcuffs", "=ds=#s8#, #a3#", "33%" },
         { 2, 2941, "INV_Weapon_ShortBlade_18", "=q3=Prison Shank", "=ds=#h1#, #w4#", "33%" },
         { 3, 2942, "INV_Gauntlets_04", "=q3=Iron Knuckles", "=ds=#h1#, #w13#", "33%" },
+        { 4, 2909, "INV_Misc_Bandana_03", "=q2=Red Wool Bandana", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWStTrash = {
         { 1, 80796, "inv_misc_cape_21", "=q3=Tattered Cloak of the Insurgency", "=ds=#s4#", "0.05%" },
@@ -2408,6 +2520,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 888, "INV_Gauntlets_13", "=q3=Naga Battle Gloves", "=ds=#s9#, #a2#", "33%" },
         { 2, 3078, "INV_Weapon_Bow_04", "=q2=Naga Heartpiercer", "=ds=#w2#", "33%" },
         { 3, 11121, "INV_Sword_36", "=q2=Darkwater Talwar", "=ds=#h3#, #w10#", "33%" },
+        { 4, 5952, "INV_Misc_Organ_03", "=q2=Corrupted Brain Stem", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BFDGelihast = {
         { 1, 6906, "INV_Gauntlets_10", "=q3=Algae Fists", "=ds=#s9#, #a3#", "50%" },
@@ -2431,6 +2544,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 1155, "INV_Staff_06", "=q3=Rod of the Sleepwalker", "=ds=#w9#", "50%" },
         { 2, 6903, "INV_Pants_02", "=q2=Gaze Dreamer Pants", "=ds=#s11#, #a1#", "50%" },
         { 4, 80719, "INV_Jewelry_Necklace_03", "=q3=Pendant of the Deeps", "=ds=#s2#", "35%" },
+        { 5, 5881, "INV_Misc_Head_Orc_01", "=q2=Head of Kelris", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BFDOldSerrakis = {
         { 1, 6901, "INV_Misc_MonsterScales_03", "=q3=Glowing Thresher Cape", "=ds=#s4#", "33%" },
@@ -2460,6 +2574,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 6460, "INV_Belt_03", "=q3=Cobrahn's Grasp", "=ds=#s10#, #a3#", "33%" },
         { 2, 10410, "INV_Pants_11", "=q3=Leggings of the Fang", "=ds=#s11#, #a2#", "33%" },
         { 4, 6465, "INV_Chest_Cloth_36", "=q2=Robe of the Moccasin", "=ds=#s5#, #a1#", "33%" },
+        { 5, 9738, "INV_Misc_Gem_Stone_01", "=q2=Gem of Cobrahn", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCLadyAnacondra = {
         { 1, 5404, "INV_Shoulder_08", "=q1=Serpent's Shoulders", "=ds=#s3#, #a2#", "25%" },
@@ -2468,11 +2583,13 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 6446, "INV_Misc_Bag_12", "=q1=Snakeskin Bag", "=ds=#m13# #e10#", "25%" },
         { 6, 2190, "INV_Chest_Cloth_20", "=q2=Snakeswarm Robe", "=ds=#lvl1#" },
         { 7, 2189, "INV_Shirt_17", "=q2=Serpent Scale Mantle", "=ds=#lvl1#" },
+        { 8, 9739, "INV_Misc_Gem_Stone_01", "=q2=Gem of Anacondra", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCKresh = {
         { 1, 13245, "INV_Shield_18", "=q3=Kresh's Back", "=ds=#w8#", "33%" },
         { 2, 6447, "INV_Shield_21", "=q1=Worn Turtle Shell Shield", "=ds=#w8#", "33%" },
         { 4, 80710, "INV_SHOULDER_18", "=q2=Turtle Scale Shoulderguards", "=ds=#s3#, #a3#", "33%" },
+        { 5, 6443, "INV_Misc_Pelt_Wolf_Ruin_03", "=q2=Deviate Hide", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCZandara = {
         { 1, 55371, "INV_Belt_08", "=q2=Windborne Sash", "=ds=#s10#, #a1#", "50%" },
@@ -2483,11 +2600,13 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 6472, "INV_Wand_10", "=q3=Stinging Viper", "=ds=#h1#, #w6#", "33%" },
         { 2, 6473, "INV_Shirt_16", "=q2=Armor of the Fang", "=ds=#s5#, #a2#", "33%" },
         { 4, 80711, "INV_BRACER_12", "=q3=Bracers of Wild Growth", "=ds=#s8#, #a2#", "33%" },
+        { 5, 9740, "INV_Misc_Gem_Stone_01", "=q2=Gem of Pythas", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCSkum = {
         { 1, 6449, "INV_Chest_Cloth_15", "=q3=Glowing Lizardscale Cloak", "=ds=#s4#", "33%" },
         { 2, 6448, "INV_Weapon_ShortBlade_10", "=q2=Tail Spike", "=ds=#h1#, #w4#", "33%" },
         { 4, 80712, "INV_PANTS_08", "=q3=Charged Leggings", "=ds=#s11#, #a1#", "33%" },
+        { 5, 6443, "INV_Misc_Pelt_Wolf_Ruin_03", "=q2=Deviate Hide", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCVangros = {
         { 1, 55374, "INV_Belt_24", "=q2=Enraging Waistwraps", "=ds=#s10#, #a2#", "50%" },
@@ -2504,6 +2623,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 6630, "INV_Shield_10", "=q3=Seedcloud Buckler", "=ds=#w8#", "33%" },
         { 2, 6631, "INV_Staff_25", "=q3=Living Root", "=ds=#w9#", "33%" },
         { 3, 6629, "INV_Misc_Cape_17", "=q2=Sporid Cape", "=ds=#s4#", "33%" },
+        { 4, 6443, "INV_Misc_Pelt_Wolf_Ruin_03", "=q2=Deviate Hide", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCMutanus = {
         { 1, 6461, "INV_Shoulder_05", "=q3=Slime-encrusted Pads", "=ds=#s3#, #a1#", "25%" },
@@ -2514,10 +2634,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 10657, "INV_Shoulder_09", "=q2=Talbar Mantle", "=q1=#m4# =ds=#s3#, #a1#" },
         { 8, 10658, "INV_Boots_07", "=q2=Quagmire Galoshes", "=q1=#m4# =ds=#s12#, #a3#" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 11, 6443, "INV_Misc_Pelt_Wolf_Ruin_03", "=q2=Deviate Hide", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCDeviateFaerieDragon = {
         { 1, 5243, "INV_Wand_11", "=q3=Firebelcher", "=ds=#w12#", "50%" },
         { 2, 6632, "INV_Misc_Cape_02", "=q2=Feyscale Cloak", "=ds=#s4#", "50%" },
+        { 3, 6443, "INV_Misc_Pelt_Wolf_Ruin_03", "=q2=Deviate Hide", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     WCTrash = {
         { 1, 10413, "INV_Gauntlets_18", "=q2=Gloves of the Fang", "=ds=#s9#, #a2# =q7=#x4#", "2%" },
@@ -2546,6 +2668,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 83211, "INV_shoulder_05", "=q3=Moontouched Shoulders", "=ds=#s3#, #a2#", "30%" },
         { 5, 83210, "inv_weapon_shortblade_23", "=q3=Crescent Sigil", "=ds=#s14#", "10%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 8, 41301, "INV_Misc_Gem_Crystal_01", "=q2=A'lathea's Vow To Elune", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     TCGFenektistheDeceiver = {
         { 1, 83212, "INV_misc_orb_04", "=q3=Felflame Shard", "=ds=#s15#", "25%" },
@@ -2561,6 +2684,15 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 83218, "INV_misc_cape_19", "=q3=Shadowthread Cloak", "=ds=#s4#, #a1#", "25%" },
         { 6, 83219, "INV_sword_18", "=q3=Slayer's Edge", "=ds=#h1#, #w10#", "25%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 6707, "INV_Jewelry_Talisman_08", "=q2=Proof of Reliance", "=ds=#m3# · "..L["Conditional Drop"] },
+    },
+    TCGWardens = {
+        { 1, 83230, "INV_Chest_Wolf", "=q2=Warden's Vest", "=ds=#s6#, #a2#", "33.3%" },
+        { 2, 83231, "INV_Staff_08", "=q2=Crescent Grove Staff", "=ds=#h2#, #w9#", "33.3%" },
+        { 3, 83232, "INV_Belt_23", "=q2=Thornstrand Sash", "=ds=#s7#, #a2#", "33.3%" },
+    },
+    TCGKalanarStrongbox = {
+        { 1, 60472, "INV_Hammer_21", "=q2=Kalanar's Mallet", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     TCGTrash = {
         { 1, 83203, "inv_jewelry_necklace_01", "=q3=Lifeflow Necklace", "=ds=#s2#", "0.01%" },
@@ -2571,18 +2703,34 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 83202, "inv_belt_09", "=q2=Grizzlehide Belt", "=ds=#s10#, #a2#", "0.5" },
         { 7, 83200, "inv_staff_26", "=q3=Verdant Cane", "=ds=#w9#", "0.01%" },
         { 8, 83205, "ability_whirlwind", "=q2=Thornwood Claw", "=ds=#h3#, #w13#", "0.5%" },
+        { 9, 61552, "INV_Sword_36", "=q2=Corrupted Sword", "=ds=#h1#, #w10#" },
+        { 10, 61553, "INV_Pants_06", "=q2=Satyrkin Leggings", "=ds=#a1#" },
+        { 11, 61554, "INV_Jewelry_Ring_29", "=q2=Crescent Band", "=ds=#s20#" },
+        { 12, 61555, "INV_Misc_Root_02", "=q2=Ancient Grove Reed", "=ds=#s21#" },
+        { 13, 16743, "INV_Misc_Bandage_06", "=q2=Logging Rope", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 60176, "INV_Misc_Coin_13", "=q2=Groveweald Badge", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 60177, "INV_Misc_MonsterClaw_03", "=q2=Paw of Elder 'One Eye'", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 16, 60178, "INV_Misc_MonsterClaw_04", "=q2=Paw of Elder Blackmaw", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 17, 70021, "INV_Misc_Herb_15", "=q2=Bog Creature Core", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 18, 5481, "INV_Misc_Bone_04", "=q2=Satyr Horns", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 19, 7128, "Ability_WarStomp", "=q2=Uncloven Satyr Hoof", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 20, 4517, "INV_Misc_Head_Human_01", "=q2=Falconcrest's Head", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     GCMatthiasHoltz = {
         { 1, 61305, "INV_Pants_02", "=q2=Darkwatch Pants", "=ds=#s11#, #a1#", "33%" },
         { 2, 61304, "INV_Bracer_16", "=q2=Gilneas Shackles", "=ds=#s8#, #a3#", "33%" },
         { 3, 61306, "INV_Gauntlets_03", "=q2=Worgen Hunter Grips", "=ds=#s9#, #a3#", "33%" },
         { 5, 61307, "INV_Weapon_Rifle_TWoW_02_Ironblack", "=q3=Worgen Hunter Musket", "=ds=#w5#", "2%" },
+        { 6, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 7, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCPackmasterRagetooth = {
         { 1, 61301, "INV_Boots_05", "=q2=Shaderun Boots", "=ds=#s12#, #a1#", "33%" },
         { 2, 61300, "INV_Gauntlets_21", "=q2=Packmaster Gloves", "=ds=#s9#, #a2#", "33%" },
         { 3, 61302, "INV_Jewelry_Necklace_13", "=q2=Wolfheart Necklace", "=ds=#s2#", "33%" },
         { 5, 61303, "INV_Misc_Orb_04", "=q3=Orb of Aka'thar", "=ds=#s15#", "2%" },
+        { 6, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 7, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCJudgeSutherland = {
         { 1, 61309, "inv_shoulder_24", "=q3=Mantle of Law", "=ds=#s3#, #a1#", "25%" },
@@ -2590,6 +2738,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 61310, "INV_Belt_15", "=q3=Sash of Conviction", "=ds=#s10#, #a1#", "25%" },
         { 4, 61308, "INV_Hammer_05", "=q3=Gavel of Gilnean Justice", "=ds=#h3#, #w6#", "25%" },
         { 6, 61312, "INV_Jewelry_Necklace_17", "=q3=The Black Pendant", "=ds=#s2#", "2%" },
+        { 7, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 8, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCDustivanBlackcowl = {
         { 1, 61331, "INV_Belt_17", "=q3=Blackcowl Sash", "=ds=#s10#, #a2#", "25%" },
@@ -2598,6 +2748,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 61333, "INV_Sword_36", "=q3=Hookblade Cleaver", "=ds=#h1#, #w10#", "25%" },
         { 6, 61334, "INV_Misc_Cape_19", "=q3=Cloak of the Dark Veil", "=ds=#s4#", "5%" },
         { 8, 61626, "INV_Scroll_03", "=q1=Ebonmere Deed", "=ds=#m3#", "100%" },
+        { 9, 41357, "INV_Jewelry_Necklace_05", "=q2=Tarnished Citrine Choker", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 11, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCMarshalMagnusGreystone = {
         { 1, 61313, "inv_helmet_02", "=q3=Greymane Helmet", "=ds=#s1#, #a4#", "25%" },
@@ -2606,6 +2759,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 61316, "INV_Misc_Cape_02", "=q3=Chainlinked Cloak", "=ds=#s4#", "25%" },
         { 6, 61317, "INV_Misc_Book_10", "=q3=Scriptures of Blood", "=ds=#s14#", "5%" },
         { 8, 61368, "INV_Shirt_GuildTabard_01", "=q2=Greymane Tabard", "=ds=#s7#", "3%" },
+        { 9, 113, "INV_Scroll_06", "=q2=Plans: Truesilver Belt Buckle", "=ds=#p2# (225)", "5%" },
+        { 10, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 11, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCHorsemasterLevvin = {
         { 1, 61734, "INV_Belt_09", "=q2=Horsemaster Belt", "=ds=#s10#, #a2#", "25%" },
@@ -2621,6 +2777,15 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 61318, "INV_ThrowingAxe_06", "=q3=Fleshslasher", "=ds=#h2#, #w1#", "25%" },
         { 6, 61322, "INV_Jewelry_Necklace_16", "=q3=Resurging Necklace", "=ds=#s2#", "5%" },
     },
+    GCHarlows = {
+        { 1, 61802, "INV_Letter_11", "=q2=Celia's Journal", "=ds=#m3#", "8%" },
+    },
+    GCDawnstonePlans = {
+        { 1, 61347, "INV_Misc_Bandage_10", "=q2=Dawnstone Plans", "=ds=#m3# · "..L["Conditional Drop"] },
+    },
+    GCHydromancy = {
+        { 1, 61797, "INV_Misc_Bandage_10", "=q2=Manuscript on Hydromancy II", "=ds=#m3# · "..L["Conditional Drop"] },
+    },
     GCGennGreymane = {
         { 1, 61323, "INV_Helmet_53", "=q3=Swiftcaster's Chapeau", "=ds=#s1#, #a1#", "15%" },
         { 2, 61326, "INV_Chest_Cloth_04", "=q3=Robe of Light's Ambassador", "=ds=#s5#, #a1#", "15%" },
@@ -2634,6 +2799,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 12, 69000, "INV_Weapon_ShortBlade_16", "=q2=Gilnean Raven", "=ds=#e15#", "1.5%" },
         { 14, 61352, "INV_Misc_Head_Human_01", "=q1=Genn Greymane's Head", "=ds=#m3#", "100%" },
         { 15, 61496, "INV_Crown_01", "=q1=The Greymane Crown", "=ds=#m3#", "100%" },
+        { 16, 6707, "INV_Jewelry_Talisman_08", "=q2=Proof of Reliance", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 17, 61680, "INV_Misc_PocketWatch_02", "=q2=Rusted Pocket Watch", "=ds=#m33#", "6%" },
+        { 18, 61681, "INV_Misc_Bandana_03", "=q2=Torn Handkerchief", "=ds=#m33#", "6%" },
     },
     GCTrash = {
         { 1, 61598, "INV_Bracer_13", "=q3=Wraps of the Pauper", "=ds=#s8#, #a1#", "0.0125%" },
@@ -2648,6 +2816,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 11, 61377, "inv_boots_plate_01", "=q2=Greymane Sabatons", "=ds=#s12#, #a4#", "0.08%" },
         { 12, 61378, "inv_pants_04", "=q2=Greymane Legplates", "=ds=#s11#, #a4#", "0.08%" },
         { 13, 61379, "inv_bracer_14", "=q2=Greymane Vambraces", "=ds=#s8#, #a4#", "0.08%" },
+        { 14, 61482, "INV_Misc_Food_70", "=q2=Duskpelt Meat", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 61722, "INV_Misc_Pelt_Wolf_01", "=q2=Duskpelt Fur", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 16, 60768, "INV_Misc_Bone_08", "=q2=Pristine Wolf Tooth", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 17, 61495, "INV_Potion_24", "=q2=Vial of Blood", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 18, 61631, "INV_Shield_04", "=q2=Greymane Signet", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 19, 41421, "INV_Potion_11", "=q2=Darkpelt Blood", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCMarrowspike = {
         { 1, 83441, "INV_chest_chain_15", "=q3=Splintercage Breastplate", "=ds=#s5#, #a4#", "18%" },
@@ -2657,6 +2831,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 83445, "INV_misc_monsterclaw_01", "=q3=Marrowclaw Knuckles", "=ds=#h3#, #w13#", "18%" },
         { 6, 83440, "INV_mace_09", "=q3=Boneshatter Maul", "=ds=#h2#, #w6#", "10%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCHivaxxis = {
         { 1, 83447, "INV_belt_12", "=q3=Clutch of Hivaxxis", "=ds=#s10#, #a2#", "18%" },
@@ -2666,6 +2842,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 83451, "INV_helmet_41", "=q3=Cowl of Mivax", "=ds=#s1#, #a1#", "18%" },
         { 6, 83446, "INV_weapon_shortblade_16", "=q3=Venom's Touch", "=ds=#h1#, #w4#", "10%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCCorpsemuncher = {
         { 1, 70057, "inv_helmet_19", "=q3=Crown of Eternal Sacrifice", "=ds=#s1#, #a4#", "15%" },
@@ -2676,6 +2854,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 83463, "INV_gauntlets_23", "=q3=Rotworm Grips", "=ds=#s9#, #a2#", "15%" },
         { 7, 83458, "INV_misc_organ_01", "=q3=Wormheart", "=ds=#s2#", "10%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCGuardCaptainGort = {
         { 1, 60792, "inv_shoulder_22", "=q3=Pauldrons of Elusiveness", "=ds=#s3#, #a3#", "17%" },
@@ -2685,6 +2865,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 60790, "inv_jewelry_necklace_04", "=q3=Memento of the Lost", "=ds=#s2#", "17%" },
         { 6, 60791, "inv_gauntlets_31", "=q3=Skullcrushing Gauntlets", "=ds=#s9#, #a4#", "17%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCArchlichEnkhraz = {
         { 1, 83453, "INV_misc_book_09", "=q3=Tome of Shivering Secrets", "=ds=#h4#", "18%" },
@@ -2695,6 +2877,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 83452, "INV_weapon_bow_01", "=q3=Windbreaker", "=ds=#w2#", "10%" },
         { 8, 80010, "INV_box_petcarrier_01", "=q1=Midnight", "=ds=#e15#", "5%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCCommanderAndreon = {
         { 1, 50188, "INV_Belt_03", "=q3=Deathforge Belt", "=ds=#s10#, #a4#", "17%" },
@@ -2704,6 +2888,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 50192, "INV_Jewelry_Ring_35", "=q3=Band of Arcane Dampening", "=ds=#s13#", "17%" },
         { 6, 50193, "INV_Shoulder_24", "=q3=Gravewalker Pauldrons", "=ds=#s3#, #a2#", "17%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCAlarus = {
         { 1, 83465, "INV_misc_cape_21", "=q3=Shroud of Haunted Torment", "=ds=#s4#", "25%" },
@@ -2717,6 +2903,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 11, 83464, "INV_shoulder_11", "=q4=Mantle of Twisted Damnation", "=ds=#s3#, #a1#", "1%" },
         { 13, 83571, "inv_misc_book_05", "=q3=Codex: Shadow Mend", "=ds=#c5#", "15%" },
         { 15, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%", nil, nil, 2 },
+        { 16, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 17, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     KCTreasure = {
         { 1, 5823, "INV_Mushroom_06", "=q1=Poisonous Mushroom", "=ds=#m25#", "100%" },
@@ -2752,6 +2940,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 19, 18702, "INV_Belt_28", "=q3=Belt of the Ordained", "=ds=#s10#, #a4#", "0.02%" },
         { 20, 18697, "INV_Boots_Fabric_01", "=q3=Coldstone Slippers", "=ds=#s12#, #a1#", "0.26%" },
         { 21, 18701, "INV_Jewelry_Ring_24", "=q3=Innervating Band", "=ds=#s13#", "0.06%" },
+        { 22, 80793, "INV_Misc_Horn_02", "=q2=The Wolf Horn of Orgrimmar", "=ds=#m33#", "0.02%" },
+        { 23, 41416, "INV_Fabric_Silk_03", "=q2=Crumpled Paper", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMChronar = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 15 },
@@ -2762,6 +2952,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 61047, "INV_helmet_22", "=q3=Monolith Headguard", "=ds=#s1#, #a4#", "17%" },
         { 8, 61048, "INV_belt_10", "=q3=Girdle of Distant Stars", "=ds=#s10#, #a2#", "17%" },
         { 10, 60496, "INV_misc_head_dragon_black", "=q1=Head of Chronar", "=ds=#m3#", "100%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 41458, "INV_Spear_08", "=q2=Time-Worn Spear", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMEpidamu = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 20 },
@@ -2784,6 +2977,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 61044, "INV_Hammer_04", "=q3=Gavel of the Northwind", "=ds=#h2#, #w6#", "14%" },
         { 9, 61057, "INV_Gauntlets_24", "=q3=Arcanic Gloves", "=ds=#s9#, #a2#", "14%" },
         { 11, 61020, "INV_Wand_02", "=q4=Lodestone", "=ds=#w12#", "2%" },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMTimeLordEpochronos = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 20 },
@@ -2796,6 +2991,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 61058, "INV_pants_04", "=q3=Leggings of the Nullifier", "=ds=#s11#, #a4#", "12%" },
         { 10, 61022, "INV_Weapon_Shortblade_38", "=q3=Dagger of the Currents", "=ds=#h3#, #w4#", "12%" },
         { 12, 61049, "INV_sword_19", "=q4=Chronobreaker", "=ds=#h2#, #w10#", "0.95%" },
+        { 13, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMMossheart = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 25 },
@@ -2805,6 +3002,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 61060, "inv_misc_bandana_03", "=q3=Thornweave Mask", "=ds=#s1#, #a2#", "17%" },
         { 7, 61061, "inv_chest_cloth_01", "=q3=Regenerating Robe", "=ds=#s5#, #a1#", "17%" },
         { 8, 61062, "inv_belt_21", "=q3=Corroded Plate Belt", "=ds=#s10#, #a4#", "17%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMRotmaw = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 15 },
@@ -2816,6 +3015,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 61063, "inv_misc_monsterfang_01", "=q3=Rotmaw's Tooth", "=ds=#h1#, #w4#", "13%" },
         { 9, 61699, "INV_QirajIdol_War", "=q3=Idol of Savagery", "=ds=#s16#, #e16# =q13=#c1#", "13%" },
         { 10, 61701, "INV_Helmet_41", "=q3=Wraps of the Transmogrified", "=ds=#s1#, #a1#", "13%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTBMAntnormi = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#", "100%", nil, nil, 15 },
@@ -2831,6 +3032,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 15, 61043, "Spell_Shadow_SoulGem", "=q4=Eye of the Abyss", "=ds=#s2#", "1.1%" },
         { 16, 51044, "INV_misc_head_dragon_black", "=q1=Antnormi's Head", "=ds=#m3#", "100%" },
         { 18, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%", nil, nil, 2 },
+        { 19, 47413, "INV_Scroll_06", "=q2=Recipe: Concoction of the Arcane Giant", "=ds=#p1# (300)", "10%" },
+        { 20, 47415, "INV_Scroll_06", "=q2=Recipe: Concoction of the Dreamwater", "=ds=#p1# (300)", "10%" },
+        { 21, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 22, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 23, 6708, "INV_Jewelry_Talisman_08", "=q2=Proof of Companionship", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 24, 41700, "INV_Jewelry_Talisman_08", "=q2=Lunar Token", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     COTTrash = {
         { 1, 50203, "INV_enchant_dustsoul", "=q2=Corrupted Sand", "=ds=#m3#" },
@@ -2843,6 +3050,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 61567, "INV_Staff_07", "=q3=Timewarper's Staff", "=ds=#h2#, #w9#", "0.0006%, 0.0013%, 0.0031%" },
         { 10, 61566, "INV_Weapon_ShortBlade_10", "=q3=Windchanneler", "=ds=#h1#, #w4#", "0.0006%, 0.0013%, 0.0031%" },
         { 12, 54003, "INV_Crate_02", "=q2=Infinite Frog", "=ds=#e15#", "0.03%" },
+        { 13, 80795, "INV_Weapon_Rifle_06", "=q2=Burstshot Harquebus", "=ds=#w5#", "0.01%" },
     },
     SWVAszoshGrimflame = {
         { 1, 60504, "INV_gauntlets_18", "=q3=Dreadskin Gloves", "=ds=#s9#, #a2#", "17%" },
@@ -2852,6 +3060,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 60431, "INV_misc_book_06", "=q3=Almanac of Savagery", "=ds=#h4#", "17%" },
         { 6, 60434, "INV_pants_04", "=q3=Greaves of the Elite Guard", "=ds=#s11#, #a4#", "17%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVThamGrarr = {
         { 1, 60502, "INV_belt_26", "=q3=Unstable Belt", "=ds=#s10#, #a2#", "17%" },
@@ -2861,6 +3071,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 60424, "INV_gauntlets_05", "=q3=Grellskin Gloves", "=ds=#s9#, #a1#", "17%" },
         { 6, 60435, "INV_boots_02", "=q3=Sabatons of the Elite Guard", "=ds=#s12#, #a4#", "17%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVBlackBride = {
         { 1, 60408, "INV_crown_01", "=q3=Crown of Lost Memories", "=ds=#s1#, #a1#", "20%" },
@@ -2869,6 +3081,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 60411, "INV_boots_cloth_03", "=q3=Boots of Crying Rivers", "=ds=#s12#, #a1#", "20%" },
         { 5, 60436, "INV_helmet_41", "=q3=Sightless Leather Hood", "=ds=#s1#, #a2#", "20%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVDamian = {
         { 1, 60421, "INV_chest_leather_02", "=q3=Damien's Sorrow", "=ds=#s5#, #a2#", "20%" },
@@ -2878,6 +3092,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 60500, "INV_misc_cape_11", "=q3=Cloak of Atonement", "=ds=#s4#, #a1#", "20%" },
         { 7, 60422, "INV_sword_31", "=q4=The Ripper", "=ds=#h1#, #w4#", "1%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 41463, "INV_Misc_Bag_01", "=q2=Pouch of Surgical Daggers", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVVolkanCruelblade = {
         { 1, 60412, "INV_jewelry_necklace_09", "=q3=Blackteeth Necklace", "=ds=#s2#", "20%" },
@@ -2886,6 +3103,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 60432, "INV_gauntlets_05", "=q3=Gauntlets of the Elite Guard", "=ds=#s9#, #a4#", "20%" },
         { 5, 60503, "INV_pants_03", "=q3=Leggings of Alacrity", "=ds=#s11#, #a3#", "20%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVVaultArmoryEquipment = {
         { 1, 40003, "INV_shield_06", "=q3=Vault's Defender", "=ds=#h4#, #w8#", "25%" },
@@ -2898,6 +3117,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 60430, "INV_boots_05", "=q3=Runewarder's Boots", "=ds=#s12#, #a1#", "25%" },
         { 11, 83570, "inv_scroll_02", "=q3=Technique: Die by the Sword", "=ds=#c9#", "15%" },
         { 13, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "80%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 41406, "INV_Stone_02", "=q2=Core of Arc'Tiras", "=ds=#m3# · "..L["Conditional Drop"] },
+    },
+    SWVArcaneIntricacies = {
+        { 1, 60621, "INV_Misc_Book_11", "=q2=Tome of Arcane Intricacies and Magical Phenomenon IX", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SWVTrash = {
         { 1, 61592, "INV_Bracer_16", "=q3=Arcanic Bracers", "=ds=#s8#, #a3#", "0.0013%" },
@@ -2907,6 +3131,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 61563, "INV_Misc_Book_06", "=q3=Grimoire of Grells", "=ds=#s14#", "0.0013%" },
         { 7, 61594, "INV_Sword_51", "=q3=Magus Blade", "=ds=#h3#, #w10#", "0.0013%" },
         { 8, 61595, "INV_Spear_05", "=q3=Sharpened Iron Bar", "=ds=#h2#, #w7#", "0.0013%" },
+        { 9, 60623, "INV_Bracer_14", "=q2=Runic Shackle", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     HQHighForemanBargulBlackhammer = {
         { 1, 60566, "INV_helmet_11", "=q3=Visor of Command", "=ds=#s1#, #a3#", "20%" },
@@ -2917,6 +3142,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 60565, "INV_axe_14", "=q3=Hateforged Cleaver", "=ds=#h1#, #w1#", "20%" },
         { 8, 60775, "inv_misc_book_10", "=q3=Manual: Intervene", "=q17=#c9#", "15%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 41460, "INV_Hammer_03", "=q2=Fingerbreaker", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 61462, "INV_Hammer_06", "=q2=Hammer of Hate", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     HQEngineerFiggles = {
         { 1, 60540, "INV_helmet_47", "=q3=The Creator's Goggles", "=ds=#s1#, #a1#", "20%" },
@@ -2927,6 +3156,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 60539, "Inv_gizmo_goblingtonkcontroller", "=q3=Decoy Dragonling Remote", "=ds=#s15#", "15%" },
         { 9, 13325, "ability_mount_mechastrider", "=q4=Fluorescent Green Mechanostrider", "=ds=#e7#", "0.025%" },
         { 11, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     HQCorrosis = {
         { 1, 80672, "INV_helmet_32", "=q2=Venomsight Mask", "=ds=#s1#, #a2#", "20%" },
@@ -2934,6 +3164,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 80670, "INV_boots_01", "=q2=Sludge-drenched Sabatons", "=ds=#s12#, #a4#", "20%" },
         { 4, 80671, "INV_weapon_shortblade_15", "=q2=Toxic Ripper", "=ds=#h1#, #w4#", "20%" },
         { 5, 80674, "ability_creature_poison_06", "=q3=Corrosive Core", "=ds=#s14#", "20%" },
+        { 6, 41003, "INV_Ore_TrueSilver_01", "=q2=Essence of Corrosis", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     HQHatereaverAnnihilator = {
         { 1, 60562, "INV_helmet_19", "=q3=Ragereaver's Helm", "=ds=#s1#, #a4#", "20%" },
@@ -2943,6 +3174,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 60559, "INV_gizmo_02", "=q3=Hatereaver Cog", "=ds=#s14#", "20%" },
         { 7, 60560, "INV_mace_14", "=q3=Steamrigged Servohammer", "=ds=#h2#, #w6#", "15%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     HQHargeshDoomcaller = {
         { 1, 51045, "BTNEnchantedNecklace", "=q3=Toxic Talisman", "=ds=#s2#", "25%" },
@@ -2956,6 +3188,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 60546, "INV_staff_13", "=q3=Doomcaller Staff", "=ds=#h2#", "20%" },
         { 12, 60551, "spell_shadow_antishadow", "=q4=Pendant of the Faceless", "=ds=#s14#", "1.2%" },
         { 14, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 15, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 16, 6707, "INV_Jewelry_Talisman_08", "=q2=Proof of Reliance", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 17, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     HQTrash = {
         { 1, 84010, "INV_Scroll_05", "=q3=Plans: Hateforge Belt", "=ds=#p2# #m19#", "0.005%" },
@@ -2968,6 +3203,14 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 60582, "INV_gauntlets_05", "=q3=Incendosaur Skin Gloves", "=ds=#s9#, #a2#", "0.005%" },
         { 10, 60572, "INV_Shoulder_23", "=q3=Incendosaur Skin Pauldrons", "=ds=#s3#, #a2#, From Elites Outside Dungeon", "0.1%" },
         { 11, 60612, "INV_Helmet_47", "=q3=Mixologist Goggles", "=ds=#s1#, #a2#", "0.0025%" },
+        { 12, 60611, "INV_Shield_10", "=q2=Dark Iron Wardguard", "=ds=#s26#", "0.0025%" },
+        { 13, 60613, "INV_Weapon_ShortBlade_05", "=q2=The Backup", "=ds=#h1#, #w4#", "0.0025%" },
+        { 14, 60614, "INV_Helmet_15", "=q2=Emissary's Cap", "=ds=#a1#", "0.0025%" },
+        { 15, 60615, "INV_Belt_35", "=q2=Stoneforge Girdle", "=ds=#a3#", "0.0025%" },
+        { 16, 60617, "INV_Shoulder_23", "=q2=Hatefury Mantle", "=ds=#a1#", "0.0025%" },
+        { 17, 60618, "INV_Jewelry_Ring_24", "=q2=The Obsidian Oppressor", "=ds=#m33#", "0.0025%" },
+        { 18, 60662, "INV_Potion_22", "=q2=Hateforge Brew Filled Flask", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 19, 60697, "INV_Potion_07", "=q2=Dark Iron Vial", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMJaredVoss = {
         { 1, 55377, "INV_Misc_Cape_09", "=q2=Chemist's Shawl", "=ds=#s4#", "50%" },
@@ -2993,6 +3236,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
     DMSneedsShredder = {
         { 1, 1937, "INV_Sword_24", "=q2=Buzz Saw", "=ds=#h1#, #w10#", "10%" },
         { 2, 2169, "INV_Weapon_ShortBlade_05", "=q1=Buzzer Blade", "=ds=#h1#, #w4#", "90%" },
+        { 3, 7365, "INV_Gizmo_01", "=q2=Gnoam Sprecklesprocket", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMGilnid = {
         { 1, 1156, "INV_Jewelry_Ring_09", "=q3=Lavishly Jeweled Ring", "=ds=#s13#", "45%" },
@@ -3026,6 +3270,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 29980, "INV_Jewelry_Ring_22", "=q2=Broken Stonemason's Guild Signet", "=ds=#lvl1#" },
         { 8, 2874, "INV_Letter_15", "=q1=An Unsent Letter", "=ds=#m2#" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 11, 3637, "INV_Misc_Head_Human_01", "=q2=Head of VanCleef", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMCookie = {
         { 1, 5198, "INV_Staff_02", "=q3=Cookie's Stirring Rod", "=ds=#w12#", "35%" },
@@ -3063,6 +3308,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 10798, "INV_Belt_15", "=q3=Atal'alarion's Tusk Ring", "=ds=#s10#, #a4#", "33%" },
         { 3, 10799, "INV_Spear_06", "=q3=Headspike", "=ds=#w7#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 6, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 7, 6181, "INV_Misc_Bone_HumanSkull_01", "=q2=Fetish of Hakkar", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 22444, "Ability_Creature_Poison_04", "=q2=Putrid Vine", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STDreamscythe = {
         { 1, 12465, "INV_Misc_Cape_05", "=q3=Nightfall Drape", "=ds=#s4#", "5%" },
@@ -3074,6 +3322,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 10795, "INV_Jewelry_Ring_04", "=q3=Drakeclaw Band", "=ds=#s13# =q2=#e31#", "5%" },
         { 8, 10796, "INV_Misc_Orb_03", "=q3=Drakestone", "=ds=#s15#", "5%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STWeaver = {
         { 1, 12465, "INV_Misc_Cape_05", "=q3=Nightfall Drape", "=ds=#s4#", "5%" },
@@ -3085,6 +3334,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 10795, "INV_Jewelry_Ring_04", "=q3=Drakeclaw Band", "=ds=#s13# =q2=#e31#", "5%" },
         { 8, 10796, "INV_Misc_Orb_03", "=q3=Drakestone", "=ds=#s15#", "5%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STAvatarofHakkar = {
         { 1, 12462, "INV_Chest_Cloth_42", "=q4=Embrace of the Wind Serpent", "=ds=#s5#, #a1#", "2%" },
@@ -3095,17 +3345,23 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 10838, "INV_Mace_11", "=q3=Might of Hakkar", "=ds=#h3#, #w6#", "17%" },
         { 8, 10844, "INV_Staff_32", "=q3=Spire of Hakkar", "=ds=#w9#", "17%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STJammalan = {
         { 1, 10806, "INV_Chest_Cloth_38", "=q3=Vestments of the Atal'ai Prophet", "=ds=#s5#, #a1#", "33%" },
         { 2, 10808, "INV_Gauntlets_17", "=q3=Gloves of the Atal'ai Prophet", "=ds=#s9#, #a1#", "33%" },
         { 3, 10807, "INV_Pants_11", "=q3=Kilt of the Atal'ai Prophet", "=ds=#s11#, #a1#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 6, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 8, 6181, "INV_Misc_Bone_HumanSkull_01", "=q2=Fetish of Hakkar", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 9, 6212, "INV_Misc_Head_Troll_01", "=q2=Head of Jammal'an", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STOgom = {
         { 1, 10805, "INV_Axe_12", "=q2=Eater of the Dead", "=ds=#h3#, #w1#", "33%" },
         { 2, 10803, "INV_Sword_38", "=q2=Blade of the Wretched", "=ds=#h3#, #w10#", "33%" },
         { 3, 10804, "INV_Hammer_11", "=q2=Fist of the Damned", "=ds=#h1#, #w6#", "33%" },
+        { 4, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STMorphaz = {
         { 1, 12465, "INV_Misc_Cape_05", "=q3=Nightfall Drape", "=ds=#s4#", "5%" },
@@ -3116,6 +3372,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 12243, "INV_Weapon_Halberd_04", "=q3=Smoldering Claw", "=ds=#w7#", "5%" },
         { 7, 10795, "INV_Jewelry_Ring_04", "=q3=Drakeclaw Band", "=ds=#s13# =q2=#e31#", "5%" },
         { 8, 10796, "INV_Misc_Orb_03", "=q3=Drakestone", "=ds=#s15#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 20019, "INV_Misc_MonsterFang_01", "=q2=Tooth of Morphaz", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 20022, "INV_Misc_Key_08", "=q2=Azure Key", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 20025, "INV_Potion_08", "=q2=Blood of Morphaz", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 20085, "INV_Misc_Gem_Topaz_03", "=q2=Arcane Shard", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STHazzas = {
         { 1, 12465, "INV_Misc_Cape_05", "=q3=Nightfall Drape", "=ds=#s4#", "5%" },
@@ -3127,6 +3388,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 10795, "INV_Jewelry_Ring_04", "=q3=Drakeclaw Band", "=ds=#s13# =q2=#e31#", "5%" },
         { 8, 10796, "INV_Misc_Orb_03", "=q3=Drakestone", "=ds=#s15#", "5%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STEranikus = {
         { 1, 10847, "INV_Sword_38", "=q4=Dragon's Call", "=ds=#h1#, #w10#", "0.5%" },
@@ -3138,6 +3400,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 10828, "INV_Weapon_ShortBlade_16", "=q3=Dire Nail", "=ds=#h1#, #w4# =q2=#e31#", "17%" },
         { 10, 10454, "INV_Stone_03", "=q2=Essence of Eranikus", "=ds=#m2#", "100%" },
         { 11, 10455, "INV_Stone_03", "=q2=Chained Essence of Eranikus", "=q1=#m4# =ds=#s14#" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 14, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     STTrash = {
         { 1, 10630, "INV_Crown_01", "=q3=Soulcatcher Halo", "=ds=#s1#, #a1#", "0.02%" },
@@ -3181,6 +3446,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 17746, "INV_Bracer_06", "=q3=Noxxion's Shackles", "=ds=#s8#, #a4#", "33%" },
         { 2, 17744, "INV_Misc_Gem_Pearl_06", "=q3=Heart of Noxxion", "=ds=#s14#", "33%" },
         { 3, 17745, "INV_Wand_04", "=q3=Noxious Shooter", "=ds=#w12#", "33%" },
+        { 4, 17702, "INV_Staff_19", "=q2=Celebrian Rod", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     MaraRazorlash = {
         { 1, 17749, "INV_Shoulder_06", "=q3=Phytoskin Spaulders", "=ds=#s3#, #a2#", "25%" },
@@ -3188,23 +3454,27 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 17750, "INV_Belt_25", "=q2=Chloromesh Girdle", "=ds=#s10#, #a1#", "25%" },
         { 4, 17751, "INV_Pants_05", "=q2=Brusslehide Leggings", "=ds=#s11#, #a2#", "25%" },
         { 6, 51802, "inv_relics_idolofrejuvenation", "=q3=Idol of Evergrowth", "=ds=#s16#, #e16# =q13=#c1#", "8%" },
+        { 7, 60780, "INV_Scroll_05", "=q2=Pattern: Breastplate of the Earth", "=ds=#p7# (265)", "2.5%" },
     },
     MaraLordVyletongue = {
         { 1, 17755, "INV_Belt_24", "=q3=Satyrmane Sash", "=ds=#s10#, #a1#", "33%" },
         { 2, 17754, "INV_Pants_Wolf", "=q3=Infernal Trickster Leggings", "=ds=#s11#, #a3#", "33%" },
         { 3, 17752, "INV_Weapon_ShortBlade_09", "=q3=Satyr's Lash", "=ds=#h1#, #w4#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 17703, "INV_Jewelry_Talisman_08", "=q2=Celebrian Diamond", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     MaraMeshlok = {
         { 1, 17767, "INV_Helmet_17", "=q3=Bloomsprout Headpiece", "=ds=#s1#, #a3#", "33%" },
         { 2, 17741, "INV_Chest_Cloth_15", "=q3=Nature's Embrace", "=ds=#s5#, #a1#", "33%" },
         { 3, 17742, "INV_Chest_Leather_08", "=q3=Fungus Shroud Armor", "=ds=#s5#, #a2#", "33%" },
+        { 4, 60780, "INV_Scroll_05", "=q2=Pattern: Breastplate of the Earth", "=ds=#p7# (265)", "10%" },
     },
     MaraCelebras = {
         { 1, 17740, "INV_Helmet_12", "=q3=Soothsayer's Headdress", "=ds=#s1#, #a2#", "33%" },
         { 2, 17739, "INV_Misc_Cape_17", "=q3=Grovekeeper's Drape", "=ds=#s4#", "33%" },
         { 3, 17738, "Ability_Whirlwind", "=q3=Claw of Celebras", "=ds=#h4#, #w13#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 60780, "INV_Scroll_05", "=q2=Pattern: Breastplate of the Earth", "=ds=#p7# (265)", "2.5%" },
     },
     MaraLandslide = {
         { 1, 17734, "INV_Helmet_20", "=q3=Helm of the Mountain", "=ds=#s1#, #a4#", "25%" },
@@ -3218,6 +3488,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 17719, "INV_Sword_14", "=q3=Inventor's Focal Sword", "=ds=#h3#, #w10#", "33%" },
         { 5, 51809, "inv_scroll_05", "=q4=Schematic: Battery-Powered Crowd Pummeler", "=ds=#p5#", "8%" },
 
+        { 6, 40083, "INV_Scroll_03", "=q2=Schematic: Jewelry Scope", "=ds=#p5# (225)", "8%" },
     },
     MaraRotgrip = {
         { 1, 17732, "INV_Shoulder_05", "=q3=Rotgrip Mantle", "=ds=#s3#, #a1#", "33%" },
@@ -3254,6 +3525,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 9379, "INV_Sword_45", "=q3=Sang'thraze the Deflector", "=ds=#h1#, #w10#", "25%" },
         { 5, 9372, "INV_Sword_40", "=q4=Sul'thraze the Lasher", "=ds=#h2#, #w10#" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 8, 9523, "INV_Potion_25", "=q2=Troll Temper", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     ZFThekatheMartyr = {
         { 1, 10660, "INV_Misc_Rune_04", "=q1=First Mosh'aru Tablet", "=ds=#m3#", "100%" },
@@ -3279,6 +3551,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
     },
     ZFDustwraith = {
         { 1, 12471, "INV_Staff_21", "=q3=Desertwalker Cane", "=ds=#s15#", "19%" },
+        { 2, 9523, "INV_Potion_25", "=q2=Troll Temper", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     ZFZerillis = {
         { 1, 12470, "INV_Bracer_04", "=q3=Sandstalker Ankleguards", "=ds=#s12#, #a2#", "19%" },
@@ -3288,6 +3561,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 9467, "INV_Misc_MonsterFang_01", "=q2=Gahz'rilla Fang", "=ds=#h1#, #w4#", "50%" },
         { 4, 80747, "INV_Gauntlets_30", "=q3=Electrified Gloves", "=ds=#s9#, #a2#", "50%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 7, 8707, "INV_Misc_MonsterScales_03", "=q2=Gahz'rilla's Electrified Scale", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     ZFHydromancerVelratha = {
         { 1, 9234, "INV_Jewelry_Amulet_05", "=q1=Tiara of the Deep", "=ds=#m3#", "100%" },
@@ -3304,6 +3578,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 11086, "INV_Sword_43", "=q3=Jang'thraze the Protector", "=ds=#h3#, #w10#", "20%" },
         { 6, 9372, "INV_Sword_40", "=q4=Sul'thraze the Lasher", "=ds=#h2# #w10#" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 9523, "INV_Potion_25", "=q2=Troll Temper", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Zel'jeb the Ancient 62495
     ZFZeljeb = {
@@ -3380,6 +3655,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 10761, "INV_Sword_34", "=q3=Coldrage Dagger", "=ds=#h1#, #w4#", "20%" },
         { 5, 10765, "INV_Gauntlets_09", "=q2=Bonefingers", "=ds=#s9#, #a2#", "20%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 10420, "INV_Misc_Bone_HumanSkull_01", "=q2=Skull of the Coldbringer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     RFDTrash = {
         { 1, 10574, "INV_Misc_Cape_04", "=q3=Corpseshroud", "=ds=#s1#, #a1#", "0.01%" },
@@ -3451,12 +3727,14 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 9416, "INV_Spear_08", "=q3=Grimlok's Charge", "=ds=#w7#", "33%" },
         { 3, 9414, "INV_Pants_06", "=q2=Oilskin Leggings", "=ds=#s11#, #a2#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 7670, "INV_Misc_Gem_Sapphire_02", "=q2=Shattered Necklace Sapphire", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UldArchaedas = {
         { 1, 11118, "INV_Stone_15", "=q3=Archaedic Stone", "=ds=#s13# =q2=#e31#", "33%" },
         { 2, 9413, "INV_Hammer_12", "=q3=The Rockpounder", "=ds=#h2#, #w6#", "33%" },
         { 3, 9418, "INV_Sword_47", "=q3=Stoneslayer", "=ds=#h2#, #w10#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 6, 7672, "INV_Misc_Orb_03", "=q2=Shattered Necklace Power Source", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UldTrash = {
         { 1, 9431, "INV_Helmet_28", "=q3=Papal Fez", "=ds=#s1#, #a1#", "0.01%" },
@@ -3491,6 +3769,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 7756, "INV_Gauntlets_07", "=q2=Dog Training Gloves", "=ds=#s9#, #a2#", "33%" },
         { 3, 3456, "Ability_Hunter_BeastCall", "=q2=Dog Whistle", "=ds=#e15#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 5805, "INV_Misc_Organ_02", "=q2=Heart of Zeal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SMDoan = {
         { 1, 7714, "INV_Weapon_ShortBlade_07", "=q3=Hypnotic Blade", "=ds=#h3#, #w4#", "25%" },
@@ -3498,6 +3777,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 7712, "INV_Shoulder_05", "=q2=Mantle of Doan", "=ds=#s3#, #a1#", "25%" },
         { 4, 7711, "INV_Chest_Cloth_25", "=q2=Robe of Doan", "=ds=#s5#, #a1#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 7, 5805, "INV_Misc_Organ_02", "=q2=Heart of Zeal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SMDoansBox = {
         { 1, 0, "", "=q6=#cb1#", "" },
@@ -3515,6 +3795,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 10330, "INV_Pants_03", "=q3=Scarlet Leggings", "=ds=#s11#, #a3#", "25%" },
         { 4, 7717, "INV_Weapon_Halberd_05", "=q3=Ravager", "=ds=#h2#, #w1#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 7, 5805, "INV_Misc_Organ_02", "=q2=Heart of Zeal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SMQuartermaster = {
         { 1, 55475, "INV_Bracer_09", "=q3=Cuffs of Evocation", "=ds=#s8#, #a1#", "25%" },
@@ -3540,6 +3821,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 7722, "INV_Jewelry_Amulet_01", "=q3=Triune Amulet", "=ds=#s2#", "33%" },
         { 3, 7721, "INV_Hammer_02", "=q3=Hand of Righteousness", "=ds=#h3#, #w6#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 5805, "INV_Misc_Organ_02", "=q2=Heart of Zeal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SMVishas = {
         { 1, 7682, "INV_Spear_01", "=q3=Torturing Poker", "=ds=#h1#, #w4#", "50%" },
@@ -3547,6 +3829,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 80741, "inv_belt_32", "=q3=Torturer's Girdle", "=ds=#s10#, #a2#", "35%" },
         { 5, 80742, "inv_helmet_34", "=q3=Searing Cowl", "=ds=#s1#, #a1#", "35%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 8, 5805, "INV_Misc_Organ_02", "=q2=Heart of Zeal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SMDukeDreadmoore = {
         { 1, 55386, "INV_Belt_26", "=q3=Harbinger Girdle", "=ds=#s10#, #a3#", "25%" },
@@ -3687,6 +3970,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 6681, "INV_Weapon_ShortBlade_10", "=q1=Thornspike", "=ds=#h1#, #w4#", "100%" },
         { 3, 80732, "INV_Gauntlets_05", "=q2=Boar Tamer Gloves", "=ds=#s9#, #a2#", "35%" },
         { 4, 80733, "INV_Sword_19", "=q3=Cursed Thornblade", "=ds=#h3#, #w10#", "35%" },
+        { 5, 5825, "INV_Jewelry_Necklace_01", "=q2=Treshala's Pendant", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     RFKDeathSpeakerJargba = {
         { 1, 2816, "INV_Mace_07", "=q3=Death Speaker Scepter", "=ds=#h3#, #w6#", "33%" },
@@ -3697,6 +3981,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 6687, "INV_Weapon_Halbard_01", "=q3=Corpsemaker", "=ds=#h2#, #w1#", "33%" },
         { 2, 6686, "INV_Helmet_09", "=q2=Tusken Helm", "=ds=#s1#, #a3#", "33%" },
         { 3, 80734, "inv_pants_03", "=q3=Quilguard Legguards", "=ds=#s11#, #a3#", "33%" },
+        { 4, 5825, "INV_Jewelry_Necklace_01", "=q2=Treshala's Pendant", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     RFKRazorfenSpearhide = {
         { 1, 6679, "INV_Spear_05", "=q2=Armor Piercer", "=ds=#w7#", "80%" },
@@ -3722,10 +4007,14 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 17042, "INV_Weapon_Rifle_01", "=q2=Nail Spitter", "=q1=#m4# =ds=#w5#" },
         { 8, 17039, "INV_Misc_Bone_DwarfSkull_01", "=q2=Skullbreaker", "=q1=#m4# =ds=#h3#, #w6#" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 11, 5825, "INV_Jewelry_Necklace_01", "=q2=Treshala's Pendant", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 5792, "INV_Jewelry_Talisman_01", "=q2=Razorflank's Medallion", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 5793, "INV_Misc_Organ_01", "=q2=Razorflank's Heart", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     RFKEarthcallerHalmgar = {
         { 1, 6689, "INV_Staff_01", "=q3=Wind Spirit Staff", "=ds=#w9#", "50%" },
         { 3, 6688, "INV_Helmet_17", "=q2=Whisperwind Headdress", "=ds=#s1#, #a2#", "50%" },
+        { 4, 5825, "INV_Jewelry_Necklace_01", "=q2=Treshala's Pendant", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Rotthorn 62503
     RFKRotthorn = {
@@ -3757,6 +4046,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 11813, "INV_Misc_Note_01", "=q2=Formula: Smoking Heart of the Mountain", "=ds=#p4# (265)", "15%" },
         { 9, 11811, "INV_Misc_Gem_Bloodstone_01", "=q3=Smoking Heart of the Mountain", "=ds=#s14#" },
         { 11, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 11129, "INV_Enchant_ShardGlowingLarge", "=q2=Essence of the Elements", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDHighInterrogatorGerstahn = {
         { 1, 11626, "INV_Misc_Cape_18", "=q3=Blackveil Cape", "=ds=#s4#", "25%" },
@@ -3765,6 +4056,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 11625, "INV_Misc_Orb_03", "=q3=Enthralled Sphere", "=ds=#s15#", "25%" },
         { 6, 11140, "INV_Misc_Key_10", "=q1=Prison Cell Key", "=ds=#e14#", "100%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDAnubshiah = {
         { 1, 11678, "INV_Chest_Plate08", "=q3=Carapace of Anub'shiah", "=ds=#s5#, #a4#", "15%" },
@@ -3772,6 +4064,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 11675, "INV_Boots_01", "=q3=Shadefiend Boots", "=ds=#s12#, #a2#", "33%" },
         { 5, 11731, "INV_Boots_01", "=q3=Savage Gladiator Greaves", "=ds=#s12#, #a3#", "33%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDEviscerator = {
         { 1, 11685, "INV_Shoulder_13", "=q3=Splinthide Shoulders", "=ds=#s3#, #a2#", "25%" },
@@ -3779,6 +4072,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11730, "INV_Gauntlets_04", "=q3=Savage Gladiator Grips", "=ds=#s9#, #a3#", "25%" },
         { 4, 11686, "INV_Belt_12", "=q3=Girdle of Beastial Fury", "=ds=#s10#, #a2#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDGorosh = {
         { 1, 11726, "INV_Chest_Chain_15", "=q4=Savage Gladiator Chain", "=ds=#s5#, #a3#", "15%" },
@@ -3786,6 +4080,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 22257, "INV_Jewelry_Ring_36", "=q3=Bloodclot Band", "=ds=#s13#", "30%" },
         { 4, 22266, "INV_Spear_01", "=q3=Flarethorn", "=ds=#h1#, #w4#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDGrizzle = {
         { 1, 11722, "INV_Shoulder_30", "=q3=Dregmetal Spaulders", "=ds=#s3#, #a3#", "25%" },
@@ -3795,6 +4090,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 11610, "INV_Scroll_03", "=q3=Plans: Dark Iron Pulverizer", "=ds=#p2# (265)", "100%" },
         { 7, 11608, "INV_Hammer_09", "=q3=Dark Iron Pulverizer", "=ds=#h2#, #w6#" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDHedrum = {
         { 1, 11729, "INV_Helmet_01", "=q3=Savage Gladiator Helm", "=ds=#s1#, #a3#", "25%" },
@@ -3802,6 +4098,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11634, "INV_Gauntlets_12", "=q3=Silkweb Gloves", "=ds=#s9#, #a1#", "25%" },
         { 4, 11635, "INV_Weapon_ShortBlade_10", "=q3=Hookfang Shanker", "=ds=#h1#, #w4#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDOkthor = {
         { 1, 11665, "INV_Gauntlets_15", "=q3=Ogreseer Fists", "=ds=#s9#, #a2#", "25%" },
@@ -3809,6 +4106,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11728, "INV_Pants_03", "=q3=Savage Gladiator Leggings", "=ds=#s11#, #a3#", "25%" },
         { 4, 11824, "INV_Jewelry_Ring_08", "=q3=Cyclopean Band", "=ds=#s13#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDTheldren = {
         { 1, 0, "", "=q6=#j3#", "=q0="..L["Arena Spoils"] },
@@ -3817,6 +4115,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 22318, "INV_Weapon_Bow_12", "=q3=Malgen's Long Bow", "=ds=#w2#", "26%" },
         { 5, 22317, "INV_Gauntlets_11", "=q3=Lefty's Brass Knuckle", "=ds=#h1#, #w13#", "17%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 22047, "INV_Jewelry_Necklace_28", "=q2=Top Piece of Lord Valthalak's Amulet", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDHoundmaster = {
         { 1, 11623, "INV_Misc_Cape_20", "=q3=Spritecaster Cape", "=ds=#s4#", "25%" },
@@ -3824,6 +4123,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11628, "INV_Weapon_Bow_04", "=q3=Houndmaster's Bow", "=ds=#w2#", "25%" },
         { 4, 11629, "INV_Weapon_Rifle_07", "=q3=Houndmaster's Rifle", "=ds=#w5#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDForgewright = {
         { 1, 11000, "INV_Misc_Key_08", "=q1=Shadowforge Key", "=q1=#m4# =ds=#e14#" },
@@ -3834,6 +4135,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11748, "INV_Staff_13", "=q3=Pyric Caduceus", "=ds=#w12#", "25%" },
         { 4, 11750, "INV_Staff_18", "=q3=Kindling Stave", "=ds=#w9#", "25%" },
         { 6, 11207, "INV_Misc_Note_01", "=q2=Formula: Enchant Weapon - Fiery Weapon", "=ds=#p4# (265)", "16%" },
+        { 7, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDTheVault = {
         { 1, 0, "", "=q6=Dark Keeper", "" },
@@ -3860,6 +4163,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
     BRDVerek = {
         { 1, 11755, "INV_Misc_Bandage_14", "=q3=Verek's Collar", "=ds=#s2#", "12.5%" },
         { 2, 22242, "INV_Belt_18", "=q3=Verek's Leash", "=ds=#s10#, #a3#", "12.5%" },
+        { 3, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDFineousDarkvire = {
         { 1, 11839, "INV_Helmet_44", "=q3=Chief Architect's Monocle", "=ds=#s1#, #a1#", "25%" },
@@ -3868,6 +4172,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 11841, "INV_Pants_09", "=q3=Senior Designer's Pantaloons", "=ds=#s11#, #a1#", "25%" },
         { 6, 11840, "INV_Shirt_Black_01", "=q1=Master Builder's Shirt", "=ds=#s6#", "5%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 56098, "INV_Misc_Note_06", "=q2=Bottom Half of Advanced Jewelcrafting XI: Hard as Diamonds", "=ds=#m3#", "9%" },
+        { 10, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 11468, "INV_Misc_Bag_09_Black", "=q2=Dark Iron Fanny Pack", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 10999, "INV_Hammer_23", "=q2=Ironfel", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDLordIncendius = {
         { 1, 11766, "INV_Bracer_05", "=q3=Flameweave Cuffs", "=ds=#s8#, #a1# =q2=#e31#", "25%" },
@@ -3876,6 +4185,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 11767, "INV_Bracer_18", "=q3=Emberplate Armguards", "=ds=#s8#, #a4# =q2=#e31#", "25%" },
         { 6, 19268, "INV_Misc_Ticket_Tarot_Elemental_01", "=q3=Ace of Elementals", "=ds=#e19#", "2%", nil, { { 19289, }, } },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 11129, "INV_Enchant_ShardGlowingLarge", "=q2=Essence of the Elements", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 11126, "INV_Misc_Rune_04", "=q2=Tablet of Kurniya", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 21987, "INV_Ore_Thorium_01", "=q2=Incendicite of Incendius", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDBaelGar = {
         { 1, 11807, "INV_Belt_11", "=q3=Sash of the Burning Heart", "=ds=#s10#, #a1#", "25%" },
@@ -3883,6 +4196,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11805, "INV_Hammer_09", "=q3=Rubidium Hammer", "=ds=#h3#, #w6#", "25%" },
         { 4, 11803, "INV_Hammer_09", "=q3=Force of Magma", "=ds=#h2#, #w6#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDGeneralAngerforge = {
         { 1, 11820, "INV_Chest_Plate04", "=q3=Royal Decorated Armor", "=ds=#s5#, #a3#", "20%" },
@@ -3891,6 +4206,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 11817, "INV_Sword_25", "=q3=Lord General's Sword", "=ds=#h3#, #w10# ", "20%" },
         { 5, 11816, "INV_Weapon_Halberd_06", "=q3=Angerforge's Battle Axe", "=ds=#h2#, #w1#", "20%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 9, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 11, 11468, "INV_Misc_Bag_09_Black", "=q2=Dark Iron Fanny Pack", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 11464, "INV_Misc_Rune_07", "=q2=Marshal Windsor's Lost Information", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDGolemLordArgelmach = {
         { 1, 11823, "INV_Pants_13", "=q3=Luminary Kilt", "=ds=#s11#, #a2#", "25%" },
@@ -3898,6 +4218,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 11669, "INV_Jewelry_Ring_05", "=q3=Naglering", "=ds=#s13#", "25%" },
         { 4, 11819, "INV_Jewelry_Talisman_06", "=q3=Second Wind", "=ds=#s14#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 10, 11468, "INV_Misc_Bag_09_Black", "=q2=Dark Iron Fanny Pack", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 11268, "INV_Misc_Head_Dwarf_01", "=q2=Head of Argelmach", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 11465, "INV_Misc_Rune_07", "=q2=Marshal Windsor's Lost Information", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDGuzzler = {
         { 1, 0, "", "=q6=Hurley Blackbreath", "" },
@@ -3933,12 +4259,16 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 11832, "INV_Jewelry_Amulet_07", "=q3=Burst of Knowledge", "=ds=#s14#", "25%" },
         { 6, 11809, "INV_Spear_01", "=q3=Flame Wrath", "=ds=#w7#", "25%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 11, 11129, "INV_Enchant_ShardGlowingLarge", "=q2=Essence of the Elements", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDPanzor = {
         { 1, 22245, "INV_Boots_Cloth_05", "=q3=Soot Encrusted Footwear", "=ds=#s12#,#a1#", "25%" },
         { 2, 11787, "INV_Boots_Plate_01", "=q3=Shalehusk Boots", "=ds=#s12#, #a4#", "25%" },
         { 3, 11785, "INV_Shield_06", "=q3=Rock Golem Bulwark", "=ds=#w8#", "25%" },
         { 4, 11786, "INV_Sword_47", "=q3=Stone of the Earth", "=ds=#h2#, #w10#", "25%" },
+        { 5, 11129, "INV_Enchant_ShardGlowingLarge", "=q2=Essence of the Elements", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDTomb = {
         { 1, 0, "", "=q6=Chest of The Seven", "" },
@@ -3962,6 +4292,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 22400, "INV_Relics_LibramofTruth", "=q3=Libram of Truth", "=ds=#s16#, #e18# =q16=#c4#", "20%" },
         { 5, 22208, "INV_Hammer_10", "=q3=Lavastone Hammer", "=ds=#h2#, #w6#", "20%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     BRDEmperorDagranThaurissan = {
         { 1, 11684, "Spell_Frost_FrostBrand", "=q4=Ironfoe", "=ds=#h3#, #w6#", "1%" },
@@ -3977,6 +4309,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 20, 11934, "INV_Jewelry_Ring_24", "=q3=Emperor's Seal", "=ds=#s13# =q2=#e31#", "20%" },
         { 21, 11928, "INV_Mace_13", "=q3=Thaurissan's Royal Scepter", "=ds=#s15#", "20%" },
         { 22, 11932, "INV_Staff_30", "=q3=Guiding Stave of Wisdom", "=ds=#w9#", "20%" },
+        { 23, 56104, "INV_Misc_Note_04", "=q2=Bottom Half of Advanced Gemology I", "=ds=#m3#", "30%" },
+        { 24, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 25, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 26, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 27, 11468, "INV_Misc_Bag_09_Black", "=q2=Dark Iron Fanny Pack", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDPrincess = {
         { 1, 12557, "INV_Shoulder_25", "=q3=Ebonsteel Spaulders", "=ds=#s3#, #a4#", "25%" },
@@ -3984,6 +4321,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 12556, "INV_Boots_Wolf", "=q3=High Priestess Boots", "=ds=#s12#, #a1#", "25%" },
         { 4, 12553, "INV_Boots_02", "=q3=Swiftwalker Boots", "=ds=#s12#, #a2#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 8, 11468, "INV_Misc_Bag_09_Black", "=q2=Dark Iron Fanny Pack", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     BRDBSPlans = {
         { 1, 11614, "INV_Scroll_06", "=q2=Plans: Dark Iron Mail", "=ds=#p2# (270)", "0.02%" },
@@ -4021,6 +4360,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 14148, "INV_Bracer_13", "=q2=Crystalline Cuffs", "=ds=#s8#, #a1#", "33.33%" },
         { 3, 14145, "INV_Weapon_ShortBlade_12", "=q2=Cursed Felblade", "=ds=#h3#, #w10#", "33.33%" },
         { 4, 64, "INV_Helmet_48", "=q2=Fiery Cloak", "=ds=#lvl1#" },
+        { 5, 14540, "INV_Misc_Organ_01", "=q2=Taragaman the Hungerer's Heart", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     RFCOggleflint = {
         { 1, 80700, "INV_MISC_BONE_01", "=q2=Tribal Trogg Club", "=ds=#h3#, #w6#", "35%" },
@@ -4033,6 +4373,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 14147, "INV_Bracer_07", "=q2=Cavedweller Bracers", "=ds=#s8#, #a3#", "33.33%" },
         { 3, 14151, "INV_Weapon_ShortBlade_25", "=q2=Chanting Blade", "=ds=#h1#, #w4#", "33.33%" },
         { 4, 80111, "INV_Shirt_07", "=q2=Ash-Covered Tunic", "=ds=#lvl1#" },
+        { 5, 55004, "INV_Jewelry_Talisman_01", "=q2=Shattered Burning Blade Medallion", "=ds=#m33#", "25%" },
     },
     RFCBazzalan = {
         { 1, 80705, "INV_SPEAR_08", "=q2=Satyr Poker", "=ds=#h2#, #w7#", "30%" },
@@ -4102,6 +4443,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 6392, "INV_Belt_10", "=q3=Belt of Arugal", "=ds=#s10#, #a1#", "33%" },
         { 3, 6220, "INV_Weapon_ShortBlade_25", "=q3=Meteor Shard", "=ds=#h1#, #w4#", "33%" },
         { 5, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "1%" },
+        { 6, 5442, "INV_Misc_Head_Human_01", "=q2=Head of Arugal", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SFKJordansHammer = {
         { 1, 6895, "INV_Hammer_09", "=q1=Jordan's Smithing Hammer", "=ds=#m3#" },
@@ -4121,10 +4463,12 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 3194, "INV_Mace_01", "=q3=Black Malice", "=ds=#h2#, #w6#", "0.02%" },
         { 10, 2205, "INV_Sword_41", "=q3=Duskbringer", "=ds=#h2#, #w10#", "0.01%" },
         { 11, 1484, "INV_Wand_04", "=q3=Witching Stave", "=ds=#w9#", "0.01%" },
+        { 12, 70189, "INV_Misc_Note_01", "=q2=Plans: Fangclaw Relic", "=ds=#p18# (120)" },
     },
     DMEPusillin = {
         { 1, 18267, "INV_Scroll_03", "=q2=Recipe: Runn Tum Tuber Surprise", "=ds=#p3# (275)", "100%" },
         { 3, 18249, "INV_Misc_Key_10", "=q1=Crescent Key", "=ds=#e14#", "100" },
+        { 4, 18261, "INV_Misc_Book_07", "=q2=Book of Incantations", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMEZevrimThornhoof = {
         { 1, 18319, "INV_Helmet_38", "=q3=Fervent Helm", "=ds=#s1#, #a3# =q2=#e32#", "20%" },
@@ -4133,6 +4477,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 18308, "INV_Helmet_51", "=q2=Clever Hat", "=ds=#s1#, #a2#", "20%" },
         { 6, 18306, "INV_Gauntlets_22", "=q2=Gloves of Shadowy Mist", "=ds=#s9#, #a1#", "20%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMELethtendris = {
         { 1, 18325, "INV_Helmet_31", "=q3=Felhide Cap", "=ds=#s1#, #a2#", "25%" },
@@ -4140,6 +4485,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 18301, "INV_Wand_06", "=q2=Lethtendris's Wand", "=ds=#w12#", "25%" },
         { 5, 18302, "INV_Jewelry_Ring_20", "=q2=Band of Vigor", "=ds=#s13#", "25%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 9, 18426, "Spell_Nature_Web", "=q2=Lethtendris's Web", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMEPimgib = {
         { 1, 18354, "INV_Jewelry_Amulet_05", "=q3=Pimgib's Collar", "=ds=#s14# =q11=#c8#", "14%" },
@@ -4152,6 +4499,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 18305, "INV_Pants_04", "=q2=Breakwater Legguards", "=ds=#s11#, #a4#", "20%" },
         { 8, 18307, "INV_Boots_05", "=q2=Riptide Shoes", "=ds=#s12#, #a1#", "20%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 18299, "INV_Potion_28", "=q2=Hydrospawn Essence", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMEAlzzin = {
         { 1, 18328, "INV_Misc_Cape_17", "=q3=Shadewood Cloak", "=ds=#s4#", "10%" },
@@ -4166,6 +4515,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 18315, "INV_Jewelry_Ring_28", "=q3=Ring of Demonic Potency", "=ds=#s13#", "10%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
         { 13, 83574, "inv_misc_book_11", "=q3=Book of Wrath IX", "=ds=#e20#, =q13=#c1#", "10%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     DMEShard = {
         { 1, 18501, "INV_Enchant_ShardRadientSmall", "=q1=Felvine Shard", "=ds=#m8#" },
@@ -4179,6 +4530,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 22315, "INV_Hammer_02", "=q3=Hammer of Revitalization", "=ds=#h3#, #w6#", "17%" },
         { 7, 22314, "INV_Spear_06", "=q3=Huntsman's Harpoon", "=ds=#w7#", "17%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 21984, "INV_Jewelry_Necklace_30", "=q2=Left Piece of Lord Valthalak's Amulet", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMETrash = {
         { 1, 18289, "INV_Jewelry_Necklace_09", "=q3=Barbed Thorn Necklace", "=ds=#s2#", "0.5%" },
@@ -4205,6 +4557,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 16, 18250, "INV_Misc_Key_11", "=q2=Gordok Shackle Key", "=ds=#e14#", "13%" },
         { 17, 18268, "INV_Misc_Key_04", "=q1=Gordok Inner Door Key", "=ds=#e14#", "100%" },
         { 19, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 20, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 21, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMNStomperKreeg = {
         { 1, 18425, "INV_Drink_05", "=q2=Kreeg's Mug", "=ds=#s15#", "40%" },
@@ -4214,6 +4568,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 20, 18287, "INV_Drink_11", "=q1=Evermurky", "=ds=#e3#" },
         { 21, 18288, "INV_Cask_02", "=q1=Molasses Firewater", "=ds=#e3#" },
         { 22, 9260, "INV_Drink_01", "=q1=Volatile Rum", "=ds=#e3#" },
+        { 23, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 24, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMNGuardFengus = {
         { 1, 18450, "INV_Chest_Cloth_24", "=q2=Robe of Combustion", "=ds=#s5#, #a1#", "13%" },
@@ -4227,6 +4583,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 18250, "INV_Misc_Key_11", "=q2=Gordok Shackle Key", "=ds=#e14#", "13%" },
         { 16, 0, "", "=q6=#cb7#", "" },
         { 17, 18266, "INV_Misc_Key_02", "=q1=Gordok Courtyard Key", "=ds=#e14#", "1.2%" },
+        { 18, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 19, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMNThimblejack = {
         { 1, 18414, "INV_Scroll_04", "=q4=Pattern: Belt of the Archmage", "=ds=#p8# (300)", "2%" },
@@ -4270,6 +4628,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 14, 18460, "INV_Weapon_Rifle_07", "=q2=Unsophisticated Hand Cannon", "=ds=#w5#", "8%" },
         { 16, 18250, "INV_Misc_Key_11", "=q2=Gordok Shackle Key", "=ds=#e14#", "13%" },
         { 18, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 19, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 20, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMNCaptainKromcrush = {
         { 1, 18503, "INV_Chest_Chain_14", "=q3=Kromcrush's Chestplate", "=ds=#s5#, #a4#", "25%" },
@@ -4277,6 +4637,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 18507, "INV_Boots_05", "=q3=Boots of the Full Moon", "=ds=#s12#, #a1#", "25%" },
         { 4, 18502, "INV_Weapon_Halberd_09", "=q3=Monstrous Glaive", "=ds=#w7#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMNKingGordok = {
         { 1, 18526, "INV_Crown_01", "=q3=Crown of the Ogre King", "=ds=#s1#, #a1#", "13%" },
@@ -4292,6 +4654,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 19, 12727, "INV_Scroll_05", "=q3=Plans: Enchanted Thorium Breastplate", "=q1=#m4# =ds=#p2# (300)" },
         { 20, 12618, "INV_Chest_Plate10", "=q3=Enchanted Thorium Breastplate", "=ds=#s5#, #a4#" },
         { 22, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 23, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 24, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     DMNChoRush = {
         { 1, 18490, "INV_Helmet_41", "=q3=Insightful Hood", "=ds=#s1#, #a2#", "25%" },
@@ -4299,6 +4663,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 18485, "INV_Shield_13", "=q3=Observer's Shield", "=ds=#w8#", "25%" },
         { 4, 18484, "INV_Weapon_ShortBlade_04", "=q3=Cho'Rush's Blade", "=ds=#h1#, #w10#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 41878, "INV_Misc_Book_11", "=q2=Trashed Book", "=ds=#m3#", "100%" },
+        { 8, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMTome = {
         { 1, 18401, "INV_Misc_Book_11", "=q4=Foror's Compendium of Dragon Slaying", "=ds=#e20# =q17=#c9#=ds=, =q16=#c4#", "0.2%, 10%" },
@@ -4357,6 +4723,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 18352, "INV_Shield_18", "=q2=Petrified Bark Shield", "=ds=#w8#", "25%" },
         { 5, 18353, "INV_Staff_08", "=q2=Stoneflower Staff", "=ds=#w9#", "25%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 9, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMWIllyannaRavenoak = {
         { 1, 18383, "INV_Gauntlets_09", "=q3=Force Imbued Gauntlets", "=ds=#s9#, #a4#", "25%" },
@@ -4365,6 +4733,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 18349, "INV_Gauntlets_12", "=q2=Gauntlets of Accuracy", "=ds=#s9#, #a3#", "25%" },
         { 5, 18347, "INV_Axe_11", "=q2=Well Balanced Axe", "=ds=#h1#, #w1#", "25%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 42334, "INV_Scroll_05", "=q2=Outline: Starfeather Arrows", "=ds=#p1# (300)", "6%" },
+        { 9, 55580, "INV_Misc_Book_09", "=q2=Codex of Searing Shot V", "=ds=#e20#, #c5#", "17%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMWMagisterKalendris = {
         { 1, 18374, "INV_Shoulder_24", "=q3=Flamescarred Shoulders", "=ds=#s3#, #a2#", "20%" },
@@ -4376,6 +4748,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 22309, "INV_Scroll_06", "=q2=Pattern: Big Bag of Enchantment", "=ds=#p8# (300)", "15%" },
         { 9, 22249, "INV_Misc_Bag_BigBagofEnchantments", "=q2=Big Bag of Enchantment", "=ds=#m37# #p4# #e10#" },
         { 11, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMWTsuzee = {
         { 1, 18387, "INV_Gauntlets_16", "=q3=Brightspark Gloves", "=ds=#s9#, #a1#", "33%" },
@@ -4396,6 +4770,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         --{ 70050, "inv_shoulder_11", "=q3=Shoulderplates of Misfortune", "=ds=#s3#, #a4#, Currently off the Loot table", "0%" },
         --{ 70055, "inv_chest_plate08", "=q3=Breastplate of Forgotten Valor", "=ds=#s5#, #a4#, Currently off the Loot table", "0%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     DMWHelnurath = {
         { 1, 18757, "INV_Shoulder_25", "=q3=Diabolic Mantle", "=ds=#s3#, #a1#", "25%" },
@@ -4417,6 +4793,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 18392, "INV_Weapon_ShortBlade_05", "=q3=Distracting Dagger", "=ds=#h4#, #w4#", "10%" },
         --{ 70056, "inv_helmet_25", "=q3=Horned Helm of Ancient Kings", "=ds=#s1#, #a4#, Currently off the Loot table", "0%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     DMWShendralarProvisioner = {
         { 1, 18487, "INV_Scroll_03", "=q1=Pattern: Mooncloth Robe", "=ds=#p8# (300)" },
@@ -4527,11 +4905,18 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 12926, "Spell_Holy_InnerFire", "=q3=Flaming Band", "=ds=#s13# =q2=#e31#", "20%" },
         { 8, 23320, "INV_Misc_StoneTablet_11", "=q3=Tablet of Flame Shock VI", "=ds=#e20# =q15=#c7#", "8%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 17322, "INV_Misc_Gem_Pearl_04", "=q2=Eye of the Emberseer", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 21988, "INV_Ammo_FireTar", "=q2=Ember of Emberseer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSRunewatcher = {
         { 1, 12604, "INV_Crown_02", "=q3=Starfire Tiara", "=ds=#s1#, #a1#", "33%" },
         { 2, 12930, "INV_Misc_Root_02", "=q3=Briarwood Reed", "=ds=#s14#", "33%" },
         { 3, 12605, "INV_Misc_Bone_ElfSkull_01", "=q3=Serpentine Skuller", "=ds=#w12#", "33%" },
+        { 4, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 5, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 6, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSSolakar = {
         { 1, 16695, "INV_Shoulder_02", "=q3=Devout Mantle", "=ds=#s3#, #a1# (D1, =q9=#c5#=ds=)", "20%" },
@@ -4542,6 +4927,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 18657, "INV_Scroll_06", "=q2=Schematic: Hyper-Radiant Flame Reflector", "=ds=#p5# (290)", "6%" },
         { 9, 18638, "INV_Misc_EngGizmos_04", "=q3=Hyper-Radiant Flame Reflector", "=ds=#s14#" },
         { 11, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 14, 16786, "INV_Misc_Eye_01", "=q2=Black Dragonspawn Eye", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSFlame = {
         { 1, 13371, "INV_Misc_Orb_05", "=q2=Father Flame", "=ds=#s15#", "0.02-0.14%" },
@@ -4564,6 +4952,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 17, 12806, "INV_Chest_Plate04", "=q3=Unforged Rune Covered Breastplate", "=ds=#m8#" },
         { 18, 12696, "INV_Scroll_03", "=q3=Plans: Demon Forged Breastplate", "=q1=#m4#, =ds=#p2# (285)" },
         { 19, 12628, "INV_Chest_Plate06", "=q3=Demon Forged Breastplate", "=ds=#s5#, #a4#" },
+        { 20, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 21, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 22, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSRend = {
         { 1, 12590, "INV_Weapon_ShortBlade_25", "=q4=Felstriker", "=ds=#h1#, #w4#", "1%" },
@@ -4580,6 +4971,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 14, 12939, "INV_Sword_40", "=q3=Dal'Rend's Tribal Guardian", "=ds=#h4#, #w10#", "8%" },
         { 15, 12583, "INV_Weapon_Halberd_04", "=q3=Blackhand Doomsaw", "=ds=#w7# ", "8%" },
         { 16, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 17, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 18, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 19, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 20, 12630, "INV_Misc_Head_Orc_01", "=q2=Head of Rend Blackhand", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSGyth = {
         { 1, 12871, "INV_Shield_21", "=q4=Chromatic Carapace", "=ds=#m3#", "4%", nil, {
@@ -4592,6 +4987,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 12952, "INV_Helmet_23", "=q3=Gyth's Skull", "=ds=#s1#, #a4# =q2=#e32#", "20%" },
         { 10, 13522, "INV_Scroll_06", "=q2=Recipe: Flask of Chromatic Resistance", "=ds=#p1# (300)", "3%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     UBRSBeast = {
         { 1, 12731, "INV_Misc_MonsterScales_15", "=q4=Pristine Hide of the Beast", "=ds=#m33#", "1.896%", nil, {
@@ -4610,6 +5007,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 15, 24101, "INV_Misc_Book_02", "=q3=Book of Ferocious Bite V", "=ds=#e20# =q13=#c1#", "13%" },
         { 16, 19227, "INV_Misc_Ticket_Tarot_Beasts_01", "=q3=Ace of Beasts", "=ds=#e19#", "5%", nil, { { 19288, }, } },
         { 18, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 19, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 20, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     UBRSValthalak = {
         { 1, 0, "", "=q6=#j3#", "=q0="..L["Lord Valthalak"] },
@@ -4647,6 +5046,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 24, 16730, "INV_Chest_Plate03", "=q3=Breastplate of Valor", "=ds=#s5#, #a4# (D1, =q17=#c9#=ds=)", "11%" },
         { 26, 13090, "INV_Chest_Chain_16", "=q3=Breastplate of the Chosen", "=ds=#s5#, #a3#", "10%" },
         { 28, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%", nil, nil, 3 },
+        { 29, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 30, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 27, 16663, "INV_Potion_27", "=q2=Blood of the Black Dragon Champion", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     UBRSTrash = {
         { 1, 24102, "INV_Misc_Book_14", "=q3=Manual of Eviscerate IX", "=ds=#e20# =q12=#c6# =q7=#x60#", "10%" },
@@ -4660,12 +5062,15 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 16673, "INV_Belt_16", "=q3=Cord of Elements", "=ds=#s10#, #a3# (D1, =q15=#c7#=ds=)", "1-3%" },
         { 11, 16735, "INV_Bracer_18", "=q3=Bracers of Valor", "=ds=#s8#, #a4# (D1, =q17=#c9#=ds=)", "0.75-3%" },
         { 16, 16247, "INV_Misc_Note_01", "=q2=Formula: Enchant 2H Weapon - Superior Impact", "=ds=#p4# (295) =q7=#x59#", "3%" },
+        { 17, 70129, "INV_Misc_Note_01", "=q2=Plans: Gemstone Compendium", "=ds=#p18# (275)" },
     },
     STRATSkull = {
         { 1, 13395, "INV_Gauntlets_27", "=q3=Skul's Fingerbone Claws", "=ds=#s9#, #a2#", "33%" },
         { 2, 13394, "INV_Chest_Chain_15", "=q3=Skul's Cold Embrace", "=ds=#s5#, #a4#", "33%" },
         { 3, 13396, "INV_Misc_Bone_ElfSkull_01", "=q3=Skul's Ghastly Touch", "=ds=#w12#", "33%" },
         --{ 70060, "inv_pants_04", "=q3=Greaves of Servitude", "=ds=#s11#, #a4#, Currently off the Loot Table", "0%" },
+        { 4, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 5, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATStratholmeCourier = {
         { 1, 13303, "INV_Misc_Key_03", "=q1=Crusaders' Square Postbox Key", "=ds=#e14#", "50%" },
@@ -4687,6 +5092,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 13384, "INV_Belt_30", "=q3=Rainbow Girdle", "=ds=#s10#, #a4#", "20%" },
         { 5, 13383, "INV_Pants_14", "=q3=Woollies of the Prancing Minstrel", "=ds=#s11#, #a3#", "20%" },
         { 6, 13379, "INV_Misc_Flute_01", "=q3=Piccolo of the Flaming Fire", "=ds=#s14#", "20%" },
+        { 7, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 9, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATTheUnforgiven = {
         { 1, 16717, "INV_Gauntlets_17", "=q3=Wildheart Gloves", "=ds=#s9#, #a2# (D1, =q13=#c1#=ds=)", "20%" },
@@ -4696,6 +5104,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 13408, "INV_Weapon_Halberd_05", "=q3=Soul Breaker", "=ds=#h3#, #w1#", "20%" },
         --{ 70064, "inv_shoulder_11", "=q3=Epaulets of Courage", "=ds=#s3#, #a4#, Currently off the Loot Table", "0%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 11, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATTimmytheCruel = {
         { 1, 16724, "INV_Gauntlets_19", "=q3=Lightforge Gauntlets", "=ds=#s9#, #a4# (D1, =q16=#c4#=ds=)", "20%" },
@@ -4704,6 +5115,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 13402, "INV_Boots_01", "=q3=Timmy's Galoshes", "=ds=#s12#, #a3#", "20%" },
         { 6, 13401, "INV_Misc_Bone_ElfSkull_01", "=q3=The Cruel Hand of Timmy", "=ds=#h1#, #w6#", "20%" },
         { 8, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 12, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATMalor = {
         { 1, 81016, "inv_jewelry_necklace_15", "=q3=Bleeding Heart Talisman", "=ds=#s2#", "10%" },
@@ -4717,6 +5132,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         --{ 81131, "inv_helmet_19", "=q3=Helmet of the Scarlet Avenger", "=ds=#a4#, #s1#", "10%" },
         { 10, 83575, "inv_misc_book_09", "=q3=Codex of Smite IX", "=ds=#e20#, =q9=#c5#", "10%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 13, 81131, "inv_helmet_19", "=q2=Helmet of the Scarlet Avenger", "=ds=#a4#", "11.11%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 16, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATMalorsStrongbox = {
         { 1, 0, "", "=q6=#cb13#", "" },
@@ -4733,6 +5152,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 12619, "INV_Pants_04", "=q3=Enchanted Thorium Leggings", "=ds=#s11#, #a4#" },
         { 5, 12824, "INV_Scroll_06", "=q2=Plans: Enchanted Battlehammer", "=q1=#m4#: =ds=#p2# (280)" },
         { 6, 12776, "INV_Hammer_05", "=q3=Enchanted Battlehammer", "=ds=#h2#, #w6#" },
+        { 7, 13351, "INV_Shirt_15", "=q2=Crimson Hammersmith's Apron", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATBSPlansSerenity = {
         { 1, 12827, "INV_Scroll_06", "=q2=Plans: Serenity", "=ds=#p2# (285)", "0.02-0.26%" },
@@ -4754,6 +5174,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 16, 12839, "INV_Scroll_03", "=q3=Plans: Heartseeker", "=ds=#p2# (300)", "6%" },
         { 17, 12783, "INV_Sword_17", "=q3=Heartseeker", "=ds=#h1#, #w4#" },
         { 19, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 20, 53018, "INV_Scroll_05", "=q2=Schematic: Enchanted Thorium Shells", "=ds=#p5# (300)", "6%" },
+        { 21, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 22, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 23, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATArchivistGalford = {
         { 1, 16692, "INV_Gauntlets_14", "=q3=Devout Gloves", "=ds=#s9#, #a1# (D1, =q9=#c5#=ds=)", "20%" },
@@ -4765,6 +5189,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 12811, "INV_Misc_Gem_Pearl_03", "=q2=Righteous Orb", "=ds=#e12#", "18%" },
         { 10, 22897, "INV_Misc_Book_07", "=q3=Tome of Conjure Food VII", "=ds=#e20# =q10=#c3#", "14%" },
         { 12, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 15, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATBalnazzar = {
         { 1, 13353, "INV_Misc_Book_06", "=q4=Book of the Dead", "=ds=#s15#", "1.37%" },
@@ -4790,6 +5217,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 83506, "INV_Scroll_06", "=q3=Plans: Rune-Etched Grips", "=ds=#p2# (300)", "17%" },
         { 27, 83500, "INV_Scroll_05", "=q3=Plans: Untempered Runeblade", "=ds=#p2# (300)", "5%" },
         { 29, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 30, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 28, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 26, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     STRATSothosJarien = {
         { 1, 0, "", "=q6=#j3#", "=q0="..L["Sothos and Jarien"] },
@@ -4803,6 +5233,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 1, 13397, "INV_Misc_Cape_19", "=q3=Stoneskin Gargoyle Cape", "=ds=#s4#", "33%" },
         { 2, 13954, "INV_Boots_08", "=q3=Verdant Footpads", "=ds=#s12#, #a2#", "33%" },
         { 3, 13399, "INV_Gauntlets_11", "=q3=Gargoyle Shredder Talons", "=ds=#h4#, #w13#", "33%" },
+        { 4, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 5, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATBaronessAnastari = {
         { 1, 16704, "INV_Boots_05", "=q3=Dreadmist Sandals", "=ds=#s12#, #a1# (D1, =q11=#c8#=ds=)", "20%" },
@@ -4816,6 +5248,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 11, 13539, "INV_Gauntlets_29", "=q2=Banshee's Touch", "=ds=#s9#, #a4#", "20%" },
         { 12, 13514, "Spell_Shadow_Possession", "=q2=Wail of the Banshee", "=ds=#m8#", "20%" },
         { 14, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 15, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 16, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 17, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 18, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATBlackGuardSwordsmith = {
         { 1, 18783, "INV_Misc_Note_04", "=q3=Bottom Half of Advanced Armorsmithing: Volume III", "=ds=#m8#", "40%" },
@@ -4823,6 +5259,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 12620, "INV_Helmet_02", "=q3=Enchanted Thorium Helm", "=ds=#s1#, #a4#" },
         { 5, 12825, "INV_Scroll_06", "=q2=Plans: Blazing Rapier", "=q1=#m4# =ds=#p2# (280)" },
         { 6, 12777, "INV_Sword_30", "=q3=Blazing Rapier", "=ds=#h1#, #w10#" },
+        { 7, 13350, "INV_Misc_ArmorKit_20", "=q2=Insignia of the Black Guard", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATBSPlansCorruption = {
         { 1, 12830, "INV_Scroll_03", "=q1=Plans: Corruption", "=ds=#p2# (290)", "0.02-0.06%" },
@@ -4840,6 +5277,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 11, 13530, "INV_Boots_05", "=q2=Fangdrip Runners", "=ds=#s12#, #a1#", "20%" },
         { 12, 13508, "INV_Misc_Eye_01", "=q2=Eye of Arachnida", "=ds=#m8#", "20%" },
         { 14, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 15, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 16, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 17, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 18, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATMalekithePallid = {
         { 1, 16691, "INV_Boots_05", "=q3=Devout Sandals", "=ds=#s12#, #a1# (D1, =q9=#c5#=ds=)", "20%" },
@@ -4855,6 +5296,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 16, 12833, "INV_Scroll_03", "=q3=Plans: Hammer of the Titans", "=ds=#p2# (300)", "6%" },
         { 17, 12796, "INV_Hammer_09", "=q3=Hammer of the Titans", "=ds=#h2#, #w6#" },
         { 19, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 20, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 21, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 22, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     STRATMagistrateBarthilas = {
         { 1, 18727, "INV_Helmet_51", "=q3=Crimson Felt Hat", "=ds=#s1#, #a1#", "17%" },
@@ -4866,6 +5310,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 6, 18725, "INV_Spear_07", "=q3=Peacemaker", "=ds=#w7#", "17%" },
         { 8, 12382, "INV_Misc_Key_13", "=q2=Key to the City", "=ds=#e14#", "100%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATRamsteintheGorger = {
         { 1, 16737, "INV_Gauntlets_26", "=q3=Gauntlets of Valor", "=ds=#s9#, #a4# (D1, =q17=#c9#=ds=)", "14%" },
@@ -4876,6 +5323,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 13375, "INV_Shield_19", "=q3=Crest of Retribution", "=ds=#w8#", "14%" },
         { 8, 13372, "INV_Staff_08", "=q3=Slavedriver's Cane", "=ds=#w9#", "14%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 13, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 14, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 15880, "INV_Misc_Head_Elf_01", "=q2=Head of Ramstein the Gorger", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATBaronRivendare = {
         { 1, 13335, "Ability_Mount_Undeadhorse", "=q4=Deathcharger's Reins", "=ds=#e7#", "0.02%" },
@@ -4902,6 +5354,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 23, 16728, "INV_Pants_04", "=q3=Lightforge Legplates", "=ds=#s11#, #a4# (D1, =q16=#c4#=ds=)", "11%" },
         { 24, 16732, "INV_Pants_04", "=q3=Legplates of Valor", "=ds=#s11#, #a4# (D1, =q17=#c9#=ds=)", "11%" },
         { 26, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 27, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 28, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 29, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 30, 13174, "INV_Misc_Pelt_Bear_Ruin_03", "=q2=Plagued Flesh Sample", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 25, 13251, "Spell_Shadow_Charm", "=q2=Head of Baron Rivendare", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     STRATPostmaster = {
         { 1, 13390, "INV_Misc_Bandage_15", "=q3=The Postmaster's Band", "=ds=#s1#, #a1#", "17%" },
@@ -4954,6 +5411,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 9, 12336, "INV_Misc_Gem_Diamond_02", "=q2=Gemstone of Spirestone", "=ds=#m8#", "25%" },
         { 11, 12534, "INV_Misc_Head_Centaur_01", "=q1=Omokk's Head", "=ds=#m8#", "100%" },
         { 13, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     LBRSSpirestoneBattleLord = {
         { 1, 13284, "INV_Boots_01", "=q3=Swiftdart Battleboots", "=ds=#s12#, #a3#", "40%" },
@@ -4968,6 +5427,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 12651, "INV_Weapon_Crossbow_04", "=q3=Blackcrow", "=ds=#w3#", "17%" },
         { 8, 12654, "Ability_Hunter_CriticalShot", "=q3=Doomshot", "=ds=#e5#", "100%" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 13352, "INV_Misc_StoneTablet_08", "=q2=Vosh'gajin's Snakestone", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSHumanRemains = {
         { 1, 12812, "INV_Gauntlets_29", "=q3=Unfired Plate Gauntlets", "=ds=#m8#" },
@@ -4981,6 +5443,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 12582, "INV_Weapon_ShortBlade_12", "=q3=Keris of Zul'Serak", "=ds=#h1#, #w4#", "17%" },
         { 9, 12335, "INV_Misc_Gem_Opal_01", "=q2=Gemstone of Smolderthorn", "=ds=#m8#", "20%" },
         { 11, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 12, 13175, "INV_Weapon_Bow_10", "=q2=Voone's Twitchbow", "=ds=#w2#", "1%" },
+        { 13, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 14, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     LBRSGrayhoof = {
         { 1, 0, "", "=q6=#j3#", "=q0="..L["Mor Grayhoof"] },
@@ -4989,6 +5454,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 22319, "INV_Misc_Book_07", "=q3=Tome of Divine Right", "=ds=#s15#", "20%" },
         { 5, 22398, "INV_Relics_IdolofRejuvenation", "=q3=Idol of Rejuvenation", "=ds=#s16#, #e16# =q13=#c1#", "20%" },
         { 6, 22322, "INV_Mace_15", "=q3=The Jaw Breaker", "=ds=#h1#, #w6#", "20%" },
+        { 7, 21984, "INV_Jewelry_Necklace_30", "=q2=Left Piece of Lord Valthalak's Amulet", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSSmolderweb = {
         { 1, 16715, "INV_Boots_08", "=q3=Wildheart Boots", "=ds=#s12#, #a2# (D1,=q13=#c1#=ds=)", "25%" },
@@ -4997,6 +5463,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 13183, "INV_Wand_10", "=q3=Venomspitter", "=ds=#h1#, #w6#", "25%" },
         { 7, 80758, "INV_Chest_Leather_03", "=q3=Carapace of the Spider Queen", "=ds=#s5#, #a2#", "40%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 11, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     LBRSCrystalFang = {
         { 1, 13185, "INV_Shoulder_02", "=q3=Sunderseer Mantle", "=ds=#s3#, #a1#", "33%" },
@@ -5012,6 +5480,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 7, 12725, "INV_Scroll_05", "=q3=Plans: Enchanted Thorium Helm", "=q1=#m4# =ds=#p2# (300)" },
         { 8, 12620, "INV_Helmet_02", "=q3=Enchanted Thorium Helm", "=ds=#s1#, #a4#" },
         { 10, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 11, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 12, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 13, 12712, "INV_Potion_20", "=q2=Warosh's Mojo", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSZigris = {
         { 1, 13253, "INV_Gauntlets_14", "=q3=Hands of Power", "=ds=#s9#, #a1#", "15%" },
@@ -5020,6 +5491,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 5, 12798, "INV_Axe_12", "=q3=Annihilator", "=ds=#h3#, #w1#" },
         { 7, 80759, "INV_Misc_Cape_21", "=q3=Cloak of the Protector", "=ds=#s4#", "40%" },
         { 9, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 10, 56101, "INV_Misc_Note_03", "=q2=Bottom Half of Advanced Goldsmithing I", "=ds=#m3#", "30%" },
+        { 11, 70221, "INV_Misc_Note_01", "=q2=Plans: Bindings of Luminance", "=ds=#p18# (300)", "1.5%" },
+        { 12, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 13, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 14, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSSlavener = {
         { 1, 16718, "INV_Shoulder_01", "=q3=Wildheart Spaulders", "=ds=#s3#, #a2# (D1, =q13=#c1#=ds=)", "25%" },
@@ -5027,6 +5503,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 13206, "INV_Pants_06", "=q3=Wolfshear Leggings", "=ds=#s11#, #a1#", "25%" },
         { 5, 13205, "INV_Shield_14", "=q3=Rhombeard Protector", "=ds=#w8#", "25%" },
         { 7, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 8, 83573, "INV_Misc_Book_02", "=q2=Book of Shred VI", "=ds=#e20#, #c1#", "15%" },
+        { 9, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 10, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     LBRSHalycon = {
         { 1, 13212, "INV_Belt_14", "=q3=Halycon's Spiked Collar", "=ds=#s2#", "25%" },
@@ -5034,6 +5513,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 13211, "INV_Bracer_07", "=q3=Slashclaw Bracers", "=ds=#s8#, #a3#", "25%" },
         { 4, 13210, "INV_Boots_Wolf", "=q3=Pads of the Dread Wolf", "=ds=#s12#, #a2#", "25%" },
         { 6, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 7, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     LBRSWyrmthalak = {
         { 1, 13143, "INV_Jewelry_Ring_17", "=q4=Mark of the Dragon Lord", "=ds=#s13#", "2%" },
@@ -5051,6 +5532,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 19, 13965, "INV_Misc_ArmorKit_09", "=q3=Blackhand's Breadth", "=q1=#m4# =ds=#s14#" },
         { 21, 80760, "INV_Jewelry_Ring_14", "=q3=Spireblade Band", "=ds=#s13#", "35%" },
         { 23, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%", nil, nil, 2 },
+        { 24, 56097, "INV_Misc_Note_06", "=q2=Top Half of Advanced Jewelcrafting XI: Hard as Diamonds", "=ds=#m3#", "6%" },
+        { 25, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 26, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
+        { 27, 16786, "INV_Misc_Eye_01", "=q2=Black Dragonspawn Eye", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSGrimaxe = {
         { 1, 12637, "INV_Gauntlets_26", "=q3=Backusarian Gauntlets", "=ds=#s9#, #a4#", "33%" },
@@ -5058,11 +5543,13 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 3, 12621, "INV_Weapon_Halberd_11", "=q3=Demonfork", "=ds=#h3#, #w1#", "33%" },
         { 5, 12838, "INV_Scroll_03", "=q3=Plans: Arcanite Reaper", "=ds=#p2# (300)", "7%" },
         { 6, 12784, "INV_Axe_09", "=q3=Arcanite Reaper", "=ds=#h2#, #w1#" },
+        { 7, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSBashguud = {
         { 1, 13203, "INV_Misc_Cape_19", "=q3=Armswake Cloak", "=ds=#s4#", "33%" },
         { 2, 13198, "INV_Gauntlets_11", "=q3=Hurd Smasher", "=ds=#h1#, #w13#", "33%" },
         { 3, 13204, "INV_Mace_15", "=q3=Bashguuder", "=ds=#h1#, #w6#", "33%" },
+        { 4, 22138, "INV_Bracer_15", "=q2=Blackrock Bracer", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LBRSSpirestoneButcher = {
         { 1, 12608, "INV_Misc_Cape_18", "=q3=Butcher's Apron", "=ds=#s4#", "50%" },
@@ -5098,6 +5585,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 21, 9214, "INV_Misc_Book_06", "=q2=Grimoire of Inferno", "=ds=#e20# =q11=#c8# =q7=#x51#", "5%" },
         { 23, 12219, "Racial_Dwarf_FindTreasure", "=q1=Unadorned Seal of Ascension", "=ds=#m8#", "8%" },
         { 24, 12586, "INV_Misc_Organ_02", "=q1=Immature Venom Sac", "=q7=#x58#", "71-96%" },
+        { 25, 70129, "INV_Misc_Note_01", "=q2=Plans: Gemstone Compendium", "=ds=#p18# (275)" },
     },
     SCHOLOBlood = {
         { 1, 13523, "INV_Potion_24", "=q1=Blood of Innocents", "=ds=#m8#", "100%" },
@@ -5125,6 +5613,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 8, 22394, "INV_Staff_29", "=q3=Staff of Metanoia", "=ds=#w9#", "14%" },
         { 11, 13523, "INV_Potion_24", "=q1=Blood of Innocents", "=ds=#m8#", "100%" },
         { 13, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 14, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 15, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 16, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 17, 13725, "INV_Misc_Bag_15", "=q2=Krastinov's Bag of Horrors", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SCHOLOLordBlackwood = {
         { 1, 23132, "INV_Sword_05", "=q3=Lord Blackwood's Blade", "=ds=#h1#, #w10#", "33%" },
@@ -5144,22 +5636,30 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 12, 12619, "INV_Pants_04", "=q3=Enchanted Thorium Leggings", "=ds=#s11#, #a4#" },
         { 14, 13873, "INV_Misc_Key_14", "=q1=Viewing Room Key", "=ds=#e14#", "100%" },
         { 16, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 17, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 18, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 19, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLODeathKnight = {
         { 1, 18760, "INV_Jewelry_Ring_09", "=q3=Necromantic Band", "=ds=#s13#", "25%" },
         { 2, 18761, "INV_Wand_12", "=q3=Oblivion's Touch", "=ds=#w12#", "25%" },
         { 3, 18758, "INV_Weapon_ShortBlade_18", "=q3=Specter's Blade", "=ds=#h1#, #w4#", "25%" },
         { 4, 18759, "INV_Axe_18", "=q3=Malicious Axe", "=ds=#h2#, #w1#", "25%" },
+        { 5, 18880, "INV_Misc_Head_Undead_01", "=q2=Darkreaver's Head", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SCHOLOVectus = {
         { 1, 18691, "INV_Jewelry_Necklace_06", "=q3=Dark Advisor's Pendant", "=ds=#s2#", "7%" },
         { 2, 14577, "INV_Pants_08", "=q3=Skullsmoke Pants", "=ds=#s11#, #a1#", "7%" },
         { 4, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 5, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 6, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLOMarduk = {
         { 1, 18692, "INV_Boots_Plate_08", "=q3=Death Knight Sabatons", "=ds=#s12#, #a4#", "7%" },
         { 2, 14576, "INV_Sword_15", "=q3=Ebon Hilt of Marduk", "=ds=#h3#, #w10#", "7%" },
         { 4, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 5, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 6, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLORasFrostwhisper = {
         { 1, 13314, "INV_Chest_Cloth_12", "=q4=Alanna's Embrace", "=ds=#s5#, #a1#", "2%" },
@@ -5177,6 +5677,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 15, 14487, "INV_Hammer_13", "=q3=Bonechill Hammer", "=ds=#h1#, #w6#", "8%" },
         { 16, 13521, "INV_Scroll_06", "=q2=Recipe: Flask of Supreme Power", "=ds=#p1# (300)", "3%" },
         { 18, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
+        { 19, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 20, 61791, "INV_Scroll_04", "=q2=Plans: Arcanite Belt Buckle", "=ds=#p2# (275)", "0.25%" },
+        { 21, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+        { 22, 13626, "INV_Misc_Head_Scourge_01", "=q2=Human Head of Ras Frostwhisper", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SCHOLOKormok = {
         { 1, 0, "", "=q6=#j3#", "=q0="..L["Kormok"] },
@@ -5185,6 +5689,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 4, 22331, "INV_Jewelry_Ring_33", "=q3=Band of the Steadfast Hero", "=ds=#s13#", "20%" },
         { 5, 22332, "INV_Sword_25", "=q3=Blade of Necromancy", "=ds=#h3#, #w10#", "20%" },
         { 6, 22333, "INV_Hammer_04", "=q3=Hammer of Divine Might", "=ds=#h2#, #w6#", "20%" },
+        { 7, 21984, "INV_Jewelry_Necklace_30", "=q2=Left Piece of Lord Valthalak's Amulet", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     SCHOLOInstructorMalicia = {
         { 1, 16710, "INV_Bracer_07", "=q3=Shadowcraft Bracers", "=ds=#s8#, #a2# (D1, =q12=#c6#=ds=)", "4%" },
@@ -5216,6 +5721,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 23200, "INV_Relics_TotemofLife", "=q3=Totem of Sustaining", "=ds=#s16#, #e17# =q15=#c7#", "4%" },
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
+        { 3, "SCHOLOInstructorMaliciaOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    SCHOLOInstructorMaliciaOctoExtra = {
+        { 1, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLODoctorTheolenKrastinov = {
         { 1, 16684, "INV_Gauntlets_17", "=q3=Magister's Gloves", "=ds=#s9#, #a1# (D1, =q10=#c3#=ds=)", "14%" },
@@ -5249,6 +5759,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
     },
+    SCHOLODoctorTheolenKrastinovOctoExtra = {
+        { 1, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
+    },
     SCHOLOLorekeeperPolkelt = {
         { 1, 16705, "INV_Gauntlets_32", "=q3=Dreadmist Wraps", "=ds=#s9#, #a1# (D1, =q11=#c8#=ds=)", "17%" },
         { 2, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
@@ -5279,6 +5793,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 23200, "INV_Relics_TotemofLife", "=q3=Totem of Sustaining", "=ds=#s16#, #e17# =q15=#c7#", "4%" },
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
+        { 3, "SCHOLOLorekeeperPolkeltOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    SCHOLOLorekeeperPolkeltOctoExtra = {
+        { 1, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLOTheRavenian = {
         { 1, 16716, "INV_Belt_15", "=q3=Wildheart Belt", "=ds=#s10#, #a2# (D1, =q13=#c1#=ds=)", "4%" },
@@ -5310,6 +5829,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 23200, "INV_Relics_TotemofLife", "=q3=Totem of Sustaining", "=ds=#s16#, #e17# =q15=#c7#", "4%" },
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
+        { 3, "SCHOLOTheRavenianOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    SCHOLOTheRavenianOctoExtra = {
+        { 1, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLOLordAlexeiBarov = {
         { 1, 16722, "INV_Bracer_14", "=q3=Lightforge Bracers", "=ds=#s8#, #a4# (D1, =q16=#c4#=ds=)", "5%" },
@@ -5341,6 +5865,11 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 23200, "INV_Relics_TotemofLife", "=q3=Totem of Sustaining", "=ds=#s16#, #e17# =q15=#c7#", "4%" },
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
+        { 3, "SCHOLOLordAlexeiBarovOctoExtra", "INV_Misc_Bag_10_Blue", L["Additional Loot"], "" },
+    },
+    SCHOLOLordAlexeiBarovOctoExtra = {
+        { 1, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLOLadyIlluciaBarov = {
         { 1, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "5%" },
@@ -5371,6 +5900,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 23200, "INV_Relics_TotemofLife", "=q3=Totem of Sustaining", "=ds=#s16#, #e17# =q15=#c7#", "4%" },
         { 29, 18680, "INV_Weapon_Bow_08", "=q3=Ancient Bone Bow", "=ds=#w2#", "4%" },
         { 30, 18683, "INV_Hammer_13", "=q3=Hammer of the Vesper", "=ds=#h1#, #w6#", "4%" },
+        { 3, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 2, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "1.2%" },
     },
     SCHOLODarkmasterGandling = {
         { 1, 13937, "INV_Jewelry_Talisman_12", "=q4=Headmaster's Charge", "=ds=#w9#", "1%" },
@@ -5396,6 +5927,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 25, 19276, "INV_Misc_Ticket_Tarot_Portal_01", "=q3=Ace of Portals", "=ds=#e19#", "3%", nil, { { 19290, }, } },
         { 27, 13501, "INV_Scroll_06", "=q2=Recipe: Major Mana Potion", "=ds=#p1# (295)", "10%" },
         { 29, 51217, "INV_misc_ribbon_01", "=q2=Fashion Coin", "=ds=#e27#", "100%" },
+        { 30, 56107, "INV_Misc_Note_03", "=q2=Bottom Half of Advanced Gemology II", "=ds=#m3#", "30%" },
+        { 28, 41985, "INV_Misc_QuestionMark", "=q2=Crest of Valor", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 26, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     SCHOLOTrash = {
         { 1, 16685, "INV_Belt_08", "=q3=Magister's Belt", "=ds=#s10#, #a1# (D1, =q10=#c3#=ds=)", "1.5%" },
@@ -5948,6 +6482,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 61177, "INV_Scroll_05", "=q3=Recipe: Potion of Quickness", "=ds=#p1# (300)", "1.2%" },
         { 29, 61192, "INV_Scroll_05", "=q4=Pattern: Inscribed Runic Bracers", "=ds=#p7# (300)", "1.3%" },
         { 30, 61191, "INV_Scroll_05", "=q4=Schematic: Intricate Gyroscope Goggles", "=ds=#p5# (300)", "0.9%" },
+        { 23, 37011, "INV_Misc_MonsterSpiderCarapace_01", "=q2=Araxxna's Hatchling", "=ds=#e15#", "20%" },
+        { 9, 51217, "INV_Misc_Ribbon_01", "=q2=Fashion Coin", "=ds=#m38#", "100%" },
+        { 8, 58275, "INV_Misc_Book_10", "=q2=Handbook of Noxious Assault IV", "=ds=#e20#, #c6#", "100%" },
+        { 7, 70102, "INV_Misc_Note_01", "=q2=Plans: Encrusted Gemstone Ring", "=ds=#p18# (300)", "0.9%" },
     },
     LKHGrizikil = {
         { 1, 61291, "INV_Helmet_10", "=q4=Darkflame Helm", "=ds=#s1#, #a4#", "20%" },
@@ -5975,6 +6513,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 61177, "INV_Scroll_05", "=q3=Recipe: Potion of Quickness", "=ds=#p1# (300)", "1.2%" },
         { 29, 61192, "INV_Scroll_05", "=q4=Pattern: Inscribed Runic Bracers", "=ds=#p7# (300)", "1.3%" },
         { 30, 61191, "INV_Scroll_05", "=q4=Schematic: Intricate Gyroscope Goggles", "=ds=#p5# (300)", "0.9%" },
+        { 23, 51217, "INV_Misc_Ribbon_01", "=q2=Fashion Coin", "=ds=#m38#", "100%" },
+        { 9, 70102, "INV_Misc_Note_01", "=q2=Plans: Encrusted Gemstone Ring", "=ds=#p18# (300)", "0.9%" },
+        { 8, 41392, "INV_Misc_Candle_01", "=q2=Comically Large Candle", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     LKHClawlordHowlfang = {
         { 1, 61281, "inv_boots_cloth_09", "=q4=Shadeweave Boots", "=ds=#s12#, #a1#", "20%" },
@@ -6002,6 +6543,10 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 61177, "INV_Scroll_05", "=q3=Recipe: Potion of Quickness", "=ds=#p1# (300)", "1.2%" },
         { 29, 61192, "INV_Scroll_05", "=q4=Pattern: Inscribed Runic Bracers", "=ds=#p7# (300)", "1.3%" },
         { 30, 61191, "INV_Scroll_05", "=q4=Schematic: Intricate Gyroscope Goggles", "=ds=#p5# (300)", "0.9%" },
+        { 23, 51217, "INV_Misc_Ribbon_01", "=q2=Fashion Coin", "=ds=#m38#", "100%" },
+        { 9, 70102, "INV_Misc_Note_01", "=q2=Plans: Encrusted Gemstone Ring", "=ds=#p18# (300)", "0.9%" },
+        { 8, 55552, "INV_Misc_Book_02", "=q2=Guide: Aspect of the Wolf VII", "=ds=#e20#, #c2#", "100%" },
+        { 7, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     LKHLordBlackwaldII = {
         { 1, 61266, "INV_Gauntlets_11", "=q4=Rune Infused Gauntlets", "=ds=#s9#, #a3#", "20%" },
@@ -6030,6 +6575,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 61177, "INV_Scroll_05", "=q3=Recipe: Potion of Quickness", "=ds=#p1# (300)", "1.2%" },
         { 29, 61192, "INV_Scroll_05", "=q4=Pattern: Inscribed Runic Bracers", "=ds=#p7# (300)", "1.3%" },
         { 30, 61191, "INV_Scroll_05", "=q4=Schematic: Intricate Gyroscope Goggles", "=ds=#p5# (300)", "0.9%" },
+        { 23, 51217, "INV_Misc_Ribbon_01", "=q2=Fashion Coin", "=ds=#m38#", "100%" },
+        { 9, 70102, "INV_Misc_Note_01", "=q2=Plans: Encrusted Gemstone Ring", "=ds=#p18# (300)", "0.9%" },
+        { 8, 70226, "INV_Misc_Bandage_10", "=q2=Ancient Warfare Text", "=ds=#m3#", "3%" },
     },
     LKHMoroes = {
         { 1, 61284, "inv_shirt_16", "=q4=Vest of Encroaching Darkness", "=ds=#s5#, #a1#", "10%" },
@@ -6057,6 +6605,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 61177, "INV_Scroll_05", "=q3=Recipe: Potion of Quickness", "=ds=#p1# (300)", "1.2%" },
         { 29, 61192, "INV_Scroll_05", "=q4=Pattern: Inscribed Runic Bracers", "=ds=#p7# (300)", "2%" },
         { 30, 61191, "INV_Scroll_05", "=q4=Schematic: Intricate Gyroscope Goggles", "=ds=#p5# (300)", "2%" },
+        { 23, 51217, "INV_Misc_Ribbon_01", "=q2=Fashion Coin", "=ds=#m38#", "100%" },
+        { 21, 70102, "INV_Misc_Note_01", "=q2=Plans: Encrusted Gemstone Ring", "=ds=#p18# (300)", "2.2%" },
     },
     LKHTrash = {
         { 1, 51326, "INV_Misc_Note_03", "=q4=Scribbled Cooking Notes", "=ds=#m2#", "0.3%, 1%" },
@@ -6074,6 +6624,9 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 17, 61178, "INV_Scroll_05", "=q3=Plans: Thorium Spurs", "=ds=#p2# (300)", "0.03%" },
         { 18, 61180, "INV_Misc_Note_01", "=q3=Formula: Enchant Cloak - Greater Arcane Resistance", "=ds=#p4# (300)", "0.03%" },
         { 19, 58401, "INV_Scroll_06", "=q3=Schematic: Giga-Charged Arcane Reflector", "=ds=#p5# (290)", "1.2%" },
+        { 20, 37006, "INV_Misc_MonsterSpiderCarapace_01", "=q2=Skitterweb Hatchling", "=ds=#e15#", "4%" },
+        { 21, 41419, "Spell_Shadow_LifeDrain", "=q2=Shadowbane Blood", "=ds=#m3# · "..L["Conditional Drop"] },
+        { 22, 61673, "Spell_Nature_WispSplode", "=q2=Arcane Essence", "=ds=#e12#", "6.4%" },
     },
     LKHEnchants = {
         { 1, 92005, "Ability_Creature_Cursed_01", "=q3=Invocation of Shattering", "=ds=#s1#/#s11# #e11#" },
@@ -6457,6 +7010,8 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 2, 58046, "INV_Shield_03", "=q3=Shield of Galoraz", "#h4#, #w8#", "25%" },
         { 3, 58047, "INV_Wand_12", "=q3=Grasp of Ancestors", "#w12#", "25%" },
         { 4, 58045, "INV_Pants_04", "=q3=Ancient Legplates", "#s11#, #a3#", "25%" },
+        { 5, 76, "INV_Misc_Note_01", "=q2=Plans: Refined Dwarven Necklace", "=ds=#p18# (185)", "6%" },
+        { 6, 77, "INV_Misc_Note_01", "=q2=Plans: Ancient Dwarven Gemstone", "=ds=#p18# (185)", "6%" },
     },
     DMRSlagfist = {
         { 1, 41560, "INV_Misc_StoneTablet_01", "=q3=Shalestone Amulet", "#s2#", "25%" },
@@ -6489,6 +7044,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 10, 71, "INV_Scroll_06", "=q2=Plans: Gold Belt Buckle", "#p2# (175)", "4.5%" },
         { 12, 41981, "INV_Letter_15", "=q1=Letter from Korlag Doomsong", "#m2#", "100%" },
         { 13, 41711, "INV_Letter_15", "=q1=Letter from Korlag Doomsong", "#m2#", "100%" },
+        { 14, 6707, "INV_Jewelry_Talisman_08", "=q2=Proof of Reliance", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     DMRTrash = {
         { 1, 58103, "INV_Belt_13", "=q3=Drakeflame Girdle", "#s10#, #a3#", "0.01%" },
@@ -6507,6 +7063,7 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 16, 70104, "INV_Misc_Note_01", "=q3=Plans: Gemmed Citrine Pendant", "#p18# (160)", "0.02%" },
         { 17, 70153, "INV_Misc_Note_01", "=q3=Plans: Farraki Ceremony Totem", "#p18# (140)", "0.02%" },
         { 18, 70186, "INV_Misc_Note_01", "=q3=Plans: Blackrock Ironclamps", "#p18# (140)", "0.02%" },
+        { 19, 41825, "INV_Misc_Rune_02", "=q2=Stone Golem Runestone", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Stormwrought Ruins
     SWROronok = {
@@ -6630,6 +7187,16 @@ AtlasLoot_Data["AtlasLootItems"] = {
         { 28, 58301, "Spell_Shadow_AntiShadow", "=q3=Shadowbind Sigil", "#s14#", "0.0125%" },
         { 29, 58131, "INV_Belt_12", "=q2=Stormreaver Belt", "#s10#, #a1#", "0.11%" },
         { 30, 58178, "INV_Boots_05", "=q2=Stormreaver Boots", "#s12#, #a1#", "0.11%" },
+    },
+    SWRTrashOctoExtra = {
+        { 1, 58287, "INV_Bracer_17", "=q2=Bracers of the Binding Rune", "=ds=#a3#", "0.0125%" },
+        { 2, 58288, "INV_Shoulder_13", "=q2=Stormshade Spaulders", "=ds=#a2#", "0.0125%" },
+        { 3, 58289, "INV_Jewelry_Ring_27", "=q2=Thunder-Bound Signet", "=ds=#m33#", "0.0125%" },
+        { 4, 58290, "INV_Jewelry_Ring_22", "=q2=Watchtower Signet", "=ds=#m33#", "0.0125%" },
+        { 5, 58291, "INV_Misc_Bone_05", "=q2=Orcbone Loop", "=ds=#m33#", "0.0125%" },
+        { 6, 58292, "INV_Axe_04", "=q2=Stormreaver Warhatchet", "=ds=#h2#, #w1#", "0.0125%" },
+        { 7, 58293, "INV_Boots_01", "=q2=Wardwalker's Treads", "=ds=#a3#", "0.0125%" },
+        { 8, 41941, "INV_Jewelry_Necklace_12", "=q2=Balorian Treasure", "=ds=#m3# · "..L["Conditional Drop"] },
     },
     -- Timbermaw Hold
     TMHKarrsh = {

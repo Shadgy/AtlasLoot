@@ -97,6 +97,17 @@ function AtlasLoot.ItemsFrame_OnLoad(self)
     self.queue = {}
 end
 
+local function FixSavedHexxersWard(entry)
+    if entry[2] == 83005 and entry[6] == "AQ20Moam|AtlasLootItems" then
+        for _, row in ipairs(AtlasLoot_Data.AtlasLootItems.ZGJindo) do
+            if row[2] == 83005 then
+                entry[3], entry[4], entry[5], entry[6] = row[3], row[4], row[5], "ZGJindo|AtlasLootItems"
+                return
+            end
+        end
+    end
+end
+
 --[[
 AtlasLoot.ItemsFrame_OnEvent(event):
 event - Name of the event, passed from the API
@@ -167,6 +178,7 @@ function AtlasLoot.ItemsFrame_OnEvent(self, event)
             else
                 AtlasLootCharDB["WishList"][k][1] = buttonIndex
             end
+            FixSavedHexxersWard(v)
         end
         for k, v in pairs(AtlasLootCharDB["SearchResult"]) do
             local modulo = math.mod(k, 30)
@@ -176,6 +188,7 @@ function AtlasLoot.ItemsFrame_OnEvent(self, event)
             else
                 AtlasLootCharDB["SearchResult"][k][1] = buttonIndex
             end
+            FixSavedHexxersWard(v)
         end
         -- Adds an AtlasLoot button to the Feature Frame in Cosmos
         if EarthFeature_AddButton then

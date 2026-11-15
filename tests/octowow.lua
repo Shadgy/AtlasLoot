@@ -30,12 +30,16 @@ local function loadDatabase(path)
     assert(loadstring(source, "@"..path))()
 end
 
+local addonVersion
 for line in io.lines("AtlasLoot.toc") do
+    local _, _, version = string.find(line, "^## Version:%s*(%S+)")
+    addonVersion = version or addonVersion
     local path = string.gsub(line, "%s+$", "")
     if string.find(path, "^Database\\.*%.lua$") then
         loadDatabase((string.gsub(path, "\\", "/")))
     end
 end
+assert(addonVersion, "AtlasLoot.toc has no version")
 
 local function linksTo(rows, target)
     for _, row in ipairs(rows) do
@@ -167,6 +171,27 @@ local function findLootRow(page, item)
     end
 end
 
+local ward = assert(findLootRow("ZGJindo", 83005), "Hexxer's Ward is missing from Jin'do")
+assert(not findLootRow("AQ20Moam", 83005) and not ward[6], "Hexxer's Ward is a conditional Jin'do quest drop")
+checkSource(83005, "Jin'do the Hexxer")
+AtlasLoot.Search("Hexxer's Ward")
+local wardID, _, _, _, wardPage = AtlasLoot.GetOriginalDataFromSearchResult(83005)
+assert(wardID == 83005 and wardPage == "ZGJindo|AtlasLootItems", "Search must open Jin'do for Hexxer's Ward")
+assert(findLootRow("TCGWardens", 83230)[6] == "33.3%", "Warden's Vest must show the wardens' per-item rate")
+assert(findLootRow("LKHBroodQueenAraxxna", 37011)[6] == "20%", "Araxxna's Hatchling is missing its drop rate")
+assert(AtlasLoot_ButtonRegistry.SWRTrash.Next_Page == "SWRTrashOctoExtra"
+    and AtlasLoot_ButtonRegistry.SWRTrashOctoExtra.Next_Page == "SWRQuestRewards",
+    "Stormwrought navigation should reach both the extra loot and quest rewards pages")
+
+assert(linksTo(AtlasLoot_Data.MENUS.OCTOMENU, "OCTOQUESTREWARDSMENU"), "Missing OctoWoW quest rewards menu")
+assert(linksTo(AtlasLoot_Data.MENUS.OCTOQUESTREWARDSMENU, "OctoZoneRewards1581"), "Missing Deadmines quest page")
+assert(findLootRow("OctoZoneRewards1581", 6087), "Deadmines quest page is missing Chausses of Westfall")
+checkSource(6087, "The Defias Brotherhood")
+checkSource(6087, "Choose one")
+checkSource(51217, "Slow & Steady")
+checkSource(70216, "Argent Dawn quartermasters")
+assert(AtlasLoot_ButtonRegistry.OctoChallengeItems.Next_Page == "OctoChallengeMilestones", "Missing challenge reward continuation")
+
 local function checkBwlDrop(page, id, name, rate, source)
     local row = assert(findLootRow(page, id), "Missing Blackwing Lair drop "..id)
     assert(row[6] == rate, "Unexpected drop rate for "..id)
@@ -207,6 +232,37 @@ assert(found == 33218 and sourcePage == "OctoCapyReferences|AtlasLootWorldEvents
 
 local searchRows = AtlasLoot.GetSearchResultPage(1)
 assert(getn(searchRows) > 0, "A successful search should populate the results page")
+
+AtlasLoot.Search(" Veteran's Plate Shoulderguards ")
+local setItem, setIcon, setName, _, setSource = AtlasLoot.GetOriginalDataFromSearchResult(33417)
+assert(setItem == 33417 and setIcon == "INV_Shoulder_20" and setName == "=q4=Veteran's Plate Shoulderguards",
+    "An uncached set item should use its bundled name, quality and icon")
+assert(setSource == "PVPSET|MENUS" and AtlasLoot.GetOriginalDataFromSearchResult(33693) == 33693,
+    "Both faction variants should be searchable and open their PvP set source")
+
+local defaultGetItemInfo = GetItemInfo
+GetItemInfo = function(id)
+    if id == 33417 then return "Cached Shoulder Name", nil, 4, nil, nil, nil, nil, nil, "Interface\\Icons\\INV_Shoulder_21" end
+end
+AtlasLoot.Search("Cached Shoulder Name")
+local cachedSetItem, cachedSetIcon, cachedSetName = AtlasLoot.GetOriginalDataFromSearchResult(33417)
+assert(cachedSetItem == 33417 and cachedSetIcon == "INV_Shoulder_21" and cachedSetName == "=q4=Cached Shoulder Name",
+    "Set search should prefer localized names and icons from the client cache")
+GetItemInfo = defaultGetItemInfo
+
+AtlasLoot.Search("Blackened Defias Armor")
+local namedSetItem, _, _, _, namedSetSource = AtlasLoot.GetOriginalDataFromSearchResult(10399)
+assert(namedSetItem == 10399 and namedSetSource ~= "PRE60SET|MENUS" and getn(AtlasLootCharDB.SearchResult) == 1,
+    "A named loot row should win over its set drawer and only appear once")
+
+AtlasLootCharDB.PartialMatching = true
+AtlasLoot.Search("Veteran")
+local firstSetPage, setPageCount = AtlasLoot.GetSearchResultPage(1)
+assert(setPageCount > 1 and getn(firstSetPage) == 30, "Set search results should paginate")
+local lastSetPage = AtlasLoot.GetSearchResultPage(setPageCount)
+assert(getn(lastSetPage) > 0 and getn(lastSetPage) <= 30, "The last set results page should contain items")
+AtlasLootCharDB.PartialMatching = false
+
 AtlasLoot.Search("zz_octo_missing_test_item")
 local emptyRows, emptyPageCount = AtlasLoot.GetSearchResultPage(0)
 assert(getn(emptyRows) == 0 and emptyPageCount == 1, "An empty search should clear stale rows and stay on page one")
@@ -226,7 +282,7 @@ local function fakeTooltip()
     }
 end
 
-GetAddOnMetadata = function() return "4.2.3" end
+GetAddOnMetadata = function() return addonVersion end
 AceLibrary = function() return {} end
 StaticPopupDialogs = {}
 SlashCmdList = {}
@@ -245,6 +301,28 @@ dofile("Core/Tooltip.lua")
 ItemRefTooltip:SetHyperlink("item:33218:0:0:0")
 assert(table.getn(ItemRefTooltip.lines) == 0, "Tooltip hook should tolerate uninitialized source tables")
 AtlasLoot_Data, AtlasLootCharDB = savedData, savedSettings
+
+-- Saved lists from older releases should open Jin'do for the corrected item.
+local wishlist, searchResult = AtlasLootCharDB.WishList, AtlasLootCharDB.SearchResult
+local function oldWard()
+    return { 1, 83005, "INV_Misc_Gem_Stone_01", "=q1=Perfect Obsidian Shard", "", "AQ20Moam|AtlasLootItems" }
+end
+AtlasLootCharDB.WishList = { oldWard() }
+AtlasLootCharDB.SearchResult = { oldWard() }
+AtlasLootCharDB.FirstTime = false
+UISpecialFrames = {}
+IsAddOnLoaded = function() return false end
+AtlasLoot.Options_OnLoad = function() end
+AtlasLootItemsFrame_Background = { SetTexture = function() end }
+AtlasLootItemsFrame = { SetBackdropColor = function() end }
+local registeredMenu = {}
+AtlasLoot.HewdropRegister = function() error(registeredMenu) end
+local loaded, menuReason = pcall(AtlasLoot.ItemsFrame_OnEvent, { UnregisterEvent = function() end }, "PLAYER_ENTERING_WORLD")
+assert(not loaded and menuReason == registeredMenu, "Saved item migration failed before menu initialization: "..tostring(menuReason))
+for _, list in ipairs({ AtlasLootCharDB.WishList, AtlasLootCharDB.SearchResult }) do
+    assert(list[1][4] == ward[4] and list[1][6] == "ZGJindo|AtlasLootItems", "Saved Hexxer's Ward must show the corrected name and source")
+end
+AtlasLootCharDB.WishList, AtlasLootCharDB.SearchResult = wishlist, searchResult
 
 -- Stop at the first rendering call after the original page key is normalized.
 local rendering = {}

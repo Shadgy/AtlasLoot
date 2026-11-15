@@ -226,6 +226,7 @@ AtlasLoot_TableNames = {
     ["MCMagmadar"] = { L["Magmadar"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCGehennas"] = { L["Gehennas"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCGarr"] = { L["Garr"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
+    ["MCGarrOctoExtra"] = { L["Garr"].." - "..L["Additional Loot"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCShazzrah"] = { L["Shazzrah"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCGeddon"] = { L["Baron Geddon"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCGolemagg"] = { L["Golemagg the Incinerator"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
@@ -236,6 +237,7 @@ AtlasLoot_TableNames = {
     ["MCRagnaros"] = { L["Ragnaros"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCRANDOMBOSSDROPS"] = { L["Random Boss Loot"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     ["MCTrashMobs"] = { L["Trash Mobs"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
+    ["MCTrashMobsOctoExtra"] = { L["Trash Mobs"].." - "..L["Additional Loot"], "AtlasLootItems", RED.."[RAID]|r "..L["Molten Core"] },
     -- Naxxramas
     ["NAXPatchwerk"] = { L["Patchwerk"], "AtlasLootItems", RED.."[RAID]|r "..L["Naxxramas"] },
     ["NAXGrobbulus"] = { L["Grobbulus"], "AtlasLootItems", RED.."[RAID]|r "..L["Naxxramas"] },
@@ -256,6 +258,7 @@ AtlasLoot_TableNames = {
     -- Onyxia's Lair
     ["Axelus"] = { L["Broodcommander Axelus"], "AtlasLootItems", RED.."[RAID]|r "..L["Onyxia's Lair"] },
     ["Onyxia"] = { L["Onyxia"], "AtlasLootItems", RED.."[RAID]|r "..L["Onyxia's Lair"] },
+    ["OnyxiaExtra"] = { L["Onyxia"].." - "..L["Additional Loot"], "AtlasLootItems", RED.."[RAID]|r "..L["Onyxia's Lair"] },
     -- Ragefire Chasm
     ["RFCBazzalan"] = { L["Bazzalan"], "AtlasLootItems", WHITE.."[13-18]|r "..L["Ragefire Chasm"] },
     ["RFCOggleflint"] = { L["Oggleflint"], "AtlasLootItems", WHITE.."[13-18]|r "..L["Ragefire Chasm"] },
@@ -331,10 +334,15 @@ AtlasLoot_TableNames = {
     ["SCHOLORasFrostwhisper"] = { L["Ras Frostwhisper"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOKormok"] = { L["Kormok"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOInstructorMalicia"] = { L["Instructor Malicia"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
+    ["SCHOLOInstructorMaliciaOctoExtra"] = { L["Instructor Malicia"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLODoctorTheolenKrastinov"] = { L["Doctor Theolen Krastinov"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
+    ["SCHOLODoctorTheolenKrastinovOctoExtra"] = { L["Doctor Theolen Krastinov"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOLorekeeperPolkelt"] = { L["Lorekeeper Polkelt"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
+    ["SCHOLOLorekeeperPolkeltOctoExtra"] = { L["Lorekeeper Polkelt"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOTheRavenian"] = { L["The Ravenian"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
+    ["SCHOLOTheRavenianOctoExtra"] = { L["The Ravenian"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOLordAlexeiBarov"] = { L["Lord Alexei Barov"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
+    ["SCHOLOLordAlexeiBarovOctoExtra"] = { L["Lord Alexei Barov"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOLadyIlluciaBarov"] = { L["Lady Illucia Barov"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLODarkmasterGandling"] = { L["Darkmaster Gandling"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
     ["SCHOLOTrash"] = { L["Trash Mobs"], "AtlasLootItems", WHITE.."[58-60]|r "..L["Scholomance"] },
@@ -417,6 +425,8 @@ AtlasLoot_TableNames = {
     ["TCGHighPriestessAlathea"] = { L["High Priestess A'lathea"], "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
     ["TCGFenektistheDeceiver"] = { L["Fenektis the Deceiver"], "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
     ["TCGMasterRaxxieth"] = { L["Master Raxxieth"], "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
+    ["TCGWardens"] = { "Warden Liferoot and Warden Treeshade", "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
+    ["TCGKalanarStrongbox"] = { "Kalanar's Strongbox", "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
     ["TCGTrash"] = { L["Trash Mobs"], "AtlasLootItems", WHITE.."[32-38]|r "..L["The Crescent Grove"] },
     -- Karazhan Crypt
     ["KCMarrowspike"] = { L["Marrowspike"], "AtlasLootItems", WHITE.."[60]|r "..L["Karazhan Crypt"] },
@@ -445,6 +455,7 @@ AtlasLoot_TableNames = {
     ["SWVDamian"] = { L["Damian"], "AtlasLootItems", WHITE.."[60]|r "..L["Stormwind Vault"] },
     ["SWVVolkanCruelblade"] = { L["Volkan Cruelblade"], "AtlasLootItems", WHITE.."[60]|r "..L["Stormwind Vault"] },
     ["SWVVaultArmoryEquipment"] = { L["Arc'tiras"], "AtlasLootItems", WHITE.."[60]|r "..L["Stormwind Vault"] },
+    ["SWVArcaneIntricacies"] = { "Arcane Intricacies and Magical Phenomenon", "AtlasLootItems", WHITE.."[60]|r "..L["Stormwind Vault"] },
     ["SWVTrash"] = { L["Trash Mobs"], "AtlasLootItems", WHITE.."[60]|r "..L["Stormwind Vault"] },
     -- Temple of Ahn'Qiraj
     ["AQ40Skeram"] = { L["The Prophet Skeram"], "AtlasLootItems", RED.."[RAID]|r "..L["Temple of Ahn'Qiraj"] },
@@ -488,6 +499,9 @@ AtlasLoot_TableNames = {
     ["GCMarshalMagnusGreystone"] = { L["Marshal Magnus Greystone"], "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
     ["GCHorsemasterLevvin"] = { L["Horsemaster Levvin"], "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
     ["GCHarlowFamilyChest"] = { L["Harlow Family Chest"], "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
+    ["GCHarlows"] = { "Celia and Mortimer Harlow", "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
+    ["GCDawnstonePlans"] = { "Dawnstone Plans", "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
+    ["GCHydromancy"] = { "Manuscript on Hydromancy II", "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
     ["GCGennGreymane"] = { L["Genn Greymane"], "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
     ["GCTrash"] = { L["Trash Mobs"], "AtlasLootItems", WHITE.."[42-50]|r "..L["Gilneas City"] },
     -- Wailing Caverns
@@ -537,6 +551,7 @@ AtlasLoot_TableNames = {
     ["ZGArlokk"] = { L["High Priestess Arlokk"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
     ["ZGJindo"] = { L["Jin'do the Hexxer"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
     ["ZGHakkar"] = { L["Hakkar"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
+    ["ZGJamwahli"] = { "High Speaker Jam’wahli", "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
     ["ZGMuddyChurningWaters"] = { L["Muddy Churning Waters"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
     ["ZGJinxedHoodooPile"] = { L["Jinxed Hoodoo Pile"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
     ["ZGShared"] = { L["Shared Priest Drops"], "AtlasLootItems", RED.."[RAID]|r "..L["Zul'Gurub"] },
@@ -594,6 +609,7 @@ AtlasLoot_TableNames = {
     ["SWRMergothid"] = { L["Mergothid"], "AtlasLootItems", WHITE.."[32-44]|r "..L["Stormwrought Ruins"] },
     ["SWRRemains"] = { L["Remains of the Innocent"], "AtlasLootItems", WHITE.."[32-44]|r "..L["Stormwrought Ruins"] },
     ["SWRTrash"] = { L["Trash Mobs"], "AtlasLootItems", WHITE.."[32-44]|r "..L["Stormwrought Ruins"] },
+    ["SWRTrashOctoExtra"] = { L["Trash Mobs"].." - "..L["Additional Loot"], "AtlasLootItems", WHITE.."[32-44]|r "..L["Stormwrought Ruins"] },
     ------------
     --- Sets ---
     ------------
@@ -744,6 +760,7 @@ AtlasLoot_TableNames = {
     ["Concavius"] = { L["Concavius"], "AtlasLootWBItems" },
     ["CowKing"] = { L["Moo"], "AtlasLootWBItems" },
     ["KKazzak"] = { L["Lord Kazzak"], "AtlasLootWBItems" },
+    ["KKazzakOctoExtra"] = { L["Lord Kazzak"].." - "..L["Additional Loot"], "AtlasLootWBItems" },
     ["DEmeriss"] = { L["Emeriss"], "AtlasLootWBItems" },
     ["DLethon"] = { L["Lethon"], "AtlasLootWBItems" },
     ["DTaerar"] = { L["Taerar"], "AtlasLootWBItems" },
@@ -1297,6 +1314,8 @@ AtlasLoot_TableNamesBoss = {
         ["TCGHighPriestessAlathea"] = { L["High Priestess A'lathea"], "AtlasLootItems" },
         ["TCGFenektistheDeceiver"] = { L["Fenektis the Deceiver"], "AtlasLootItems" },
         ["TCGMasterRaxxieth"] = { L["Master Raxxieth"], "AtlasLootItems" },
+        ["TCGWardens"] = { "Warden Liferoot and Warden Treeshade", "AtlasLootItems" },
+        ["TCGKalanarStrongbox"] = { "Kalanar's Strongbox", "AtlasLootItems" },
         ["TCGTrash"] = { L["Trash Mobs"], "AtlasLootItems" },
     },
     ["Karazhan Crypt"] = {
@@ -1328,6 +1347,7 @@ AtlasLoot_TableNamesBoss = {
         ["SWVDamian"] = { L["Damian"], "AtlasLootItems" },
         ["SWVVolkanCruelblade"] = { L["Volkan Cruelblade"], "AtlasLootItems" },
         ["SWVVaultArmoryEquipment"] = { L["Arc'tiras"], "AtlasLootItems" },
+        ["SWVArcaneIntricacies"] = { "Arcane Intricacies and Magical Phenomenon", "AtlasLootItems" },
         ["SWVTrash"] = { L["Trash Mobs"], "AtlasLootItems" },
     },
     ["The Deadmines"] = {
@@ -1428,6 +1448,7 @@ AtlasLoot_TableNamesBoss = {
         ["MCMagmadar"] = { L["Magmadar"], "AtlasLootItems" },
         ["MCGehennas"] = { L["Gehennas"], "AtlasLootItems" },
         ["MCGarr"] = { L["Garr"], "AtlasLootItems" },
+        ["MCGarrOctoExtra"] = { L["Garr"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["MCShazzrah"] = { L["Shazzrah"], "AtlasLootItems" },
         ["MCGeddon"] = { L["Baron Geddon"], "AtlasLootItems" },
         ["MCGolemagg"] = { L["Golemagg the Incinerator"], "AtlasLootItems" },
@@ -1438,6 +1459,7 @@ AtlasLoot_TableNamesBoss = {
         ["MCRagnaros"] = { L["Ragnaros"], "AtlasLootItems" },
         ["MCRANDOMBOSSDROPS"] = { L["Random Boss Loot"], "AtlasLootItems" },
         ["MCTrashMobs"] = { L["Trash Mobs"].." ("..L["Molten Core"]..")", "AtlasLootItems" },
+        ["MCTrashMobsOctoExtra"] = { L["Trash Mobs"].." - "..L["Additional Loot"], "AtlasLootItems" },
     },
     ["Naxxramas"] = {
         ["NAXPatchwerk"] = { L["Patchwerk"], "AtlasLootItems" },
@@ -1460,6 +1482,7 @@ AtlasLoot_TableNamesBoss = {
     ["Onyxia's Lair"] = {
         ["Axelus"] = { L["Broodcommander Axelus"], "AtlasLootItems" },
         ["Onyxia"] = { L["Onyxia"], "AtlasLootItems" },
+        ["OnyxiaExtra"] = { L["Onyxia"].." - "..L["Additional Loot"], "AtlasLootItems" },
     },
     ["Ragefire Chasm"] = {
         ["RFCTaragaman"] = { L["Taragaman the Hungerer"], "AtlasLootItems" },
@@ -1545,10 +1568,15 @@ AtlasLoot_TableNamesBoss = {
         ["SCHOLORasFrostwhisper"] = { L["Ras Frostwhisper"], "AtlasLootItems" },
         ["SCHOLOKormok"] = { L["Kormok"], "AtlasLootItems" },
         ["SCHOLOInstructorMalicia"] = { L["Instructor Malicia"], "AtlasLootItems" },
+        ["SCHOLOInstructorMaliciaOctoExtra"] = { L["Instructor Malicia"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["SCHOLODoctorTheolenKrastinov"] = { L["Doctor Theolen Krastinov"], "AtlasLootItems" },
+        ["SCHOLODoctorTheolenKrastinovOctoExtra"] = { L["Doctor Theolen Krastinov"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["SCHOLOLorekeeperPolkelt"] = { L["Lorekeeper Polkelt"], "AtlasLootItems" },
+        ["SCHOLOLorekeeperPolkeltOctoExtra"] = { L["Lorekeeper Polkelt"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["SCHOLOTheRavenian"] = { L["The Ravenian"], "AtlasLootItems" },
+        ["SCHOLOTheRavenianOctoExtra"] = { L["The Ravenian"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["SCHOLOLordAlexeiBarov"] = { L["Lord Alexei Barov"], "AtlasLootItems" },
+        ["SCHOLOLordAlexeiBarovOctoExtra"] = { L["Lord Alexei Barov"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["SCHOLOLadyIlluciaBarov"] = { L["Lady Illucia Barov"], "AtlasLootItems" },
         ["SCHOLODarkmasterGandling"] = { L["Darkmaster Gandling"], "AtlasLootItems" },
         ["SCHOLOTrash"] = { L["Trash Mobs"].." ("..L["Scholomance"]..")", "AtlasLootItems" },
@@ -1669,6 +1697,9 @@ AtlasLoot_TableNamesBoss = {
         ["GCMarshalMagnusGreystone"] = { L["Marshal Magnus Greystone"], "AtlasLootItems" },
         ["GCHorsemasterLevvin"] = { L["Horsemaster Levvin"], "AtlasLootItems" },
         ["GCHarlowFamilyChest"] = { L["Harlow Family Chest"], "AtlasLootItems" },
+        ["GCHarlows"] = { "Celia and Mortimer Harlow", "AtlasLootItems" },
+        ["GCDawnstonePlans"] = { "Dawnstone Plans", "AtlasLootItems" },
+        ["GCHydromancy"] = { "Manuscript on Hydromancy II", "AtlasLootItems" },
         ["GCGennGreymane"] = { L["Genn Greymane"], "AtlasLootItems" },
         ["GCTrash"] = { L["Trash Mobs"], "AtlasLootItems" },
     },
@@ -1723,6 +1754,7 @@ AtlasLoot_TableNamesBoss = {
         ["ZGArlokk"] = { L["High Priestess Arlokk"], "AtlasLootItems" },
         ["ZGJindo"] = { L["Jin'do the Hexxer"], "AtlasLootItems" },
         ["ZGHakkar"] = { L["Hakkar"], "AtlasLootItems" },
+        ["ZGJamwahli"] = { "High Speaker Jam’wahli", "AtlasLootItems" },
         ["ZGMuddyChurningWaters"] = { L["Muddy Churning Waters"], "AtlasLootItems" },
         ["ZGJinxedHoodooPile"] = { L["Jinxed Hoodoo Pile"], "AtlasLootItems" },
         ["ZGShared"] = { L["Shared Priest Drops"], "AtlasLootItems" },
@@ -1739,13 +1771,13 @@ AtlasLoot_TableNamesBoss = {
     },
     ["Lower Karazhan Halls"] = {
         ["LKHRolfen"] = { L["Master Blacksmith Rolfen"], "AtlasLootItems" },
-        ["LKHBroodQueenAraxxna"] = { L["Erennius"], "AtlasLootItems" },
+        ["LKHBroodQueenAraxxna"] = { L["Brood Queen Araxxna"], "AtlasLootItems" },
         ["LKHLordBlackwaldII"] = { L["Lord Blackwald II"], "AtlasLootItems" },
         ["LKHClawlordHowlfang"] = { L["Clawlord Howlfang"], "AtlasLootItems" },
         ["LKHGrizikil"] = { L["Grizikil"], "AtlasLootItems" },
         ["LKHMoroes"] = { L["Moroes"], "AtlasLootItems" },
         ["LKHTrash"] = { L["Trash Mobs"], "AtlasLootItems" },
-        ["LKHEchants"] = { L["LKH Enchants"], "AtlasLootItems" },
+        ["LKHEnchants"] = { L["LKH Enchants"], "AtlasLootItems" },
     },
     ["Upper Karazhan Halls"] = {
         ["UKHGnarlmoon"] = { L["Keeper Gnarlmoon"], "AtlasLootItems" },
@@ -1786,6 +1818,7 @@ AtlasLoot_TableNamesBoss = {
         ["SWRRemains"] = { L["Remains of the Innocent"], "AtlasLootItems" },
         ["SWRMergothid"] = { L["Mergothid"], "AtlasLootItems" },
         ["SWRTrash"] = { L["Trash Mobs"], "AtlasLootItems" },
+        ["SWRTrashOctoExtra"] = { L["Trash Mobs"].." - "..L["Additional Loot"], "AtlasLootItems" },
     },
     ------------
     --- Sets ---
@@ -1946,6 +1979,7 @@ AtlasLoot_TableNamesBoss = {
         ["Concavius"] = { L["Concavius"], "AtlasLootWBItems" },
         ["CowKing"] = { L["Moo"], "AtlasLootWBItems" },
         ["KKazzak"] = { L["Lord Kazzak"], "AtlasLootWBItems" },
+        ["KKazzakOctoExtra"] = { L["Lord Kazzak"].." - "..L["Additional Loot"], "AtlasLootWBItems" },
         ["DEmeriss"] = { L["Emeriss"], "AtlasLootWBItems" },
         ["DLethon"] = { L["Lethon"], "AtlasLootWBItems" },
         ["DTaerar"] = { L["Taerar"], "AtlasLootWBItems" },

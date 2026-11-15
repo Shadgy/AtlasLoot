@@ -95,7 +95,7 @@ AtlasLoot_Data["AtlasLootWBItems"] = {
         { 12, 83488, "inv_boots_chain_02", "=q4=Uldum Construct Stompers", "=ds=#s12#, #a3#", "17%" },
         { 13, 83485, "inv_gauntlets_16", "=q4=Fists of the Makers", "=ds=#s9#, #a4#", "17%" },
         { 16, 83235, "inv_misc_pocketwatch_03", "=q4=Ancient Locking Mechanism", "", "100%" },
-        { 18, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "100%" },
+        { 18, 17962, "INV_Misc_Bag_10_Blue", "=q2=Blue Sack of Gems", "=ds=#m23# =q2=#e33#", "25%" },
     },
     Concavius = {
         { 1, 83233, "inv_archaeology_70_highborne_inertleystonecharm", "=q4=Charm of Dark Domination", "=ds=#s2#", "17%" },

@@ -1,11 +1,21 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.2 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.3 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
 installed, back up its folder and use this version in its place. The addon keeps
 the same folder name, settings and bookmarks.
+
+## Blackwing Lair in 4.2.3
+
+- Broodlord Lashlayer drops Elementium Sharpening Stone and Chromaggus drops
+  Pristine Chromatic Scale, each at 25%. [Broodlord](https://octowow.st/db/?npc=12017)
+  · [Chromaggus](https://octowow.st/db/?npc=14020).
+- Nefarian's **Additional Loot** page lists five gem sacks at 20% each and
+  three conditional drops. [Nefarian](https://octowow.st/db/?npc=11583)
+  · [Nefarius's Corruption](https://octowow.st/db/?quest=8730)
+  · [Scythe of the Goddess](https://octowow.st/db/?quest=41067).
 
 ## OctoWoW data in 4.2.2
 

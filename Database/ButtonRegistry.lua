@@ -940,12 +940,17 @@
         Back_Page = "DUNGEONSMENU2",
     },
     ["BWLNefarian"] = {
-        Next_Page = "BWLTrashMobs",
+        Next_Page = "BWLNefarianExtra",
         Prev_Page = "BWLChromaggus",
         Back_Page = "DUNGEONSMENU2",
     },
-    ["BWLTrashMobs"] = {
+    ["BWLNefarianExtra"] = {
+        Next_Page = "BWLTrashMobs",
         Prev_Page = "BWLNefarian",
+        Back_Page = "BWLNefarian",
+    },
+    ["BWLTrashMobs"] = {
+        Prev_Page = "BWLNefarianExtra",
         Back_Page = "DUNGEONSMENU2",
     },
 

@@ -133,6 +133,7 @@ AtlasLoot_TableNames = {
     ["BWLFlamegor"] = { L["Flamegor"], "AtlasLootItems", RED.."[RAID]|r "..L["Blackwing Lair"] },
     ["BWLChromaggus"] = { L["Chromaggus"], "AtlasLootItems", RED.."[RAID]|r "..L["Blackwing Lair"] },
     ["BWLNefarian"] = { L["Nefarian"], "AtlasLootItems", RED.."[RAID]|r "..L["Blackwing Lair"] },
+    ["BWLNefarianExtra"] = { L["Nefarian"].." - "..L["Additional Loot"], "AtlasLootItems", RED.."[RAID]|r "..L["Blackwing Lair"] },
     ["BWLTrashMobs"] = { L["Trash Mobs"], "AtlasLootItems", RED.."[RAID]|r "..L["Blackwing Lair"] },
     -- The Deadmines
     ["DMJaredVoss"] = { L["Jared Voss"], "AtlasLootItems", WHITE.."[17-24]|r "..L["The Deadmines"] },
@@ -1274,6 +1275,7 @@ AtlasLoot_TableNamesBoss = {
         ["BWLFlamegor"] = { L["Flamegor"], "AtlasLootItems" },
         ["BWLChromaggus"] = { L["Chromaggus"], "AtlasLootItems" },
         ["BWLNefarian"] = { L["Nefarian"], "AtlasLootItems" },
+        ["BWLNefarianExtra"] = { L["Nefarian"].." - "..L["Additional Loot"], "AtlasLootItems" },
         ["BWLTrashMobs"] = { L["Trash Mobs"].." ("..L["Blackwing Lair"]..")", "AtlasLootItems" },
     },
     ["The Deadmines Entrance"] = {

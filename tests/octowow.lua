@@ -161,6 +161,40 @@ for id = 58251, 58259 do
     checkSource(id, "Elisandra Spellbinder")
 end
 
+local function findLootRow(page, item)
+    for _, entry in ipairs(AtlasLoot_Data.AtlasLootItems[page]) do
+        if entry[2] == item then return entry end
+    end
+end
+
+local function checkBwlDrop(page, id, name, rate, source)
+    local row = assert(findLootRow(page, id), "Missing Blackwing Lair drop "..id)
+    assert(row[6] == rate, "Unexpected drop rate for "..id)
+    checkSource(id, source)
+    AtlasLoot.Search(name)
+    local found, _, _, _, sourcePage = AtlasLoot.GetOriginalDataFromSearchResult(id)
+    assert(found == id and sourcePage == page.."|AtlasLootItems", "Search opened the wrong source for "..id)
+end
+
+checkBwlDrop("BWLLashlayer", 33083, "Elementium Sharpening Stone", "25%", "Broodlord Lashlayer (25%)")
+checkBwlDrop("BWLChromaggus", 33084, "Pristine Chromatic Scale", "25%", "Chromaggus (25%)")
+assert(not findLootRow("TMHKronn", 33084), "Chromaggus scale should not be offered at an unconfirmed encounter")
+checkBwlDrop("BWLNefarianExtra", 61760, 'Burnt Copy of "Vorgendor"', nil, "Scythe of the Goddess")
+for _, id in ipairs({17962, 17963, 17964, 17965, 17969}) do
+    assert(findLootRow("BWLNefarianExtra", id)[6] == "20%", "Sack of Gems should be one of the five 20% rolls")
+    checkSource(id, "Nefarian (20%)")
+end
+for _, id in ipairs({21138, 21142}) do
+    assert(findLootRow("BWLNefarianExtra", id)[6] == nil, "Conditional loot should not show an unconditional rate")
+    checkSource(id, "Nefarian")
+end
+assert(findLootRow("BWLNefarian", "BWLNefarianExtra"), "The Nefarian page needs a link to Additional Loot")
+assert(linksTo(AtlasLoot_HewdropDown_SubTables.BlackwingLair, "BWLNefarianExtra"), "Missing Additional Loot submenu")
+assert(AtlasLoot.GetLootTableParentName("BWLNefarianExtra") == "Blackwing Lair", "Missing Nefarian page group")
+assert(AtlasLoot_ButtonRegistry.BWLNefarian.Next_Page == "BWLNefarianExtra"
+    and AtlasLoot_ButtonRegistry.BWLNefarianExtra.Back_Page == "BWLNefarian",
+    "Missing navigation between Nefarian loot pages")
+
 checkRegistration("OctoCapyReferences", "AtlasLootWorldEvents")
 assert(linksTo(AtlasLoot_Data.MENUS.OCTOMENU, "OctoCapyReferences"), "Missing Capy DB references menu entry")
 assert(AtlasLoot_ButtonRegistry.OctoCapyReferences.Back_Page == "OCTOMENU", "Missing Capy DB return link")
@@ -192,7 +226,7 @@ local function fakeTooltip()
     }
 end
 
-GetAddOnMetadata = function() return "4.2.2" end
+GetAddOnMetadata = function() return "4.2.3" end
 AceLibrary = function() return {} end
 StaticPopupDialogs = {}
 SlashCmdList = {}
@@ -254,4 +288,4 @@ AtlasLoot.ItemButton_OnEnter(row)
 assert(string.find(AtlasLootTooltip.lines[1], "Stormwind Vault", 1, true), "Verified source missing from the addon tooltip")
 assert(not string.find(AtlasLootTooltip.lines[1], "Capy", 1, true), "Verified source mislabeled as Capy")
 
-print(string.format("OctoWoW integration passed for %d quest pages, %d new items and 1 Capy reference.", questPages, questItems + extraItems))
+print(string.format("OctoWoW integration passed for %d quest pages, %d catalog items, Blackwing Lair drops and 1 Capy reference.", questPages, questItems + extraItems))

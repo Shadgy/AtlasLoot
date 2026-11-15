@@ -964,6 +964,7 @@ AtlasLoot_HewdropDown_SubTables = {
         { L["Flamegor"], "BWLFlamegor" },
         { L["Chromaggus"], "BWLChromaggus" },
         { L["Nefarian"], "BWLNefarian" },
+        { L["Nefarian"].." - "..L["Additional Loot"], "BWLNefarianExtra" },
         { L["Trash Mobs"], "BWLTrashMobs" },
     },
     ["Deadmines"] = {

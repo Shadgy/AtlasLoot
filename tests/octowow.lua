@@ -275,14 +275,25 @@ AtlasLoot.Search("zz_octo_missing_test_item")
 local emptyRows, emptyPageCount = AtlasLoot.GetSearchResultPage(0)
 assert(getn(emptyRows) == 0 and emptyPageCount == 1, "An empty search should clear stale rows and stay on page one")
 
-local function fakeTooltip()
+local function fakeTooltip(name)
     return {
         GetFrameType = function() return "GameTooltip" end,
+        GetName = function() return name end,
+        NumLines = function(self)
+            for index, text in ipairs(self.lines) do
+                local line = text
+                _G[name.."TextLeft"..index] = { GetText = function() return line end }
+            end
+            return table.getn(self.lines)
+        end,
         RegisterEvent = function() end,
         SetScript = function(self, name, script) self[name] = script end,
         GetScript = function(self, name) return self[name] end,
         SetOwner = function(self) self.lines = {} end,
-        SetHyperlink = function(self) self.lines = {} end,
+        SetHyperlink = function(self)
+            self.lines = {}
+            for _, line in ipairs(self.nativeLines or {}) do table.insert(self.lines, line) end
+        end,
         SetText = function(self, line) self.lines = { line } end,
         AddLine = function(self, line) table.insert(self.lines, line) end,
         Show = function() end,
@@ -298,10 +309,10 @@ CreateFrame = fakeTooltip
 SetTooltipMoney = function() end
 GetItemQualityColor = function() return 1, 1, 1, "|cffffffff" end
 RED_FONT_COLOR = { r = 1, g = 0, b = 0 }
-GameTooltip = fakeTooltip()
-ItemRefTooltip = fakeTooltip()
-AtlasLootTooltip = fakeTooltip()
-AtlasLootTooltip2 = fakeTooltip()
+GameTooltip = fakeTooltip("GameTooltip")
+ItemRefTooltip = fakeTooltip("ItemRefTooltip")
+AtlasLootTooltip = fakeTooltip("AtlasLootTooltip")
+AtlasLootTooltip2 = fakeTooltip("AtlasLootTooltip2")
 
 local savedData, savedSettings = AtlasLoot_Data, AtlasLootCharDB
 dofile("Core/AtlasLoot.lua")
@@ -426,11 +437,49 @@ AtlasLoot.ContainerItem_OnEnter({
 assert(tooltipContains(AtlasLootTooltip, "Redemption Helm") and tooltipContains(AtlasLootTooltip, "OctoWoW roadmap: Phase 6"),
     "Set drawers should use the catalog item name and raid phase when the cache is empty")
 assert(tooltipContains(AtlasLootTooltip, archivedStats), "Set drawers should show archived stats too")
+assert(tooltipContains(AtlasLootTooltip, "8 pieces:"), "Set drawers should show set bonuses")
+
+local avenger = { itemID = 47035, sourcePage = "AQ40Paladin|AtlasLootSetItems", GetWidth = row.GetWidth }
+AtlasLoot.ItemButton_OnEnter(avenger)
+assert(AtlasLoot.ItemToPreviewSet[47035] == 645 and AtlasLoot.ItemToPreviewSet[47040] == 646,
+    "The tank and healer T2.5 variants must map to distinct sets")
+assert(tooltipContains(AtlasLootTooltip, "Avenger's Battleplate") and tooltipContains(AtlasLootTooltip, "3 pieces:")
+    and tooltipContains(AtlasLootTooltip, "Judgement of Righteousness") and tooltipContains(AtlasLootTooltip, "5 pieces:")
+    and tooltipContains(AtlasLootTooltip, "46"), "An uncached tank T2.5 piece should show both set bonuses")
+
+GetItemInfo = function() return "Avenger's Legguards", "item:47035:0:0:0", 4 end
+AtlasLootTooltip.nativeLines = { "Avenger's Legguards", "(3) Set: Native set bonus" }
+AtlasLoot.ItemButton_OnEnter(avenger)
+assert(tooltipContains(AtlasLootTooltip, "Native set bonus") and not tooltipContains(AtlasLootTooltip, "Avenger's Battleplate"),
+    "Native set bonuses must take precedence over addon data")
+AtlasLootTooltip.nativeLines = { "Avenger's Legguards", "Set: Active native bonus" }
+AtlasLoot.ItemButton_OnEnter(avenger)
+assert(tooltipContains(AtlasLootTooltip, "Active native bonus") and not tooltipContains(AtlasLootTooltip, "3 pieces:"),
+    "An active native bonus must also suppress the supplement")
+AtlasLootTooltip.nativeLines = { "Avenger's Legguards", "796 Armor" }
+AtlasLoot.ItemButton_OnEnter(avenger)
+assert(tooltipContains(AtlasLootTooltip, "796 Armor") and tooltipContains(AtlasLootTooltip, "Avenger's Battleplate"),
+    "A cached item without native bonuses should receive the set section")
+local function countTankBonuses(tooltip)
+    local count = 0
+    for _, line in ipairs(tooltip.lines) do
+        if string.find(line, "pieces:", 1, true) then count = count + 1 end
+    end
+    return count
+end
+AtlasLoot.AddItemTooltipDetails(AtlasLootTooltip, 47035)
+assert(countTankBonuses(AtlasLootTooltip) == 2, "Adding tooltip details twice must not duplicate set bonuses")
+ItemRefTooltip:SetHyperlink("item:47035:0:0:0")
+assert(countTankBonuses(ItemRefTooltip) == 2, "Item links should show the same missing set bonuses")
+ItemRefTooltip:SetHyperlink("item:70540:0:0:0")
+assert(countTankBonuses(ItemRefTooltip) == 0, "Matching names alone must never select a set")
+AtlasLootTooltip.nativeLines = nil
 
 local showItemsFrame = AtlasLoot.ShowItemsFrame
 local refreshed = 0
 AtlasLoot.ShowItemsFrame = function() refreshed = refreshed + 1 end
 local waiting = { refreshTime = 1, queue = { [33240] = true }, refresh = { "TMHKarrsh", "AtlasLootItems", "Karrsh" } }
+GetItemInfo = function() end
 AtlasLoot.ItemsFrame_OnUpdate(waiting, 2)
 assert(refreshed == 0 and not waiting.refreshTime and not next(waiting.queue), "Expired requests must stop when the cache has no new data")
 waiting.refreshTime, waiting.queue = 1, { [33240] = true, [33241] = true }

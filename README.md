@@ -1,6 +1,6 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.6 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.7 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
@@ -9,6 +9,22 @@ the same folder name, settings and bookmarks.
 
 To add the fork in OctoLauncher, use the repository URL
 <https://github.com/Shadgy/AtlasLoot>.
+
+## Set bonuses in 4.2.7
+
+AtlasLoot fills in missing set bonus sections in item tooltips. Each supplement
+identifies its source. Item IDs distinguish variants such as the tank and healer
+sets from Ahn'Qiraj. When the game supplies its own set bonus section, it takes
+precedence.
+
+To rebuild the set preview data, use `mpyq` to read the OctoWoW client archives.
+The set exporter also accepts parsed OctoWoW database records for membership and
+bonus descriptions.
+
+```text
+python tools/extract_octo_item_sets.py PATH_TO_CLIENT_DATA PATH_TO_CLIENT_SETS_JSON
+python tools/export_item_set_previews.py PATH_TO_SQLITE --lua PATH_TO_LUA_5_0 --client-sets PATH_TO_CLIENT_SETS_JSON
+```
 
 ## Item previews in 4.2.6
 

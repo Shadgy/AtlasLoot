@@ -33,6 +33,65 @@ function AtlasLoot.AddItemSourceToTooltip(tooltip, itemID)
     return line
 end
 
+local function SetBonusPattern(formatString)
+    local prefix = string.gsub(formatString, "%%s.*$", "")
+    if prefix == "" then return end
+    prefix = string.gsub(prefix, "([%%%^%$%(%)%.%[%]%*%+%-%?])", "%%%1")
+    prefix = string.gsub(prefix, "%%%%d", "%%d+")
+    return "^%s*"..prefix
+end
+
+local setBonusPatterns = {
+    SetBonusPattern(ITEM_SET_BONUS or "Set: %s"),
+    SetBonusPattern(ITEM_SET_BONUS_GRAY or "(%d) Set: %s"),
+    SetBonusPattern(L["%d pieces: %s"]),
+}
+
+local function HasSetBonusLines(tooltip)
+    if not tooltip.NumLines or not tooltip.GetName then return end
+    local name = tooltip:GetName()
+    if not name then return end
+    for index = 1, tooltip:NumLines() do
+        local line = _G[name.."TextLeft"..index]
+        if not line then return end
+        local text = line:GetText()
+        if text then
+            text = string.gsub(string.gsub(text, "|c%x%x%x%x%x%x%x%x", ""), "|r", "")
+            for _, pattern in pairs(setBonusPatterns) do
+                if string.find(text, pattern) then return true end
+            end
+        end
+    end
+    return false
+end
+
+local function AddItemSetBonuses(tooltip, itemID, catalogTooltip)
+    local membership = AtlasLoot.ItemToPreviewSet
+    local sets = AtlasLoot.ItemSetPreviews
+    local set = membership and sets and sets[membership[tonumber(itemID)]]
+    if not set or not set.bonuses[1] then return end
+    if not catalogTooltip and HasSetBonusLines(tooltip) ~= false then return end
+
+    local provenance = L["Set bonuses from the Tortoise-WoW archive"]
+    if set.source == "client" then
+        provenance = L["Set bonuses from OctoWoW client data"]
+    elseif set.source == "octo" or set.verified then
+        provenance = L["Set bonuses from OctoWoW data"]
+    end
+    tooltip:AddLine(" ")
+    tooltip:AddLine(set.name, 1, 0.82, 0, 1)
+    tooltip:AddLine(provenance, 0.65, 0.65, 0.65, 1)
+    for _, bonus in ipairs(set.bonuses) do
+        tooltip:AddLine(string.format(L["%d pieces: %s"], bonus[1], bonus[2]), 0.9, 0.9, 0.9, 1)
+    end
+    return true
+end
+
+function AtlasLoot.AddItemTooltipDetails(tooltip, itemID)
+    local setAdded = AddItemSetBonuses(tooltip, itemID)
+    return AtlasLoot.AddItemSourceToTooltip(tooltip, itemID), setAdded
+end
+
 local function FindCatalogRow(rows, itemID)
     if type(rows) ~= "table" then return end
     for _, row in ipairs(rows) do
@@ -108,6 +167,7 @@ function AtlasLoot.SetCatalogItemTooltip(tooltip, itemID, sourcePage, name, deta
             tooltip:AddLine(line[2], color[1], color[2], color[3], 1)
         end
     end
+    AddItemSetBonuses(tooltip, itemID, true)
     if dropRate then
         tooltip:AddLine(L["Drop Rate: "]..dropRate, 1, 1, 0)
     end
@@ -145,9 +205,9 @@ function AtlasLoot.SetCatalogItemTooltip(tooltip, itemID, sourcePage, name, deta
 end
 
 local function ExtendTooltip(tooltip)
-    local line = AtlasLoot.AddItemSourceToTooltip(tooltip, tooltip.itemID)
+    local line, setAdded = AtlasLoot.AddItemTooltipDetails(tooltip, tooltip.itemID)
     tooltip.atlasLootLine = line
-    if line then
+    if line or setAdded then
         tooltip:Show()
     end
     local money = tonumber(tooltip.tooltipMoney) or 0

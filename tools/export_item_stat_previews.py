@@ -15,7 +15,7 @@ import unicodedata
 
 
 ADDON = Path(__file__).resolve().parents[1]
-CATALOG_LUA = r'''
+CATALOG_LUA_LOADER = r'''
 AtlasLoot = {L = setmetatable({}, {__index = function(_, key) return key end})}
 AtlasLoot_Data = {}
 RED_FONT_COLOR_CODE = "|cffff2020"
@@ -26,7 +26,8 @@ ITEM_RANDOM_ENCHANT = "Random Enchantment"
 
 for line in io.lines("AtlasLoot.toc") do
     local path = string.gsub(line, "%s+$", "")
-    if string.find(path, "^Database\\.*%.lua$") and not string.find(path, "OctoItemStatPreviews.lua", 1, true) then
+    if string.find(path, "^Database\\.*%.lua$")
+        and path ~= "Database\\OctoItemStatPreviews.lua" and path ~= "Database\\OctoItemSetPreviews.lua" then
         path = string.gsub(path, "\\", "/")
         local file = assert(io.open(path, "rb"))
         local source = file:read("*a")
@@ -35,7 +36,9 @@ for line in io.lines("AtlasLoot.toc") do
         assert(loadstring(source, "@"..path))()
     end
 end
+'''
 
+CATALOG_LUA = CATALOG_LUA_LOADER + r'''
 local phased, allNames, phaseNames = {}, {}, {}
 local function rememberName(names, id, text)
     if type(text) ~= "string" then return end
@@ -99,15 +102,19 @@ TRIGGER_NAMES = {0: "Use", 1: "Equip", 2: "Chance on hit"}
 SPELL_TOKEN = re.compile(r"\$(?:(?P<operator>[*/])(?P<scale>\d+);)?(?P<ref>\d+)?(?P<type>[sSmMatod])(?P<effect>[123])?(?![a-zA-Z0-9])")
 
 
-def catalog_items(lua):
+def run_catalog(lua, script):
     with tempfile.TemporaryDirectory() as directory:
         loader = Path(directory) / "read_catalog.lua"
-        loader.write_text(CATALOG_LUA, encoding="utf-8")
+        loader.write_text(script, encoding="utf-8")
         result = subprocess.run([lua, str(loader)], cwd=ADDON, capture_output=True, encoding="utf-8")
         if result.returncode:
             raise RuntimeError(result.stderr.strip())
+    return result.stdout
+
+
+def catalog_items(lua):
     names, phases = defaultdict(set), defaultdict(set)
-    for line in result.stdout.splitlines():
+    for line in run_catalog(lua, CATALOG_LUA).splitlines():
         item, phase, name = line.split("\t", 2)
         names[int(item)].add(normalize_name(name))
         phases[int(item)].add(int(phase))

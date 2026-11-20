@@ -597,6 +597,7 @@ AtlasLoot.SetItemNames = {
     [65001] = { "Red Dragonscale Shoulders", 3, "INV_Shoulder_23" },
     [65002] = { "Red Dragonscale Boots", 3, "inv_boots_chain_13" },
     [65015] = { "Blue Dragonscale Boots", 3, "INV_Boots_Chain_06" },
+    [65026] = { "Depthstalker Helm", 4, "INV_Helmet_13" },
     [65035] = { "Flarecore Boots", 4, "INV_Boots_05" },
     [81061] = { "Primalist's Gloves", 2, "inv_gauntlets_09" },
     [81062] = { "Primalist's Shoulders", 2, "inv_shoulder_09" },

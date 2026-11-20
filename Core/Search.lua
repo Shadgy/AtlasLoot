@@ -9,7 +9,85 @@ local BLUE = "|cff0070dd"
 local ORANGE = "|cffFF8400"
 
 local currentPage = 1
+local searchVariants = {}
 AtlasLoot.SearchResult = nil
+
+local function BuildSearchResults(results)
+    local displayRows, groups = {}, {}
+    local aliases = AtlasLoot.ItemSearchAliases or {}
+    local sides = AtlasLoot.ItemSearchVariantSides or {}
+    local faction = UnitFactionGroup and UnitFactionGroup("player")
+    searchVariants = {}
+
+    local function variantPriority(itemID, groupID)
+        if faction and sides[itemID] == faction then return 1 end
+        if itemID == groupID then return 2 end
+        return 3
+    end
+
+    for _, row in ipairs(results) do
+        local itemID = row[2]
+        local groupID = aliases[itemID]
+        if groupID then
+            local group = groups[groupID]
+            if not group then
+                group = { row = row, variants = {} }
+                groups[groupID] = group
+                table.insert(displayRows, group)
+            else
+                local priority = variantPriority(itemID, groupID)
+                local currentPriority = variantPriority(group.row[2], groupID)
+                if priority < currentPriority or (priority == currentPriority and itemID < group.row[2]) then
+                    group.row = row
+                end
+            end
+            table.insert(group.variants, row)
+        else
+            table.insert(displayRows, { row = row })
+        end
+    end
+
+    local display = {}
+    for _, entry in ipairs(displayRows) do
+        local row = entry.row
+        table.insert(display, { row[1], row[2], row[3], row[4], row[5], row[6] })
+        if entry.variants and getn(entry.variants) > 1 then
+            table.sort(entry.variants, function(a, b) return a[2] < b[2] end)
+            searchVariants[row[2]] = entry.variants
+        end
+    end
+    return AtlasLoot.CategorizeWishList(display)
+end
+
+function AtlasLoot.GetSearchResultVariants(itemID)
+    return searchVariants[itemID]
+end
+
+function AtlasLoot.ShowSearchResultVariants(button, variants)
+    AtlasLoot.Hewdrop:Open(button,
+        "point", function() return "BOTTOMLEFT", "BOTTOMRIGHT" end,
+        "children", function()
+            AtlasLoot.Hewdrop:AddLine("text", L["Choose an item variant"], "isTitle", true, "notCheckable", true)
+            for _, variant in ipairs(variants) do
+                local itemID, sourcePage = variant[2], variant[6]
+                local side = AtlasLoot.ItemSearchVariantSides and AtlasLoot.ItemSearchVariantSides[itemID]
+                local text = (side and L[side].." - " or "")..L["ItemID:"].." "..itemID
+                local membership = AtlasLoot.ItemToPreviewSet
+                local sets = AtlasLoot.ItemSetPreviews
+                local set = membership and sets and sets[membership[itemID]]
+                local _, _, page = string.find(sourcePage or "", "^([^|]+)|")
+                local source = page and AtlasLoot_TableNames[page] and AtlasLoot_TableNames[page][1]
+                AtlasLoot.Hewdrop:AddLine(
+                    "text", text,
+                    "notCheckable", true,
+                    "tooltipTitle", set and set.name or AtlasLoot.DecompressText(variant[4]),
+                    "tooltipText", source,
+                    "func", function() AtlasLoot.OpenItemSource(itemID, sourcePage) end
+                )
+            end
+        end
+    )
+end
 
 function AtlasLoot.ShowSearchResult()
     AtlasLoot.Hewdrop:Close(1)
@@ -25,6 +103,7 @@ function AtlasLoot.Search(text)
     local results, seen = {}, {}
     AtlasLootCharDB["SearchResult"] = results
     AtlasLoot.SearchResult = nil
+    searchVariants = {}
     currentPage = 1
     AtlasLootCharDB.LastSearchedText = text
 
@@ -105,7 +184,7 @@ function AtlasLoot.Search(text)
     if getn(results) == 0 then
         DEFAULT_CHAT_FRAME:AddMessage("["..ORANGE..L["AtlasLoot"].."|r] "..L["No match found for"].." \""..text.."\".")
     else
-        AtlasLoot.SearchResult = AtlasLoot.CategorizeWishList(results)
+        AtlasLoot.SearchResult = BuildSearchResults(results)
         AtlasLoot.ShowItemsFrame("SearchResultPage1")
     end
 end
@@ -145,7 +224,9 @@ end
 local SearchResultSlice = {}
 -- Copied and modified from AtlasLoot.GetWishListPage
 function AtlasLoot.GetSearchResultPage(page)
-    if not AtlasLoot.SearchResult then AtlasLoot.SearchResult = AtlasLoot.CategorizeWishList(AtlasLootCharDB["SearchResult"]) end
+    if not AtlasLoot.SearchResult then
+        AtlasLoot.SearchResult = BuildSearchResults(AtlasLootCharDB["SearchResult"])
+    end
 
     -- Calc for maximal pages
     local pageMax = math.max(1, math.ceil(getn(AtlasLoot.SearchResult) / 30))

@@ -1,6 +1,6 @@
 # AtlasLoot OctoWoW Edition
 
-This fork targets the OctoWoW 1.12 client. Version 4.2.7 is based on [AtlasLoot TW
+This fork targets the OctoWoW 1.12 client. Version 4.2.8 is based on [AtlasLoot TW
 4.2.0](https://github.com/Otari98/AtlasLoot/tree/841b232c56d92bc45c600b1e57c508d47066b28a).
 
 Extract the `AtlasLoot` folder into `Interface/AddOns`. If AtlasLoot is already
@@ -9,6 +9,12 @@ the same folder name, settings and bookmarks.
 
 To add the fork in OctoLauncher, use the repository URL
 <https://github.com/Shadgy/AtlasLoot>.
+
+## Item variants in 4.2.8
+
+Search groups verified same-stat variants under one result. Click the result to
+choose the exact item and open its loot or set page. Each variant retains its
+own ID, set bonuses, and source, including in saved wish lists and build codes.
 
 ## Set bonuses in 4.2.7
 

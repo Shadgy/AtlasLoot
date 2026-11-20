@@ -531,7 +531,8 @@ function AtlasLoot.ShowItemsFrame(dataID, parentID, title)
             end
 
             name:SetText(textData)
-            extra:SetText(subTextData)
+            local variants = isSearchResult and AtlasLoot.GetSearchResultVariants(tonumber(mainData))
+            extra:SetText(variants and format(L["%d variants - click to choose"], table.getn(variants)) or subTextData)
             quantity:SetText(quantityData)
 
             if type(pricesData) == "table" then
@@ -1109,8 +1110,9 @@ function AtlasLoot.ItemButton_OnEnter(self)
             AtlasLootTooltip:AddLine(L["SpellID:"].." "..spellID)
         end
         AtlasLootTooltip:Show()
-        local craftItem = tonumber(GetSpellInfoAtlasLootDB["craftspells"][spellID]["craftItem"])
-        local extra = GetSpellInfoAtlasLootDB["craftspells"][spellID]["extra"]
+        local craft = GetSpellInfoAtlasLootDB["craftspells"][spellID]
+        local craftItem = tonumber(craft.craftItem)
+        local extra = craft.extra
         if craftItem and craftItem ~= 0 then
             AtlasLootTooltip2:SetOwner(self, "ANCHOR_NONE")
             AtlasLootTooltip2:SetPoint("TOPLEFT", AtlasLootTooltip, "BOTTOMLEFT", 0, 0)
@@ -1125,7 +1127,12 @@ function AtlasLoot.ItemButton_OnEnter(self)
                 end
                 AtlasLoot.AddItemTooltipDetails(AtlasLootTooltip2, craftItem)
             else
-                AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip2, craftItem, GetTooltipSourcePage(self))
+                local name
+                local metadata = AtlasLoot.SetItemNames and AtlasLoot.SetItemNames[craftItem]
+                if AtlasLoot.ItemToPreviewSet and AtlasLoot.ItemToPreviewSet[craftItem] and not metadata then
+                    name = craft.name
+                end
+                AtlasLoot.SetCatalogItemTooltip(AtlasLootTooltip2, craftItem, GetTooltipSourcePage(self), name)
             end
             AtlasLootTooltip2:Show()
         end
@@ -1149,6 +1156,27 @@ function AtlasLoot.ItemButton_OnLeave(self)
     GameTooltip:Hide()
     ShoppingTooltip1:Hide()
     ShoppingTooltip2:Hide()
+end
+
+function AtlasLoot.OpenItemSource(itemID, sourcePage)
+    local _, _, page, category = string.find(sourcePage or "", "(.+)|(.+)")
+    if not page then return end
+
+    AtlasLoot.ShowItemsFrame(page, category)
+    local parentButton, isInsideContainer = AtlasLoot.GetParentButton(itemID)
+    if parentButton then
+        if isInsideContainer then
+            AtlasLoot.ShowContainerFrame(parentButton)
+            for _, frame in pairs(AtlasLoot.ContainerButtons) do
+                if frame.itemID == itemID then
+                    UIFrameFlash(frame, 0.25, 0.25, 1.1, true, 0.1, 0.1)
+                    break
+                end
+            end
+        else
+            UIFrameFlash(parentButton, 0.25, 0.25, 1.1, true, 0.1, 0.1)
+        end
+    end
 end
 
 function AtlasLoot.ItemButton_OnClick(self, button)
@@ -1199,6 +1227,7 @@ function AtlasLoot.ItemButton_OnClick(self, button)
             link = string.format("%s|Henchant:%d|h[%s]|h|r", color, spellID, name)
         end
     end
+    local variants = dataSource == "SearchResult" and AtlasLoot.GetSearchResultVariants(self.itemID)
     if IsShiftKeyDown() then
         if chatEditBox and chatEditBox:IsVisible() then
             chatEditBox:Insert(link)
@@ -1217,26 +1246,10 @@ function AtlasLoot.ItemButton_OnClick(self, button)
         if self.dressingroomID and self.dressingroomID ~= 0 then
             DressUpItemLink(self.dressingroomID)
         end
+    elseif variants then
+        AtlasLoot.ShowSearchResultVariants(self, variants)
     elseif (dataSource == "SearchResult" or dataSource == "WishList") and self.sourcePage then
-        _, _, dataID, dataSource = string.find(self.sourcePage, "(.+)|(.+)")
-        if dataID and dataSource then
-            local id = self.itemID
-            AtlasLoot.ShowItemsFrame(dataID, dataSource)
-            local parentButton, isInsideContainer = AtlasLoot.GetParentButton(id)
-            if parentButton then
-                if isInsideContainer then
-                    AtlasLoot.ShowContainerFrame(parentButton)
-                    for _, frame in pairs(AtlasLoot.ContainerButtons) do
-                        if frame.itemID == id then
-                            UIFrameFlash(frame, 0.25, 0.25, 1.1, true, 0.1, 0.1)
-                            break
-                        end
-                    end
-                else
-                    UIFrameFlash(parentButton, 0.25, 0.25, 1.1, true, 0.1, 0.1)
-                end
-            end
-        end
+        AtlasLoot.OpenItemSource(self.itemID, self.sourcePage)
     end
 end
 

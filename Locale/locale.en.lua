@@ -1201,6 +1201,8 @@ AL:RegisterTranslations("enUS", function() return {
     ["Set bonuses from OctoWoW client data"] = true,
     ["Set bonuses from OctoWoW data"] = true,
     ["%d pieces: %s"] = true,
+    ["Choose an item variant"] = true,
+    ["%d variants - click to choose"] = true,
     ["Challenge Rewards"] = true,
     ["Vendor Items"] = true,
     ["Capy DB References"] = true,

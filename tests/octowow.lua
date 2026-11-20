@@ -246,7 +246,62 @@ local setItem, setIcon, setName, _, setSource = AtlasLoot.GetOriginalDataFromSea
 assert(setItem == 33417 and setIcon == "INV_Shoulder_20" and setName == "=q4=Veteran's Plate Shoulderguards",
     "An uncached set item should use its bundled name, quality and icon")
 assert(setSource == "PVPSET|MENUS" and AtlasLoot.GetOriginalDataFromSearchResult(33693) == 33693,
-    "Both faction variants should be searchable and open their PvP set source")
+    "Both original IDs must remain available in the search data")
+
+local function displayedItemIDs()
+    local ids = {}
+    local rows = AtlasLoot.GetSearchResultPage(1)
+    for _, entry in ipairs(rows) do
+        if type(entry[2]) == "number" and entry[2] > 0 then table.insert(ids, entry[2]) end
+    end
+    return ids
+end
+
+local shown = displayedItemIDs()
+local variants = assert(AtlasLoot.GetSearchResultVariants(shown[1]))
+assert(getn(shown) == 1 and getn(variants) == 2, "Equivalent gear should show one result with both variants")
+assert(variants[1][2] == 33417 and variants[2][2] == 33693, "A collapsed result must keep the original IDs")
+
+local savedVariantResults = AtlasLootCharDB.SearchResult
+UnitFactionGroup = function() return "Horde" end
+AtlasLoot.SearchResult = nil
+shown = displayedItemIDs()
+assert(getn(shown) == 1 and shown[1] == 33693, "Restored results should prefer the player's faction")
+assert(AtlasLootCharDB.SearchResult == savedVariantResults and getn(savedVariantResults) == 2,
+    "Collapsing and restoring results must preserve the stored rows")
+variants = assert(AtlasLoot.GetSearchResultVariants(33693))
+
+local choices, selectedItem, selectedSource = {}, nil, nil
+AtlasLoot.OpenItemSource = function(id, source) selectedItem, selectedSource = id, source end
+AtlasLoot.Hewdrop = {
+    Open = function(_, _, _, _, _, addChoices) addChoices() end,
+    AddLine = function(_, ...) table.insert(choices, arg) end,
+}
+AtlasLoot.ShowSearchResultVariants({}, variants)
+assert(getn(choices) == 3 and string.find(choices[2][2], "Alliance", 1, true)
+    and string.find(choices[3][2], "Horde", 1, true), "Both original variants must appear in the choice menu")
+for index, id in ipairs({33417, 33693}) do
+    local choice = choices[index + 1]
+    for i = 1, getn(choice), 2 do
+        if choice[i] == "func" then choice[i + 1]() end
+    end
+    assert(selectedItem == id and selectedSource == "PVPSET|MENUS", "The variant menu must open the exact source ID")
+end
+UnitFactionGroup = nil
+
+AtlasLoot.Search("Ring of Friendship")
+shown = displayedItemIDs()
+assert(getn(shown) == 2, "Same-name items with different gameplay must remain separate")
+
+local battery = 0
+for _, entry in ipairs(AtlasLoot_Data.AtlasLootItems.GnMekgineerThermaplugg) do
+    if entry[2] == 60098 then
+        battery = battery + 1
+        assert(not entry[6] and string.find(entry[4], "=q3=", 1, true), "The battery is a crafted blue item")
+    end
+end
+assert(battery == 1, "The battery must appear only once on the Thermaplugg page")
+checkSource(60098, "Engineering")
 
 local defaultGetItemInfo = GetItemInfo
 GetItemInfo = function(id)
